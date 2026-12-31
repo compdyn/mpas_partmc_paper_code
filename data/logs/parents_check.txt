@@ -1,0 +1,130 @@
+age bins (d) [ 0.   0.5  1.   2.   3.   4.   5.   6.   8.  10.  12.  14.  17.  20.
+ 25.  30.  35.  40.  50.  60. ]
+
+==== lowest 10 layers
+bc  global           one parent  mean age   4.7 d | <1 d 33.8% >7 d(8) 14.6% >30 d  2.1% | transp 7 energy 32 fuel 5 buildi 18 shippi 6 agric 2 fires 29 | NAm 4 Eur 3 Rus 1 EAs 15 SAs 21 SEAs 6 MECA 3 Afr 39 CSAm 7
+bc  global           all parents mean age   6.2 d | <1 d 27.0% >7 d(8) 21.2% >30 d  3.3% | transp 6 energy 31 fuel 5 buildi 20 shippi 5 agric 2 fires 30 | NAm 4 Eur 3 Rus 1 EAs 15 SAs 22 SEAs 5 MECA 4 Afr 39 CSAm 7
+bc  Arctic           one parent  mean age  15.6 d | <1 d  4.3% >7 d(8) 65.2% >30 d 12.2% | transp 16 energy 32 fuel 4 buildi 8 shippi 24 agric 1 fires 16 | other 1 NAm 29 Eur 36 Rus 12 EAs 9 SAs 1 MECA 3 Afr 1 Arc 8
+bc  Arctic           all parents mean age  17.3 d | <1 d  4.2% >7 d(8) 66.3% >30 d 15.0% | transp 15 energy 31 fuel 5 buildi 9 shippi 22 agric 1 fires 17 | other 1 NAm 29 Eur 35 Rus 11 EAs 9 SAs 2 MECA 3 Afr 2 Arc 7
+bc  Europe           one parent  mean age   2.6 d | <1 d 53.9% >7 d(8)  8.0% >30 d  0.8% | transp 23 energy 19 fuel 3 buildi 30 shippi 17 agric 2 fires 6 | NAm 1 Eur 86 Afr 12
+bc  Europe           all parents mean age   3.3 d | <1 d 50.2% >7 d(8) 10.3% >30 d  1.5% | transp 22 energy 18 fuel 3 buildi 32 shippi 16 agric 2 fires 7 | NAm 1 Eur 84 Afr 12
+bc  East Asia        one parent  mean age   1.4 d | <1 d 61.4% >7 d(8)  1.3% >30 d  0.1% | transp 3 energy 66 fuel 10 buildi 11 shippi 6 agric 1 fires 2 | EAs 98 SAs 1
+bc  East Asia        all parents mean age   2.4 d | <1 d 42.7% >7 d(8)  4.2% >30 d  0.3% | transp 2 energy 65 fuel 11 buildi 12 shippi 6 agric 2 fires 2 | EAs 97 SAs 1 MECA 1
+bc  North Atlantic   one parent  mean age  10.2 d | <1 d  6.7% >7 d(8) 35.9% >30 d  6.0% | transp 12 energy 16 fuel 4 buildi 16 shippi 21 agric 1 fires 30 | other 6 NAm 40 Eur 11 EAs 4 SAs 2 SEAs 1 MECA 1 Afr 33 CSAm 1 Arc 1
+bc  North Atlantic   all parents mean age  12.5 d | <1 d  6.1% >7 d(8) 41.3% >30 d  9.2% | transp 12 energy 16 fuel 4 buildi 17 shippi 19 agric 1 fires 30 | other 5 NAm 39 Eur 10 EAs 4 SAs 3 SEAs 1 MECA 1 Afr 34 CSAm 1
+bc  Amazon           one parent  mean age  11.0 d | <1 d 10.7% >7 d(8) 49.6% >30 d  4.5% | transp 5 energy 14 fuel 7 buildi 8 shippi 6 agric 2 fires 58 | SEAs 1 Afr 38 CSAm 60
+bc  Amazon           all parents mean age  13.9 d | <1 d  9.9% >7 d(8) 57.8% >30 d  8.7% | transp 4 energy 11 fuel 6 buildi 10 shippi 4 agric 2 fires 62 | SAs 1 SEAs 1 MECA 1 Afr 45 CSAm 53
+bc  Southern Ocean   one parent  mean age  27.0 d | <1 d 11.8% >7 d(8) 51.3% >30 d 36.9% | transp 11 energy 21 fuel 5 buildi 1 shippi 18 agric 4 fires 40 | other 2 SEAs 25 Afr 16 CSAm 56
+bc  Southern Ocean   all parents mean age  29.8 d | <1 d 11.6% >7 d(8) 52.1% >30 d 39.5% | transp 10 energy 19 fuel 4 buildi 1 shippi 17 agric 4 fires 45 | other 2 SEAs 24 Afr 18 CSAm 55
+bc  tropical Pacific one parent  mean age  21.0 d | <1 d  0.9% >7 d(8) 83.6% >30 d 21.3% | transp 14 energy 18 fuel 4 buildi 9 shippi 15 agric 3 fires 38 | other 2 NAm 15 EAs 2 SAs 3 SEAs 10 Afr 11 CSAm 55
+bc  tropical Pacific all parents mean age  24.2 d | <1 d  0.9% >7 d(8) 85.5% >30 d 27.6% | transp 12 energy 16 fuel 4 buildi 10 shippi 12 agric 3 fires 44 | other 2 NAm 14 EAs 2 SAs 4 SEAs 10 MECA 1 Afr 16 CSAm 50
+bc  North Pacific    one parent  mean age  14.5 d | <1 d 10.7% >7 d(8) 52.9% >30 d 11.7% | transp 12 energy 26 fuel 5 buildi 7 shippi 39 agric 1 fires 9 | other 6 NAm 24 Eur 11 Rus 8 EAs 30 SAs 8 SEAs 2 MECA 4 Afr 7 CSAm 1
+bc  North Pacific    all parents mean age  17.4 d | <1 d 10.5% >7 d(8) 57.1% >30 d 16.0% | transp 10 energy 26 fuel 5 buildi 8 shippi 37 agric 1 fires 11 | other 6 NAm 23 Eur 10 Rus 7 EAs 28 SAs 10 SEAs 2 MECA 4 Afr 9 CSAm 1
+bc  tropical Atlantic one parent  mean age   8.4 d | <1 d  1.7% >7 d(8) 35.8% >30 d  2.2% | transp 5 energy 4 fuel 4 buildi 27 shippi 4 agric 1 fires 54 | other 1 NAm 1 Eur 1 Afr 94 CSAm 2
+bc  tropical Atlantic all parents mean age  10.6 d | <1 d  1.3% >7 d(8) 50.2% >30 d  3.9% | transp 5 energy 5 fuel 4 buildi 29 shippi 3 agric 1 fires 53 | other 1 NAm 1 Eur 1 SAs 1 MECA 1 Afr 94 CSAm 2
+bc  South Asia       one parent  mean age   2.0 d | <1 d 43.9% >7 d(8)  2.2% >30 d  0.2% | transp 4 energy 65 fuel 2 buildi 21 shippi 2 agric 3 fires 2 | EAs 1 SAs 96 SEAs 1 Afr 1
+bc  South Asia       all parents mean age   3.4 d | <1 d 29.9% >7 d(8)  8.8% >30 d  0.5% | transp 4 energy 61 fuel 2 buildi 25 shippi 1 agric 3 fires 3 | EAs 2 SAs 95 SEAs 1 MECA 1 Afr 1
+bc  Sahara           one parent  mean age   9.8 d | <1 d  8.1% >7 d(8) 50.9% >30 d  4.0% | transp 20 energy 11 fuel 6 buildi 17 shippi 10 agric 1 fires 36 | NAm 3 Eur 10 EAs 1 SAs 1 SEAs 1 MECA 3 Afr 81 CSAm 1
+bc  Sahara           all parents mean age  11.8 d | <1 d  7.3% >7 d(8) 57.1% >30 d  6.7% | transp 17 energy 11 fuel 6 buildi 19 shippi 9 agric 1 fires 37 | NAm 3 Eur 10 EAs 1 SAs 1 SEAs 1 MECA 3 Afr 79 CSAm 1
+ccn global           one parent  mean age   6.5 d | <1 d 27.4% >7 d(8) 22.0% >30 d  4.1% | salt 3 transp 8 energy 32 fuel 4 buildi 13 shippi 7 agric 2 fires 31 | other 2 NAm 9 Eur 4 Rus 1 EAs 15 SAs 15 SEAs 9 MECA 6 Afr 27 CSAm 11
+ccn global           all parents mean age   7.3 d | <1 d 23.1% >7 d(8) 24.9% >30 d  4.8% | salt 4 transp 8 energy 31 fuel 4 buildi 14 shippi 6 agric 3 fires 31 | other 2 NAm 9 Eur 4 Rus 1 EAs 16 SAs 15 SEAs 9 MECA 6 Afr 27 CSAm 11
+ccn Arctic           one parent  mean age  20.8 d | <1 d  2.3% >7 d(8) 82.4% >30 d 20.8% | salt 4 transp 15 energy 32 fuel 3 buildi 6 shippi 14 agric 1 fires 25 | other 1 NAm 38 Eur 22 Rus 13 EAs 15 SAs 1 MECA 4 Afr 2 Arc 4
+ccn Arctic           all parents mean age  21.8 d | <1 d  2.3% >7 d(8) 83.0% >30 d 22.7% | salt 5 transp 14 energy 31 fuel 3 buildi 7 shippi 13 agric 1 fires 25 | other 1 NAm 38 Eur 22 Rus 12 EAs 15 SAs 2 SEAs 1 MECA 4 Afr 2 Arc 4
+ccn Europe           one parent  mean age   5.1 d | <1 d 34.3% >7 d(8) 18.0% >30 d  2.3% | salt 2 transp 22 energy 23 fuel 2 buildi 27 shippi 12 agric 2 fires 10 | other 1 NAm 6 Eur 75 EAs 2 MECA 1 Afr 14
+ccn Europe           all parents mean age   5.8 d | <1 d 30.2% >7 d(8) 20.7% >30 d  2.9% | salt 3 transp 21 energy 21 fuel 2 buildi 29 shippi 11 agric 2 fires 11 | other 1 NAm 7 Eur 73 EAs 2 SAs 1 MECA 1 Afr 15
+ccn East Asia        one parent  mean age   1.8 d | <1 d 54.1% >7 d(8)  3.0% >30 d  0.3% | transp 3 energy 70 fuel 6 buildi 10 shippi 5 agric 2 fires 4 | Eur 1 Rus 1 EAs 95 SAs 1 MECA 1
+ccn East Asia        all parents mean age   2.5 d | <1 d 38.7% >7 d(8)  4.6% >30 d  0.4% | transp 3 energy 67 fuel 7 buildi 12 shippi 5 agric 2 fires 4 | NAm 1 Eur 1 Rus 1 EAs 95 SAs 1 MECA 1
+ccn North Atlantic   one parent  mean age  10.9 d | <1 d 18.9% >7 d(8) 44.2% >30 d  6.8% | salt 25 transp 11 energy 19 fuel 2 buildi 7 shippi 11 agric 1 fires 24 | other 21 NAm 47 Eur 8 EAs 8 SAs 2 SEAs 2 MECA 1 Afr 10 CSAm 1
+ccn North Atlantic   all parents mean age  11.5 d | <1 d 18.9% >7 d(8) 45.2% >30 d  7.9% | salt 26 transp 11 energy 18 fuel 2 buildi 7 shippi 10 agric 1 fires 24 | other 21 NAm 46 Eur 8 EAs 8 SAs 2 SEAs 2 MECA 1 Afr 10 CSAm 1
+ccn Amazon           one parent  mean age   8.9 d | <1 d 11.9% >7 d(8) 35.2% >30 d  4.0% | salt 1 transp 6 energy 12 fuel 5 buildi 4 shippi 6 agric 3 fires 64 | SEAs 1 Afr 19 CSAm 79
+ccn Amazon           all parents mean age   9.8 d | <1 d 11.5% >7 d(8) 37.7% >30 d  5.4% | salt 1 transp 5 energy 11 fuel 4 buildi 4 shippi 6 agric 3 fires 65 | SEAs 1 Afr 21 CSAm 77
+ccn Southern Ocean   one parent  mean age  10.1 d | <1 d 43.0% >7 d(8) 25.7% >30 d 12.2% | salt 63 transp 5 energy 7 fuel 2 shippi 5 agric 2 fires 15 | other 47 SEAs 15 Afr 5 CSAm 33
+ccn Southern Ocean   all parents mean age  10.3 d | <1 d 42.8% >7 d(8) 25.8% >30 d 12.4% | salt 64 transp 5 energy 7 fuel 2 shippi 5 agric 2 fires 15 | other 47 SEAs 15 Afr 5 CSAm 33
+ccn tropical Pacific one parent  mean age  18.4 d | <1 d  5.6% >7 d(8) 76.7% >30 d 16.9% | salt 13 transp 14 energy 18 fuel 3 buildi 5 shippi 13 agric 3 fires 30 | other 9 NAm 16 Eur 1 EAs 4 SAs 2 SEAs 12 Afr 5 CSAm 51
+ccn tropical Pacific all parents mean age  19.2 d | <1 d  5.6% >7 d(8) 77.1% >30 d 18.5% | salt 14 transp 13 energy 18 fuel 2 buildi 6 shippi 13 agric 3 fires 31 | other 9 NAm 16 Eur 1 EAs 4 SAs 2 SEAs 12 Afr 6 CSAm 50
+ccn North Pacific    one parent  mean age  12.9 d | <1 d 21.4% >7 d(8) 52.3% >30 d  9.2% | salt 29 transp 11 energy 27 fuel 3 buildi 4 shippi 16 agric 1 fires 10 | other 13 NAm 30 Eur 10 Rus 6 EAs 28 SAs 4 SEAs 2 MECA 3 Afr 4 CSAm 1
+ccn North Pacific    all parents mean age  13.6 d | <1 d 21.4% >7 d(8) 52.8% >30 d 10.3% | salt 30 transp 10 energy 26 fuel 3 buildi 5 shippi 15 agric 1 fires 10 | other 13 NAm 30 Eur 10 Rus 6 EAs 27 SAs 4 SEAs 2 MECA 3 Afr 4 CSAm 1
+ccn tropical Atlantic one parent  mean age  10.0 d | <1 d  3.0% >7 d(8) 41.0% >30 d  4.8% | salt 4 transp 5 energy 7 fuel 3 buildi 20 shippi 5 agric 1 fires 54 | other 3 NAm 7 Eur 1 EAs 1 SAs 1 SEAs 1 Afr 81 CSAm 5
+ccn tropical Atlantic all parents mean age  11.2 d | <1 d  2.8% >7 d(8) 47.2% >30 d  6.0% | salt 4 transp 5 energy 7 fuel 3 buildi 21 shippi 5 agric 1 fires 53 dust 1 | other 3 NAm 7 Eur 1 EAs 1 SAs 1 SEAs 1 Afr 80 CSAm 5
+ccn South Asia       one parent  mean age   2.2 d | <1 d 39.9% >7 d(8)  2.8% >30 d  0.3% | transp 4 energy 65 fuel 2 buildi 20 shippi 2 agric 4 fires 3 | EAs 2 SAs 94 SEAs 2 MECA 1 Afr 1
+ccn South Asia       all parents mean age   2.9 d | <1 d 30.7% >7 d(8)  5.6% >30 d  0.5% | transp 4 energy 61 fuel 2 buildi 24 shippi 2 agric 4 fires 4 | EAs 2 SAs 93 SEAs 2 MECA 1 Afr 1
+ccn Sahara           one parent  mean age  10.5 d | <1 d  6.1% >7 d(8) 46.9% >30 d  5.9% | salt 1 transp 22 energy 18 fuel 4 buildi 12 shippi 14 agric 1 fires 26 dust 3 | other 1 NAm 10 Eur 15 EAs 2 SAs 1 SEAs 2 MECA 6 Afr 62 CSAm 2
+ccn Sahara           all parents mean age  11.4 d | <1 d  5.6% >7 d(8) 50.0% >30 d  7.2% | salt 1 transp 20 energy 18 fuel 4 buildi 12 shippi 13 agric 1 fires 26 dust 3 | other 1 NAm 10 Eur 15 EAs 2 SAs 1 SEAs 2 MECA 6 Afr 60 CSAm 2
+
+==== column
+bc  global           one parent  mean age  13.8 d | <1 d 13.9% >7 d(8) 40.9% >30 d 12.1% | transp 7 energy 23 fuel 6 buildi 14 shippi 7 agric 2 fires 40 | other 1 NAm 4 Eur 2 EAs 8 SAs 13 SEAs 10 MECA 2 Afr 48 CSAm 13
+bc  global           all parents mean age  16.0 d | <1 d 11.1% >7 d(8) 46.9% >30 d 14.8% | transp 6 energy 23 fuel 6 buildi 16 shippi 5 agric 2 fires 42 | NAm 4 Eur 2 EAs 8 SAs 14 SEAs 9 MECA 3 Afr 48 CSAm 12
+bc  Arctic           one parent  mean age  39.7 d | <1 d  0.7% >7 d(8) 81.6% >30 d 42.7% | transp 18 energy 34 fuel 5 buildi 6 shippi 20 agric 2 fires 15 | other 1 NAm 23 Eur 21 Rus 3 EAs 16 SAs 13 SEAs 6 MECA 3 Afr 9 CSAm 2 Arc 2
+bc  Arctic           all parents mean age  43.8 d | <1 d  0.6% >7 d(8) 82.6% >30 d 48.1% | transp 14 energy 34 fuel 5 buildi 7 shippi 18 agric 2 fires 19 | other 1 NAm 21 Eur 19 Rus 3 EAs 17 SAs 15 SEAs 6 MECA 3 Afr 12 CSAm 2 Arc 2
+bc  Europe           one parent  mean age  16.2 d | <1 d 25.3% >7 d(8) 38.5% >30 d 15.3% | transp 18 energy 20 fuel 4 buildi 22 shippi 16 agric 2 fires 19 | other 1 NAm 6 Eur 47 EAs 4 SAs 5 SEAs 3 MECA 1 Afr 31 CSAm 2
+bc  Europe           all parents mean age  18.1 d | <1 d 23.6% >7 d(8) 42.3% >30 d 17.8% | transp 16 energy 19 fuel 4 buildi 24 shippi 14 agric 2 fires 20 | other 1 NAm 5 Eur 46 EAs 4 SAs 6 SEAs 3 MECA 1 Afr 32 CSAm 2
+bc  East Asia        one parent  mean age   4.6 d | <1 d 44.2% >7 d(8) 10.5% >30 d  3.0% | transp 4 energy 60 fuel 10 buildi 11 shippi 8 agric 2 fires 5 | NAm 1 Eur 1 EAs 84 SAs 6 SEAs 2 MECA 1 Afr 4 CSAm 1
+bc  East Asia        all parents mean age   6.0 d | <1 d 30.3% >7 d(8) 15.5% >30 d  3.7% | transp 4 energy 59 fuel 10 buildi 13 shippi 7 agric 2 fires 6 | NAm 1 Eur 1 EAs 83 SAs 7 SEAs 2 MECA 2 Afr 4 CSAm 1
+bc  North Atlantic   one parent  mean age  32.3 d | <1 d  1.3% >7 d(8) 68.7% >30 d 34.6% | transp 14 energy 27 fuel 6 buildi 10 shippi 17 agric 2 fires 24 | other 2 NAm 27 Eur 7 EAs 9 SAs 13 SEAs 9 MECA 2 Afr 25 CSAm 5
+bc  North Atlantic   all parents mean age  35.4 d | <1 d  1.2% >7 d(8) 71.6% >30 d 39.3% | transp 11 energy 28 fuel 6 buildi 12 shippi 14 agric 2 fires 27 | other 2 NAm 25 Eur 6 EAs 10 SAs 15 SEAs 8 MECA 2 Afr 27 CSAm 6
+bc  Amazon           one parent  mean age  14.4 d | <1 d  3.9% >7 d(8) 59.4% >30 d  8.5% | transp 6 energy 15 fuel 7 buildi 7 shippi 5 agric 3 fires 57 | SAs 1 SEAs 4 Afr 34 CSAm 61
+bc  Amazon           all parents mean age  17.3 d | <1 d  3.6% >7 d(8) 66.0% >30 d 13.2% | transp 5 energy 13 fuel 6 buildi 8 shippi 4 agric 3 fires 61 | SAs 1 SEAs 4 MECA 1 Afr 39 CSAm 54
+bc  Southern Ocean   one parent  mean age  49.4 d | <1 d  0.3% >7 d(8) 92.2% >30 d 65.6% | transp 8 energy 19 fuel 8 buildi 2 shippi 8 agric 4 fires 51 | other 1 NAm 1 EAs 2 SAs 2 SEAs 26 Afr 27 CSAm 41
+bc  Southern Ocean   all parents mean age  53.0 d | <1 d  0.3% >7 d(8) 92.6% >30 d 69.8% | transp 6 energy 16 fuel 6 buildi 3 shippi 7 agric 4 fires 57 | other 1 NAm 1 EAs 2 SAs 3 SEAs 23 Afr 30 CSAm 40
+bc  tropical Pacific one parent  mean age  27.1 d | <1 d  0.2% >7 d(8) 90.3% >30 d 28.3% | transp 9 energy 24 fuel 5 buildi 8 shippi 13 agric 3 fires 37 | other 1 NAm 6 EAs 3 SAs 12 SEAs 27 Afr 19 CSAm 30
+bc  tropical Pacific all parents mean age  29.9 d | <1 d  0.1% >7 d(8) 91.9% >30 d 33.6% | transp 8 energy 23 fuel 5 buildi 9 shippi 10 agric 3 fires 41 | other 1 NAm 6 EAs 4 SAs 13 SEAs 25 MECA 1 Afr 22 CSAm 29
+bc  North Pacific    one parent  mean age  34.7 d | <1 d  1.0% >7 d(8) 79.2% >30 d 37.5% | transp 13 energy 33 fuel 6 buildi 8 shippi 18 agric 2 fires 18 | other 2 NAm 9 Eur 6 Rus 1 EAs 20 SAs 20 SEAs 10 MECA 4 Afr 21 CSAm 6
+bc  North Pacific    all parents mean age  38.6 d | <1 d  1.0% >7 d(8) 83.1% >30 d 43.1% | transp 10 energy 34 fuel 6 buildi 10 shippi 15 agric 3 fires 22 | other 1 NAm 7 Eur 5 Rus 1 EAs 19 SAs 22 SEAs 9 MECA 4 Afr 24 CSAm 6
+bc  tropical Atlantic one parent  mean age  11.1 d | <1 d  0.5% >7 d(8) 42.7% >30 d  5.8% | transp 5 energy 7 fuel 4 buildi 22 shippi 4 agric 1 fires 56 | other 1 NAm 2 EAs 1 SAs 2 SEAs 3 Afr 85 CSAm 7
+bc  tropical Atlantic all parents mean age  13.3 d | <1 d  0.4% >7 d(8) 54.3% >30 d  8.1% | transp 4 energy 7 fuel 4 buildi 24 shippi 3 agric 1 fires 56 | NAm 2 EAs 1 SAs 2 SEAs 2 MECA 1 Afr 85 CSAm 7
+bc  South Asia       one parent  mean age   4.2 d | <1 d 32.4% >7 d(8) 11.4% >30 d  1.6% | transp 5 energy 61 fuel 3 buildi 20 shippi 3 agric 3 fires 6 | EAs 2 SAs 86 SEAs 4 MECA 1 Afr 7 CSAm 1
+bc  South Asia       all parents mean age   5.8 d | <1 d 21.3% >7 d(8) 19.1% >30 d  2.4% | transp 4 energy 58 fuel 2 buildi 23 shippi 2 agric 3 fires 7 | EAs 2 SAs 85 SEAs 3 MECA 1 Afr 7 CSAm 1
+bc  Sahara           one parent  mean age  14.6 d | <1 d  1.6% >7 d(8) 56.8% >30 d  9.8% | transp 9 energy 10 fuel 6 buildi 20 shippi 6 agric 2 fires 48 | NAm 4 Eur 2 EAs 1 SAs 3 SEAs 3 MECA 1 Afr 80 CSAm 4
+bc  Sahara           all parents mean age  16.8 d | <1 d  1.5% >7 d(8) 64.1% >30 d 12.6% | transp 8 energy 10 fuel 5 buildi 23 shippi 5 agric 2 fires 48 | NAm 3 Eur 3 EAs 1 SAs 4 SEAs 3 MECA 1 Afr 80 CSAm 4
+ccn global           one parent  mean age  18.3 d | <1 d  9.4% >7 d(8) 54.6% >30 d 17.4% | salt 2 transp 9 energy 26 fuel 5 buildi 9 shippi 10 agric 3 fires 37 | other 2 NAm 7 Eur 2 EAs 9 SAs 9 SEAs 18 MECA 3 Afr 31 CSAm 19
+ccn global           all parents mean age  19.3 d | <1 d  8.1% >7 d(8) 56.8% >30 d 18.7% | salt 2 transp 8 energy 25 fuel 5 buildi 9 shippi 9 agric 3 fires 38 | other 2 NAm 7 Eur 2 EAs 9 SAs 9 SEAs 18 MECA 3 Afr 31 CSAm 19
+ccn Arctic           one parent  mean age  41.5 d | <1 d  0.3% >7 d(8) 90.1% >30 d 45.3% | salt 2 transp 15 energy 37 fuel 4 buildi 5 shippi 16 agric 2 fires 21 | other 1 NAm 29 Eur 13 Rus 3 EAs 22 SAs 11 SEAs 8 MECA 4 Afr 6 CSAm 2 Arc 1
+ccn Arctic           all parents mean age  43.7 d | <1 d  0.3% >7 d(8) 90.7% >30 d 48.1% | salt 2 transp 13 energy 37 fuel 4 buildi 5 shippi 15 agric 2 fires 22 | other 1 NAm 28 Eur 12 Rus 3 EAs 22 SAs 12 SEAs 8 MECA 4 Afr 7 CSAm 2 Arc 1
+ccn Europe           one parent  mean age  25.3 d | <1 d 11.0% >7 d(8) 60.2% >30 d 25.5% | salt 2 transp 16 energy 28 fuel 3 buildi 14 shippi 16 agric 2 fires 18 | other 2 NAm 17 Eur 31 EAs 9 SAs 7 SEAs 8 MECA 2 Afr 20 CSAm 3
+ccn Europe           all parents mean age  26.6 d | <1 d  9.8% >7 d(8) 62.1% >30 d 27.1% | salt 3 transp 15 energy 27 fuel 3 buildi 16 shippi 15 agric 2 fires 19 | other 2 NAm 17 Eur 30 EAs 10 SAs 8 SEAs 8 MECA 2 Afr 21 CSAm 3
+ccn East Asia        one parent  mean age   7.1 d | <1 d 35.0% >7 d(8) 18.0% >30 d  5.5% | transp 5 energy 61 fuel 6 buildi 10 shippi 8 agric 2 fires 7 | NAm 3 Eur 2 Rus 1 EAs 77 SAs 5 SEAs 5 MECA 3 Afr 4 CSAm 1
+ccn East Asia        all parents mean age   8.0 d | <1 d 24.9% >7 d(8) 20.5% >30 d  6.0% | transp 5 energy 59 fuel 6 buildi 12 shippi 8 agric 2 fires 8 | NAm 3 Eur 2 Rus 1 EAs 76 SAs 5 SEAs 5 MECA 3 Afr 4 CSAm 1
+ccn North Atlantic   one parent  mean age  32.0 d | <1 d  3.7% >7 d(8) 75.3% >30 d 33.6% | salt 6 transp 12 energy 31 fuel 4 buildi 6 shippi 17 agric 3 fires 21 | other 6 NAm 32 Eur 5 EAs 14 SAs 10 SEAs 15 MECA 2 Afr 11 CSAm 5
+ccn North Atlantic   all parents mean age  33.3 d | <1 d  3.7% >7 d(8) 76.2% >30 d 35.5% | salt 7 transp 11 energy 31 fuel 4 buildi 7 shippi 16 agric 3 fires 22 | other 6 NAm 31 Eur 4 EAs 14 SAs 10 SEAs 15 MECA 2 Afr 12 CSAm 5
+ccn Amazon           one parent  mean age  13.6 d | <1 d  4.0% >7 d(8) 52.3% >30 d  8.9% | transp 7 energy 15 fuel 5 buildi 3 shippi 6 agric 4 fires 60 | NAm 1 SAs 1 SEAs 6 Afr 17 CSAm 75
+ccn Amazon           all parents mean age  14.6 d | <1 d  3.9% >7 d(8) 54.4% >30 d 10.5% | salt 1 transp 7 energy 14 fuel 5 buildi 4 shippi 5 agric 4 fires 61 | other 1 NAm 1 SAs 1 SEAs 6 Afr 18 CSAm 73
+ccn Southern Ocean   one parent  mean age  42.3 d | <1 d  2.8% >7 d(8) 87.8% >30 d 53.9% | salt 6 transp 9 energy 20 fuel 6 buildi 2 shippi 11 agric 5 fires 41 | other 5 NAm 1 EAs 2 SAs 2 SEAs 30 Afr 21 CSAm 39
+ccn Southern Ocean   all parents mean age  43.4 d | <1 d  2.8% >7 d(8) 87.9% >30 d 55.1% | salt 6 transp 9 energy 20 fuel 6 buildi 2 shippi 11 agric 5 fires 42 | other 5 NAm 1 EAs 2 SAs 3 SEAs 30 Afr 21 CSAm 38
+ccn tropical Pacific one parent  mean age  25.2 d | <1 d  1.0% >7 d(8) 89.1% >30 d 24.4% | salt 4 transp 11 energy 26 fuel 4 buildi 5 shippi 17 agric 4 fires 30 | other 4 NAm 8 EAs 4 SAs 7 SEAs 37 Afr 10 CSAm 30
+ccn tropical Pacific all parents mean age  26.0 d | <1 d  1.0% >7 d(8) 89.6% >30 d 26.0% | salt 4 transp 10 energy 25 fuel 3 buildi 5 shippi 17 agric 4 fires 31 | other 4 NAm 8 EAs 4 SAs 7 SEAs 37 Afr 10 CSAm 29
+ccn North Pacific    one parent  mean age  33.5 d | <1 d  3.2% >7 d(8) 79.9% >30 d 36.0% | salt 6 transp 12 energy 36 fuel 4 buildi 6 shippi 18 agric 3 fires 14 | other 4 NAm 15 Eur 7 Rus 1 EAs 23 SAs 13 SEAs 16 MECA 4 Afr 11 CSAm 5
+ccn North Pacific    all parents mean age  35.0 d | <1 d  3.2% >7 d(8) 81.2% >30 d 38.1% | salt 7 transp 11 energy 36 fuel 4 buildi 7 shippi 17 agric 3 fires 15 | other 4 NAm 14 Eur 6 Rus 1 EAs 23 SAs 14 SEAs 16 MECA 4 Afr 12 CSAm 5
+ccn tropical Atlantic one parent  mean age  15.4 d | <1 d  0.7% >7 d(8) 55.7% >30 d 11.6% | salt 2 transp 6 energy 13 fuel 3 buildi 14 shippi 8 agric 2 fires 51 | other 1 NAm 9 Eur 1 EAs 2 SAs 3 SEAs 9 Afr 59 CSAm 16
+ccn tropical Atlantic all parents mean age  16.5 d | <1 d  0.7% >7 d(8) 59.7% >30 d 12.9% | salt 2 transp 6 energy 13 fuel 3 buildi 15 shippi 8 agric 2 fires 50 | other 1 NAm 9 Eur 1 EAs 2 SAs 3 SEAs 9 Afr 59 CSAm 16
+ccn South Asia       one parent  mean age   5.9 d | <1 d 27.0% >7 d(8) 17.4% >30 d  3.3% | transp 5 energy 59 fuel 2 buildi 17 shippi 5 agric 3 fires 8 | NAm 2 EAs 3 SAs 76 SEAs 9 MECA 1 Afr 7 CSAm 2
+ccn South Asia       all parents mean age   6.7 d | <1 d 20.5% >7 d(8) 20.5% >30 d  3.8% | transp 5 energy 56 fuel 2 buildi 20 shippi 4 agric 4 fires 8 | NAm 2 EAs 4 SAs 76 SEAs 8 MECA 2 Afr 7 CSAm 2
+ccn Sahara           one parent  mean age  19.0 d | <1 d  1.4% >7 d(8) 64.8% >30 d 16.5% | salt 1 transp 12 energy 19 fuel 4 buildi 12 shippi 12 agric 2 fires 37 dust 1 | other 1 NAm 15 Eur 4 EAs 3 SAs 4 SEAs 9 MECA 2 Afr 53 CSAm 8
+ccn Sahara           all parents mean age  20.0 d | <1 d  1.4% >7 d(8) 67.4% >30 d 17.9% | salt 1 transp 11 energy 19 fuel 4 buildi 13 shippi 12 agric 2 fires 37 dust 1 | other 1 NAm 15 Eur 5 EAs 4 SAs 4 SEAs 9 MECA 2 Afr 52 CSAm 8
+
+BC column, share by age (%)
+  6.9   6.9  11.3   8.5   7.2   6.0   5.0   7.3   5.7   4.5   3.4   4.4   3.5   4.4   2.9   2.2   1.5   2.0   1.2   5.2
+  5.7   5.3   9.4   7.6   6.6   5.8   5.0   7.7   6.4   5.0   3.8   5.0   3.8   4.9   3.3   2.5   1.8   2.5   1.5   6.4
+
+left relative to the first day
+BC transport  0 3.5 d 55.74% 7.0 d 33.87% 15.0 d 16.95% 32.0 d 5.34%
+BC transport  1 3.5 d 58.98% 7.0 d 37.78% 15.0 d 19.55% 32.0 d 6.27%
+BC shipping   0 3.5 d 49.43% 7.0 d 30.05% 15.0 d 15.45% 32.0 d 4.87%
+BC shipping   1 3.5 d 51.11% 7.0 d 32.62% 15.0 d 16.74% 32.0 d 5.55%
+BC fires      0 3.5 d 72.89% 7.0 d 37.64% 15.0 d 15.58% 32.0 d 4.94%
+BC fires      1 3.5 d 73.44% 7.0 d 42.78% 15.0 d 21.22% 32.0 d 6.77%
+BC energy     0 3.5 d 38.74% 7.0 d 17.45% 15.0 d 6.90% 32.0 d 2.07%
+BC energy     1 3.5 d 57.89% 7.0 d 32.36% 15.0 d 11.85% 32.0 d 3.72%
+BC buildings  0 3.5 d 42.27% 7.0 d 20.64% 15.0 d 6.27% 32.0 d 0.99%
+BC buildings  1 3.5 d 46.83% 7.0 d 26.89% 15.0 d 9.30% 32.0 d 1.69%
+salt 0.3-1 0 3.5 d 23.19% 7.0 d 8.77% 15.0 d 2.72% 32.0 d 0.45%  mass 3.92e+08 mean age 6.0
+salt 0.3-1 1 3.5 d 27.64% 7.0 d 12.17% 15.0 d 4.68% 32.0 d 1.18%  mass 5.29e+08 mean age 10.6
+salt 1-2.5 0 3.5 d 17.71% 7.0 d 5.68% 15.0 d 1.46% 32.0 d 0.14%  mass 2.39e+09 mean age 3.6
+salt 1-2.5 1 3.5 d 23.95% 7.0 d 9.69% 15.0 d 3.64% 32.0 d 0.74%  mass 3.52e+09 mean age 6.9
+salt 2.5-10 0 3.5 d 9.88% 7.0 d 2.88% 15.0 d 0.69% 32.0 d 0.04%  mass 6.09e+09 mean age 2.4
+salt 2.5-10 1 3.5 d 14.82% 7.0 d 5.71% 15.0 d 2.15% 32.0 d 0.30%  mass 8.93e+09 mean age 4.5
+dust 0.3-1 0 3.5 d 54.27% 7.0 d 16.74% 15.0 d 6.25% 32.0 d 0.78%  mass 3.47e+08 mean age 6.6
+dust 0.3-1 1 3.5 d 70.96% 7.0 d 30.57% 15.0 d 16.46% 32.0 d 2.97%  mass 6.5e+08 mean age 12.5
+dust 1-2.5 0 3.5 d 48.13% 7.0 d 12.20% 15.0 d 3.76% 32.0 d 0.36%  mass 2.2e+09 mean age 4.8
+dust 1-2.5 1 3.5 d 73.84% 7.0 d 29.84% 15.0 d 15.13% 32.0 d 2.70%  mass 5.14e+09 mean age 9.9
+dust 2.5-10 0 3.5 d 26.83% 7.0 d 4.58% 15.0 d 0.85% 32.0 d 0.03%  mass 9.21e+09 mean age 2.8
+dust 2.5-10 1 3.5 d 51.47% 7.0 d 16.04% 15.0 d 5.34% 32.0 d 0.49%  mass 2.22e+10 mean age 5.6

@@ -1,0 +1,58 @@
+ATom SP2 rBC profiles -> data/atom_bc_profiles.npz (0.43 MB)
+
+ATom-1: units 'ng std m-3'; Black carbon mass concentration reported in ng-BC/m3 (at 1013mb pressure and 273K  temperature). 1s averages.
+   LLOD value: N/A; SP2 revisions in merge: R3 R4 R4 R3 R3 R3 R4 R5 R4 R3 R3
+ATom-2: units 'ng std m-3'; Black carbon mass concentration reported in ng-BC/m3 (at 1013mb pressure and 273K  temperature). 1s averages.
+   LLOD value: N/A; SP2 revisions in merge: R2 R2 R2 R2 R2 R2 R2 R2 R2 R2 R2
+ATom-3: units 'ng std m-3'; Black carbon mass concentration reported in ng-BC/m3 (at 1013mb pressure and 273K  temperature). 1s averages.
+   LLOD value: N/A; SP2 revisions in merge: R3 R3 R3 R3 R3 R4 R3 R2 R2 R2 R2 R2 R3
+ATom-4: units 'ng std m-3'; Black carbon mass concentration reported in ng-BC/m3 (at 1013mb pressure and 273K  temperature). 1s averages.
+   LLOD value: N/A; SP2 revisions in merge: R3 R2 R2 R2 R2 R3 R2 R2 R2 R2 R2 R2 R2
+rho_std = 1.2927 kg m-3 (1013 hPa, 273 K, dry air); ng kg-1 = ng std m-3 / rho_std
+flight scale factors from 48 L2 ICARTT headers: 1.00-1.20 (mean 1.071)
+
+profiles: 647 total; takeoff/landing flagged: 97; spanning < 3 km: 4
+10-s samples in profile bins: 103066, with valid rBC 84586 (82.1%), in-cloud (CAPS 2-4) 12196
+profile-bin means: 6245, of which exactly zero 103
+
+number of profiles (all; in parentheses without takeoff/landing)
+         basin            60-90N        20-60N       20S-20N        60-20S        90-60S     total
+ATom-1   Pacific          10 (8)       18 (14)       30 (27)       21 (18)         5 (5)        84
+ATom-1   Atlantic        11 (10)       12 (10)       15 (13)        10 (9)         0 (0)        48
+ATom-1   other             3 (2)       17 (12)         0 (0)         0 (0)         0 (0)        20
+ATom-2   Pacific           7 (4)       40 (36)       22 (18)       19 (16)         6 (6)        94
+ATom-2   Atlantic          7 (6)       13 (11)       12 (10)         6 (5)         0 (0)        38
+ATom-2   other           12 (10)         0 (0)         0 (0)         0 (0)         0 (0)        12
+ATom-3   Pacific           7 (4)       37 (32)       23 (20)       25 (22)         8 (8)       100
+ATom-3   Atlantic          8 (8)       18 (15)       17 (13)       13 (10)       12 (12)        68
+ATom-3   other           13 (12)         3 (2)         0 (0)         0 (0)         0 (0)        16
+ATom-4   Pacific           7 (4)       35 (30)       21 (18)       23 (20)         8 (8)        94
+ATom-4   Atlantic          6 (5)        11 (9)       14 (12)       17 (15)         9 (9)        57
+ATom-4   other           14 (12)         2 (0)         0 (0)         0 (0)         0 (0)        16
+all      Pacific         31 (20)     130 (112)       96 (83)       88 (76)       27 (27)       372
+all      Atlantic        32 (29)       54 (45)       58 (48)       46 (39)       21 (21)       211
+all      other           42 (36)       22 (14)         0 (0)         0 (0)         0 (0)        64
+
+median rBC over profiles (ng kg-1), all deployments, sel 0 (no takeoff/landing),
+with the number of profiles in brackets
+Pacific
+z (km)              60-90N          20-60N         20S-20N          60-20S          90-60S
+0-1              1.88 [20]      3.04 [103]       1.35 [83]      0.225 [63]     0.0415 [23]
+4-5              3.19 [15]       9.32 [93]      0.136 [82]      0.837 [68]      0.134 [18]
+8-9              2.88 [12]       2.63 [96]      0.177 [76]      0.743 [69]       1.17 [22]
+11-12             1.91 [6]      0.665 [20]     0.0608 [39]      0.493 [20]       0.253 [4]
+Atlantic
+z (km)              60-90N          20-60N         20S-20N          60-20S          90-60S
+0-1             0.518 [19]       4.03 [38]       56.4 [44]      0.697 [38]      0.176 [14]
+4-5              2.66 [25]       2.01 [43]       6.16 [44]       1.55 [36]      0.675 [16]
+8-9              3.59 [21]      0.504 [37]      0.376 [47]       1.18 [30]       4.15 [20]
+11-12             1.61 [3]        0.8 [13]      0.258 [18]       0.32 [13]               -
+all basins
+z (km)              60-90N          20-60N         20S-20N          60-20S          90-60S
+0-1               1.8 [68]         4 [152]      6.37 [127]     0.367 [101]      0.064 [37]
+4-5              3.68 [75]       4.8 [150]     0.385 [126]      1.03 [104]      0.234 [34]
+8-9              4.99 [60]      1.61 [146]     0.226 [123]      0.885 [99]       1.76 [42]
+11-12            1.91 [12]      0.723 [38]      0.102 [57]       0.46 [33]       0.253 [4]
+
+Basin check by longitude (profile mean lon):
+   Pacific profiles with -75 < lon < 25: 4; Atlantic profiles outside: 2

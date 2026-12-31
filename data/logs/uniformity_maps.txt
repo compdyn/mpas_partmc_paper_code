@@ -1,0 +1,9 @@
+radius of the averages (km): 495
+int lowest layer, height of its middle above sea level -500 to 30 m: +12.5% (66.7% of the columns)
+int lowest layer, height of its middle above sea level 30 to 300 m: +25.9% (13.5% of the columns)
+int lowest layer, height of its middle above sea level 300 to 1000 m: +32.3% (12.2% of the columns)
+int lowest layer, height of its middle above sea level 1000 to 9000 m: +40.1% (7.7% of the columns)
+fm1 lowest layer, height of its middle above sea level -500 to 30 m: +0.6% (66.7% of the columns)
+fm1 lowest layer, height of its middle above sea level 30 to 300 m: +0.3% (13.5% of the columns)
+fm1 lowest layer, height of its middle above sea level 300 to 1000 m: +0.9% (12.2% of the columns)
+fm1 lowest layer, height of its middle above sea level 1000 to 9000 m: +1.5% (7.7% of the columns)

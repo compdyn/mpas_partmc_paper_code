@@ -1,0 +1,65 @@
+AQS CSN      Cl    samples  12699, negative    55 (0.4%)
+AQS CSN      EC    samples  12056, negative     0 (0.0%)
+AQS CSN      NH4   samples  13038, negative    21 (0.2%)
+AQS CSN      NO3   samples  13040, negative     9 (0.1%)
+AQS CSN      Na    samples  13041, negative    37 (0.3%)
+AQS CSN      OC    samples  12056, negative     5 (0.0%)
+AQS CSN      SO4   samples  13040, negative     0 (0.0%)
+AQS CSN      soil  samples  12301, negative     0 (0.0%)
+AQS IMPROVE  Cl    samples  17399, negative   389 (2.2%)
+AQS IMPROVE  EC    samples  17509, negative    53 (0.3%)
+AQS IMPROVE  NO3   samples  17399, negative    27 (0.2%)
+AQS IMPROVE  Na    samples  17752, negative  1372 (7.7%)
+AQS IMPROVE  OC    samples  17509, negative    78 (0.4%)
+AQS IMPROVE  SO4   samples  17399, negative     4 (0.0%)
+AQS IMPROVE  soil  samples  17752, negative     0 (0.0%)
+read_aqs: 300 sites with at least one valid month
+CASTNET samples skipped without a standard-to-local factor: 0
+read_castnet: 95 sites with at least one valid month
+EBAS skip (unit ug N/m3, matrix pm25): DE0044R.20160101000000.20260520000000.high_vol_sampler...10y.1d.DE08L_HVS_DIGITEL_DHA-80.DE08L_IC.lev2.nc nitrate_pm10_ug_per_m3
+EBAS skip (unit ug S/m3, matrix pm25): DE0044R.20160101000000.20260520000000.high_vol_sampler...10y.1d.DE08L_HVS_DIGITEL_DHA-80.DE08L_IC.lev2.nc sulphate_total_pm10_ug_per_m3
+EBAS skip (unit ug S/m3, matrix pm25): DE0044R.20160101000000.20260520000000.high_vol_sampler...10y.1d.DE08L_HVS_DIGITEL_DHA-80.DE08L_IC.lev2.nc sulphate_corrected_pm10_ug_per_m3
+EBAS skip (unit ug N/m3, matrix pm25): DE0044R.20160101000000.20260520000000.high_vol_sampler...10y.1d.DE08L_HVS_DIGITEL_DHA-80.DE08L_IC.lev2.nc ammonium_pm10_ug_per_m3
+EBAS skip (unit ug C/m3, matrix pm10_pm25): NO0002R.20170104070000.20260917114558.low_vol_sampler..pm10_pm25.9y.1w.NO01L_kfg_no02_pm10_pm25.NO01L_NILU_sunset_002.lev2.nc organic_carbon_amean
+EBAS skip (unit ug C/m3, matrix pm10_pm25): NO0039R.20170102070000.20260310122634.low_vol_sampler..pm10_pm25.9y.1w.NO01L_kfg_no39_pm10_pm25.NO01L_NILU_sunset_002.lev2.nc organic_carbon_amean
+EBAS skip (unit ug C/m3, matrix pm10_pm25): NO0056R.20170102070000.20260309115843.low_vol_sampler..pm10_pm25.9y.1w.NO01L_kfg_no56_pm10_pm25.NO01L_NILU_sunset_002.lev2.nc organic_carbon_amean
+read_ebas: 100 sites with at least one valid month
+EANET sites without coordinates (left out): Sakaerat
+read_eanet: 30 sites with at least one valid month
+
+network  spec    sites  site-mo    median        p5       p95
+CASTNET  SO4        95     1017     0.742     0.240     1.408
+CASTNET  NO3        95     1017     0.421     0.101     1.802
+CASTNET  NH4        95     1017     0.275     0.099     0.655
+CASTNET  Na         95     1017     0.078     0.017     0.543
+CASTNET  Cl         95     1017     0.040     0.017     0.645
+CSN      SO4       145     1608     0.812     0.338     1.566
+CSN      NO3       145     1608     0.558     0.158     2.879
+CSN      NH4       145     1608     0.226     0.054     0.826
+CSN      EC        136     1461     0.596     0.228     1.456
+CSN      OC        136     1461     1.754     0.842     3.449
+CSN      Na        145     1608     0.038     0.007     0.287
+CSN      Cl        139     1540     0.074     0.015     0.442
+CSN      soil      136     1499     0.487     0.176     2.169
+EANET    SO4        30      316     2.135     0.155     8.423
+EANET    NO3        30      302     1.055     0.041     5.678
+EANET    NH4        30      305     0.470     0.060     1.888
+EANET    Na         30      312     0.510     0.050     4.262
+EANET    Cl         30      297     0.550     0.020     6.984
+EBAS     SO4        82      928     0.887     0.177     2.380
+EBAS     NO3        74      831     0.508     0.063     2.807
+EBAS     NH4        65      732     0.317     0.020     1.492
+EBAS     EC         41      450     0.145     0.034     0.514
+EBAS     OC         41      451     1.704     0.368     3.264
+EBAS     Na         65      736     0.156     0.026     1.999
+EBAS     Cl         61      686     0.172     0.012     3.591
+EBAS     nssSO4     68      771     0.729     0.136     2.495
+IMPROVE  SO4       153     1661     0.437     0.137     1.096
+IMPROVE  NO3       153     1661     0.186     0.042     1.051
+IMPROVE  EC        155     1666     0.124     0.031     0.499
+IMPROVE  OC        155     1666     0.727     0.146     2.248
+IMPROVE  Na        154     1666     0.030     0.004     0.287
+IMPROVE  Cl        153     1661     0.020     0.003     0.408
+IMPROVE  soil      154     1666     0.376     0.053     2.502
+
+wrote data/surface_obs_2022.npz: 525 sites, conc shape (525, 12, 9)

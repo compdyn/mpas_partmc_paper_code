@@ -1,0 +1,18 @@
+scale factor of the archive: mean 1.070, range 1.00 to 1.20
+ratio of the mean model profile to the mean measured profile (same profiles and bins): cores of 90-550 nm (all BC)
+basin     band        prof         0-4  km           4-8  km           8-12 km  
+Pacific   60-90N        20     1.2 (   2.5)     1.5 (   3.4)     4.4 (   8.4)
+Pacific   20-60N       112     0.6 (   1.2)     0.8 (   1.6)     3.9 (   7.0)
+Pacific   20S-20N       83     2.2 (   3.8)    13.8 (  24.6)    15.7 (  28.1)
+Pacific   60-20S        76     1.0 (   1.8)     2.3 (   3.8)     1.6 (   2.8)
+Pacific   90-60S        27     1.6 (   3.4)     2.7 (   4.6)     3.2 (   5.5)
+Atlantic  60-90N        29     1.9 (   4.1)     1.6 (   3.5)     5.7 (  10.0)
+Atlantic  20-60N        45     1.0 (   1.9)     2.7 (   5.4)    10.0 (  18.7)
+Atlantic  20S-20N       48     0.5 (   0.7)     2.6 (   4.0)    61.9 (  96.8)
+Atlantic  60-20S        39     1.6 (   2.8)     2.5 (   4.3)     7.3 (  13.1)
+Atlantic  90-60S        21     1.1 (   2.2)     1.5 (   2.7)     1.8 (   3.0)
+0-4 km: median ratio over the ten regions 1.1, range 0.5 to 2.2 (all BC: 2.4, 0.7 to 4.1); simulated share in 90-550 nm: median 0.48, 0.41 to 0.74
+4-8 km: median ratio over the ten regions 2.4, range 0.8 to 13.8 (all BC: 3.9, 1.6 to 24.6); simulated share in 90-550 nm: median 0.54, 0.42 to 0.65
+8-12 km: median ratio over the ten regions 5.1, range 1.6 to 61.9 (all BC: 9.2, 2.8 to 96.8); simulated share in 90-550 nm: median 0.53, 0.48 to 0.63
+share of the BC mass above 5 km: 31.1%
+BC burden from the gridded monthly means: 0.206 Tg

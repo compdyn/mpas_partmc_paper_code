@@ -1,0 +1,13 @@
+# Test values of gas dry deposition velocity (m/s) for PMC_GAS_DRYDEP.
+# Round numbers of typical size, not from a deposition scheme.
+SO2     0.005
+O3      0.004
+HNO3    0.02
+NH3     0.01
+NO2     0.002
+H2O2    0.01
+HCHO    0.005
+# DMS products for PMC_DMS_CHEM=1, soluble: as HNO3/H2O2 in size
+MSA     0.01
+DMSO    0.005
+DMSO2   0.005

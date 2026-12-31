@@ -1,0 +1,2 @@
+0.1% resolved 116 per cm3; grid cell +7.1%, below and above 1 um +3.5%, below 0.1, 0.1-1, above 1 um +3.8%
+0.3% resolved 256 per cm3; grid cell +12.4%, below and above 1 um +10.8%, below 0.1, 0.1-1, above 1 um +3.6%

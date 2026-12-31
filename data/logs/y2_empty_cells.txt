@@ -1,0 +1,149 @@
+01 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 4 0 2252906 0
+   empty: cell 6307 level 11 height 1177 m lat -49.4 lon 39.4
+   empty: cell 19437 level 3 height 142 m lat -51.1 lon 94.6
+   empty: cell 24579 level 11 height 1177 m lat -41.0 lon 92.6
+   empty: cell 36820 level 10 height 994 m lat -53.1 lon 33.7
+02 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 0 0 2252910 0
+03 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 9733 level 8 height 676 m lat -49.9 lon 358.9
+04 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 2 0 2252908 0
+   empty: cell 25533 level 8 height 676 m lat -50.4 lon 115.6
+   empty: cell 26298 level 3 height 142 m lat -57.6 lon 215.4
+05 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 4 0 2252906 0
+   empty: cell 38 level 5 height 313 m lat -58.3 lon 149.0
+   empty: cell 6347 level 11 height 1177 m lat -45.6 lon 111.5
+   empty: cell 19764 level 7 height 540 m lat -57.9 lon 181.9
+   empty: cell 36931 level 4 height 221 m lat -53.1 lon 105.7
+06 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 2 0 2252908 0
+   empty: cell 23722 level 7 height 540 m lat -65.2 lon 165.8
+   empty: cell 32346 level 5 height 313 m lat -64.4 lon 153.7
+07 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 6 0 2252904 0
+   empty: cell 2233 level 10 height 994 m lat -57.4 lon 164.0
+   empty: cell 23641 level 9 height 827 m lat -52.3 lon 157.2
+   empty: cell 31525 level 5 height 313 m lat -48.6 lon 75.5
+   empty: cell 32362 level 7 height 540 m lat -61.8 lon 161.8
+   empty: cell 37755 level 4 height 221 m lat -62.8 lon 155.6
+   empty: cell 37755 level 7 height 540 m lat -62.8 lon 155.6
+08 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 6 0 2252904 0
+   empty: cell 2109 level 7 height 540 m lat -49.2 lon 89.3
+   empty: cell 19451 level 5 height 313 m lat -50.1 lon 122.4
+   empty: cell 19460 level 8 height 676 m lat -47.0 lon 133.0
+   empty: cell 24021 level 7 height 540 m lat -58.4 lon 205.7
+   empty: cell 28287 level 7 height 540 m lat -48.1 lon 123.6
+   empty: cell 31983 level 9 height 827 m lat -63.9 lon 290.8
+09 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 2 0 2252908 0
+   empty: cell 36958 level 9 height 827 m lat -46.5 lon 110.7
+   empty: cell 37078 level 8 height 676 m lat -55.7 lon 195.9
+10 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 3 0 2252907 0
+   empty: cell 14060 level 8 height 676 m lat -55.0 lon 262.8
+   empty: cell 28411 level 7 height 540 m lat -60.7 lon 252.5
+   empty: cell 37060 level 9 height 827 m lat -56.8 lon 265.2
+11 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 4 0 2252906 0
+   empty: cell 19763 level 9 height 827 m lat -58.9 lon 182.9
+   empty: cell 31200 level 4 height 221 m lat -54.4 lon 356.5
+   empty: cell 32328 level 9 height 827 m lat -62.5 lon 138.2
+   empty: cell 32340 level 7 height 613 m lat -68.0 lon 151.7
+12 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 7 0 2252903 0
+   empty: cell 2242 level 8 height 676 m lat -57.4 lon 134.1
+   empty: cell 7049 level 6 height 420 m lat -63.3 lon 153.5
+   empty: cell 23656 level 5 height 313 m lat -52.5 lon 144.1
+   empty: cell 31270 level 3 height 142 m lat -55.1 lon 17.3
+   empty: cell 32646 level 11 height 1177 m lat -51.6 lon 206.6
+   empty: cell 36839 level 5 height 313 m lat -50.4 lon 41.9
+   empty: cell 40513 level 11 height 1197 m lat -49.6 lon 67.8
+13 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 7 0 2252903 0
+   empty: cell 4684 level 10 height 994 m lat -62.9 lon 279.8
+   empty: cell 6912 level 9 height 827 m lat -54.0 lon 83.8
+   empty: cell 15117 level 6 height 420 m lat -61.1 lon 68.8
+   empty: cell 19427 level 8 height 676 m lat -43.7 lon 97.6
+   empty: cell 28415 level 5 height 313 m lat -61.5 lon 251.1
+   empty: cell 33880 level 7 height 540 m lat -46.4 lon 18.0
+   empty: cell 39959 level 9 height 827 m lat -60.5 lon 194.2
+14 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 32610 level 9 height 827 m lat -50.8 lon 236.9
+15 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 14016 level 5 height 313 m lat -54.0 lon 121.5
+16 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 2 0 2252908 0
+   empty: cell 11085 level 7 height 540 m lat -63.5 lon 39.8
+   empty: cell 32616 level 7 height 540 m lat -53.3 lon 229.4
+17 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 3 0 2252907 0
+   empty: cell 7098 level 8 height 676 m lat -56.8 lon 210.1
+   empty: cell 9930 level 5 height 313 m lat -64.9 lon 163.2
+   empty: cell 37759 level 11 height 1177 m lat -53.6 lon 154.1
+18 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 31514 level 3 height 142 m lat -56.1 lon 89.6
+19 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 0 0 2252910 0
+20 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 12128 level 5 height 313 m lat -52.6 lon 19.9
+21 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 22552 level 5 height 313 m lat -49.9 lon 354.2
+22 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 9327 level 4 height 221 m lat 81.9 lon 157.0
+23 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 0 0 2252910 0
+24 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 0 0 2252910 0
+25 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 0 0 2252910 0
+26 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 26292 level 6 height 420 m lat -56.2 lon 224.6
+27 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 0 0 2252910 0
+28 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 7469 level 11 height 1177 m lat -42.5 lon 357.0
+29 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 0 0 2252910 0
+30 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 0 0 2252910 0
+31 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 23683 level 7 height 540 m lat -58.5 lon 123.8
+32 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 9082 level 8 height 676 m lat -50.7 lon 99.2
+33 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 0 0 2252910 0
+34 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 2 0 2252908 0
+   empty: cell 5375 level 3 height 142 m lat -46.5 lon 85.7
+   empty: cell 37035 level 10 height 994 m lat -49.4 lon 257.0
+35 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 3 0 2252907 0
+   empty: cell 19276 level 3 height 142 m lat -50.0 lon 59.9
+   empty: cell 22913 level 7 height 541 m lat -48.9 lon 66.4
+   empty: cell 32277 level 9 height 827 m lat -50.8 lon 164.9
+36 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 0 0 2252910 0
+37 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 3 0 2252907 0
+   empty: cell 1512 level 9 height 827 m lat -47.4 lon 47.4
+   empty: cell 6293 level 8 height 676 m lat -54.7 lon 340.6
+   empty: cell 37073 level 6 height 420 m lat -57.0 lon 189.1
+38 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 2 0 2252908 0
+   empty: cell 6981 level 11 height 1177 m lat -56.8 lon 282.1
+   empty: cell 36817 level 10 height 994 m lat -54.1 lon 36.3
+39 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 6 0 2252904 0
+   empty: cell 5606 level 7 height 540 m lat -40.4 lon 131.1
+   empty: cell 9067 level 7 height 540 m lat -45.5 lon 108.5
+   empty: cell 13992 level 10 height 994 m lat -47.5 lon 39.5
+   empty: cell 25504 level 8 height 676 m lat -56.1 lon 42.0
+   empty: cell 37703 level 8 height 676 m lat -57.4 lon 283.7
+   empty: cell 37703 level 13 height 1595 m lat -57.4 lon 283.7
+40 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 4 0 2252906 0
+   empty: cell 10233 level 6 height 420 m lat -53.2 lon 111.2
+   empty: cell 22972 level 7 height 540 m lat -58.1 lon 98.1
+   empty: cell 24041 level 8 height 676 m lat -63.8 lon 214.3
+   empty: cell 35207 level 7 height 541 m lat -67.9 lon 165.0
+41 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 1 0 2252909 0
+   empty: cell 25986 level 3 height 142 m lat 56.2 lon 325.5
+42 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 5 0 2252905 0
+   empty: cell 5621 level 9 height 827 m lat -44.5 lon 140.7
+   empty: cell 23369 level 4 height 221 m lat -59.1 lon 314.7
+   empty: cell 23953 level 9 height 827 m lat -65.7 lon 243.1
+   empty: cell 35110 level 10 height 994 m lat -66.8 lon 267.2
+   empty: cell 35123 level 7 height 540 m lat -67.2 lon 274.9
+43 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 6 0 2252904 0
+   empty: cell 4923 level 10 height 994 m lat -64.4 lon 221.0
+   empty: cell 9244 level 8 height 676 m lat -57.0 lon 183.0
+   empty: cell 23712 level 8 height 676 m lat -65.2 lon 158.6
+   empty: cell 32312 level 8 height 676 m lat -55.6 lon 133.0
+   empty: cell 32346 level 7 height 540 m lat -64.4 lon 153.7
+   empty: cell 39813 level 6 height 420 m lat -48.0 lon 132.7
+44 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 3 0 2252907 0
+   empty: cell 28143 level 10 height 994 m lat -48.1 lon 30.5
+   empty: cell 31576 level 8 height 676 m lat -60.1 lon 62.9
+   empty: cell 36944 level 6 height 420 m lat -49.4 lon 113.0
+45 files 512 cells 2252910 with 0, 1-9, 10-40, >40 particles: 4 0 2252906 0
+   empty: cell 9225 level 6 height 420 m lat -60.3 lon 268.5
+   empty: cell 32314 level 5 height 313 m lat -55.1 lon 136.8
+   empty: cell 35202 level 8 height 676 m lat -66.8 lon 174.9
+   empty: cell 39965 level 7 height 540 m lat -59.6 lon 177.3
+all snapshots: cells 101380950 with 0, 1-9, 10-40, >40 particles: 102 0 101380848 0
+Tue Dec 29 12:39:58 AM PST 2026

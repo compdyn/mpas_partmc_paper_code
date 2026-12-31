@@ -1,0 +1,13 @@
+edge 0: flux -23.3 e-3, length 0.056, flux density -0.419
+edge 1: flux -4.9 e-3, length 0.097, flux density -0.051
+edge 2: flux 50.3 e-3, length 0.088, flux density 0.569
+edge 3: flux 18.0 e-3, length 0.105, flux density 0.171
+edge 4: flux -3.7 e-3, length 0.016, flux density -0.238
+edge 5: flux -36.4 e-3, length 0.120, flux density -0.304
+cell 23: 6 edges, fluxes (1e-3) [-23.3  -4.9  50.3  18.   -3.7 -36.4], sum 0.0e+00
+rt h [480.5 240.3 120.2  60.1] RMS error (km) [205.74  74.49  26.37   9.49] in cell spacings [0.428 0.31  0.219 0.158] order [1.47 1.5  1.47]
+   with a time step four times smaller [199.22  70.83  25.29   9.02] velocity error (%) [3.58 1.83 0.92 0.46]
+   120 km, 50/90/99/100% of the particles (km): [ 14.4  40.6  86.3 365.6]
+interp h [480.5 240.3 120.2  60.1] RMS error (km) [55.84 14.06  3.53  0.89] in cell spacings [0.116 0.059 0.029 0.015] order [1.99 1.99 1.99]
+   with a time step four times smaller [56.85 14.31  3.59  0.9 ] velocity error (%) [0.27 0.07 0.02 0.  ]
+   120 km, 50/90/99/100% of the particles (km): [ 2.3  6.1  7.3 21. ]

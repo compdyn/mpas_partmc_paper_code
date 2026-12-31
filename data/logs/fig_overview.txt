@@ -1,0 +1,3 @@
+mesh cells 1002 visible 474 particles 520
+cell 580 at 42.2 N, -67.0 E; reconstructed velocity departs from its mean by at most 14%; divergence/|flux| 0.04
+edge fluxes (relative) [ 1.    0.32 -0.64 -0.91 -0.11  0.47]

@@ -1,0 +1,862 @@
+PartMC particles step 1: L2 rel err = 0.107828040675020, Poisson level = 0.233167664983595, total rel diff = 0.865616580858138E-05, moved frac = 0.130145073942713
+PartMC uniform step 1: background number L2 rel err = 0.107828040675020, Poisson level = 0.233167664983595
+PartMC particles step 1: n_part per cell mean/min/max = 20 10 40
+PartMC particles step 1: per-level L2 rel err mean = 0.108691355854843, worst = 0.135443117558078 at level 33
+PartMC particles step 1: worst level total rel diff = 0.951521749572359E-03 at level 31, sampling std = 0.122824095158031E-02
+PartMC lagrangian step 1: particles held at the top or bottom = 2, removed by thinning so far = 142, added by splitting so far = 18156
+PartMC particles step 2: L2 rel err = 0.138552938079556, Poisson level = 0.233081108462907, total rel diff = 0.854519821732288E-05, moved frac = 0.128865619206816
+PartMC uniform step 2: background number L2 rel err = 0.138552938079556, Poisson level = 0.233081108462907
+PartMC particles step 2: n_part per cell mean/min/max = 20 10 40
+PartMC particles step 2: per-level L2 rel err mean = 0.138227149054451, worst = 0.166735248603452 at level 33
+PartMC particles step 2: worst level total rel diff = -0.119188972762008E-02 at level 10, sampling std = 0.108401799919228E-02
+PartMC lagrangian step 2: particles held at the top or bottom = 0, removed by thinning so far = 463, added by splitting so far = 66209
+PartMC particles step 12: L2 rel err = 0.191307264529371, Poisson level = 0.231828752598758, total rel diff = 0.864645614428466E-05, moved frac = 0.126324606454227
+PartMC uniform step 12: background number L2 rel err = 0.191307264529371, Poisson level = 0.231828752598758
+PartMC particles step 12: n_part per cell mean/min/max = 20 10 40
+PartMC particles step 12: per-level L2 rel err mean = 0.184072590696676, worst = 0.203470167568808 at level 17
+PartMC particles step 12: worst level total rel diff = 0.137555660597899E-02 at level 22, sampling std = 0.118993005532775E-02
+PartMC lagrangian step 12: particles held at the top or bottom = 0, removed by thinning so far = 15675, added by splitting so far = 670951
+PartMC particles step 24: L2 rel err = 0.196776141771320, Poisson level = 0.230862226994203, total rel diff = 0.865893999745777E-05, moved frac = 0.125189293140959
+PartMC uniform step 24: background number L2 rel err = 0.196776141771320, Poisson level = 0.230862226994203
+PartMC particles step 24: n_part per cell mean/min/max = 20 10 40
+PartMC particles step 24: per-level L2 rel err mean = 0.189909784225421, worst = 0.208164810148653 at level 31
+PartMC particles step 24: worst level total rel diff = -0.152559594366175E-02 at level 25, sampling std = 0.117624939319087E-02
+PartMC lagrangian step 24: particles held at the top or bottom = 1, removed by thinning so far = 49116, added by splitting so far = 1182917
+PartMC particles step 36: L2 rel err = 0.199786890546655, Poisson level = 0.230227470149104, total rel diff = 0.941351963001542E-05, moved frac = 0.125104042655100
+PartMC uniform step 36: background number L2 rel err = 0.199786890546655, Poisson level = 0.230227470149104
+PartMC particles step 36: n_part per cell mean/min/max = 20 10 40
+PartMC particles step 36: per-level L2 rel err mean = 0.193230659226230, worst = 0.210856717535626 at level 31
+PartMC particles step 36: worst level total rel diff = 0.253066944576719E-02 at level 7, sampling std = 0.117226959222407E-02
+PartMC lagrangian step 36: particles held at the top or bottom = 0, removed by thinning so far = 96973, added by splitting so far = 1584001
+PartMC particles step 48: L2 rel err = 0.201987053209964, Poisson level = 0.229773465585327, total rel diff = 0.828165018007415E-05, moved frac = 0.125034634685553
+PartMC uniform step 48: background number L2 rel err = 0.201987053209964, Poisson level = 0.229773465585327
+PartMC particles step 48: n_part per cell mean/min/max = 20 10 40
+PartMC particles step 48: per-level L2 rel err mean = 0.195621665787315, worst = 0.213819219334070 at level 31
+PartMC particles step 48: worst level total rel diff = -0.223046253132708E-02 at level 19, sampling std = 0.118333806171809E-02
+PartMC lagrangian step 48: particles held at the top or bottom = 0, removed by thinning so far = 157469, added by splitting so far = 1928210
+PartMC particles step 60: L2 rel err = 0.203987932956428, Poisson level = 0.229451613512864, total rel diff = 0.845919832833135E-05, moved frac = 0.125230516327457
+PartMC uniform step 60: background number L2 rel err = 0.203987932956428, Poisson level = 0.229451613512864
+PartMC particles step 60: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 60: per-level L2 rel err mean = 0.197805517360623, worst = 0.214616072500467 at level 32
+PartMC level step 60: level 1 total rel diff = 0.979795620804635E-03, share of total = 0.554739413920245E-02
+PartMC level step 60: level 2 total rel diff = -0.112600024528153E-02, share of total = 0.697310443490041E-02
+PartMC level step 60: level 3 total rel diff = 0.463448492929341E-03, share of total = 0.842558608879857E-02
+PartMC level step 60: level 4 total rel diff = -0.113085502235222E-02, share of total = 0.990136961254869E-02
+PartMC level step 60: level 5 total rel diff = 0.357353458922072E-03, share of total = 0.113938883818298E-01
+PartMC level step 60: level 6 total rel diff = 0.542151338332575E-03, share of total = 0.128957543316521E-01
+PartMC level step 60: level 7 total rel diff = -0.552036300733638E-03, share of total = 0.143963549699688E-01
+PartMC level step 60: level 8 total rel diff = -0.996196330704802E-05, share of total = 0.158868198482673E-01
+PartMC level step 60: level 9 total rel diff = 0.336268563942088E-03, share of total = 0.173561518891896E-01
+PartMC level step 60: level 10 total rel diff = -0.358260707981395E-03, share of total = 0.187919479822346E-01
+PartMC level step 60: level 11 total rel diff = -0.224468583794768E-03, share of total = 0.201833506430087E-01
+PartMC level step 60: level 12 total rel diff = -0.178338309343662E-03, share of total = 0.215210868369014E-01
+PartMC level step 60: level 13 total rel diff = 0.104925017112634E-02, share of total = 0.227974363869879E-01
+PartMC level step 60: level 14 total rel diff = -0.106932652621261E-02, share of total = 0.240043782760382E-01
+PartMC level step 60: level 15 total rel diff = 0.617436279595207E-03, share of total = 0.251361061752278E-01
+PartMC level step 60: level 16 total rel diff = -0.395325035015714E-03, share of total = 0.261878881153516E-01
+PartMC level step 60: level 17 total rel diff = 0.113785366823005E-02, share of total = 0.271484376744740E-01
+PartMC level step 60: level 18 total rel diff = 0.861239870095787E-03, share of total = 0.280109199996132E-01
+PartMC level step 60: level 19 total rel diff = -0.188862574789006E-02, share of total = 0.287686488071424E-01
+PartMC level step 60: level 20 total rel diff = 0.323194956663997E-05, share of total = 0.294148477178046E-01
+PartMC level step 60: level 21 total rel diff = -0.332484612302952E-03, share of total = 0.299429533385640E-01
+PartMC level step 60: level 22 total rel diff = 0.453250671299088E-03, share of total = 0.303437676065473E-01
+PartMC level step 60: level 23 total rel diff = 0.142175967920544E-03, share of total = 0.306147854501444E-01
+PartMC level step 60: level 24 total rel diff = 0.126083494941853E-02, share of total = 0.307598451308353E-01
+PartMC level step 60: level 25 total rel diff = -0.377578375380105E-03, share of total = 0.307807218770706E-01
+PartMC level step 60: level 26 total rel diff = -0.768736264905368E-03, share of total = 0.306766320728862E-01
+PartMC level step 60: level 27 total rel diff = 0.113480480931960E-02, share of total = 0.304453076809367E-01
+PartMC level step 60: level 28 total rel diff = -0.213463991061236E-02, share of total = 0.300925612603984E-01
+PartMC level step 60: level 29 total rel diff = 0.312584347760270E-03, share of total = 0.296124883652974E-01
+PartMC level step 60: level 30 total rel diff = 0.674587017025052E-03, share of total = 0.290050783434564E-01
+PartMC level step 60: level 31 total rel diff = 0.579611531503765E-04, share of total = 0.282599714490490E-01
+PartMC level step 60: level 32 total rel diff = 0.165138068559445E-03, share of total = 0.273688829770249E-01
+PartMC level step 60: level 33 total rel diff = 0.794960680268408E-03, share of total = 0.263400283062035E-01
+PartMC level step 60: level 34 total rel diff = -0.874990517149232E-03, share of total = 0.251643622582978E-01
+PartMC level step 60: level 35 total rel diff = 0.361602528358373E-03, share of total = 0.238795752223350E-01
+PartMC level step 60: level 36 total rel diff = -0.929486052425599E-04, share of total = 0.225088833860093E-01
+PartMC level step 60: level 37 total rel diff = -0.122543922556617E-03, share of total = 0.210672491378575E-01
+PartMC level step 60: level 38 total rel diff = 0.177184972435906E-03, share of total = 0.195941652644418E-01
+PartMC level step 60: level 39 total rel diff = 0.491440560845824E-04, share of total = 0.180121401864416E-01
+PartMC level step 60: level 40 total rel diff = -0.683209814749119E-04, share of total = 0.164116802724505E-01
+PartMC level step 60: level 41 total rel diff = 0.148132768624132E-03, share of total = 0.148206891950508E-01
+PartMC level step 60: level 42 total rel diff = -0.806512649066948E-03, share of total = 0.129682003388334E-01
+PartMC level step 60: level 43 total rel diff = 0.127554489699255E-03, share of total = 0.110623104284186E-01
+PartMC level step 60: level 44 total rel diff = 0.250621829879005E-03, share of total = 0.942941889913124E-02
+PartMC level step 60: level 45 total rel diff = 0.140522784065400E-03, share of total = 0.804923209642818E-02
+PartMC level step 60: level 46 total rel diff = -0.840283498040661E-03, share of total = 0.688215896276079E-02
+PartMC level step 60: level 47 total rel diff = 0.133728527635291E-02, share of total = 0.589627617046273E-02
+PartMC level step 60: level 48 total rel diff = -0.221902725967560E-04, share of total = 0.505734930844161E-02
+PartMC level step 60: level 49 total rel diff = -0.769966235483976E-03, share of total = 0.434024389237588E-02
+PartMC level step 60: level 50 total rel diff = 0.471644234860680E-03, share of total = 0.372761301726742E-02
+PartMC level step 60: level 51 total rel diff = 0.928007698146605E-04, share of total = 0.320408471323678E-02
+PartMC level step 60: level 52 total rel diff = 0.353760706782724E-03, share of total = 0.275554135351508E-02
+PartMC level step 60: level 53 total rel diff = -0.591331589663735E-03, share of total = 0.237307133135271E-02
+PartMC level step 60: level 54 total rel diff = 0.401482561581679E-03, share of total = 0.204551757882415E-02
+PartMC level step 60: level 55 total rel diff = -0.339083515992433E-03, share of total = 0.176574081651050E-02
+PartMC particles step 60: worst level total rel diff = -0.213463991061236E-02 at level 28, sampling std = 0.117020050611750E-02
+PartMC lagrangian step 60: particles held at the top or bottom = 0, removed by thinning so far = 227302, added by splitting so far = 2235089
+PartMC particles step 72: L2 rel err = 0.205851154459971, Poisson level = 0.229213432993027, total rel diff = 0.962297096071907E-05, moved frac = 0.125430179967191
+PartMC uniform step 72: background number L2 rel err = 0.205851154459971, Poisson level = 0.229213432993027
+PartMC particles step 72: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 72: per-level L2 rel err mean = 0.199771681198292, worst = 0.217202818698297 at level 32
+PartMC particles step 72: worst level total rel diff = -0.177485564341828E-02 at level 2, sampling std = 0.118547476227956E-02
+PartMC lagrangian step 72: particles held at the top or bottom = 0, removed by thinning so far = 305870, added by splitting so far = 2518764
+PartMC particles step 84: L2 rel err = 0.207451893880009, Poisson level = 0.229048383988595, total rel diff = 0.919019734830109E-05, moved frac = 0.125952242431056
+PartMC uniform step 84: background number L2 rel err = 0.207451893880009, Poisson level = 0.229048383988595
+PartMC particles step 84: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 84: per-level L2 rel err mean = 0.201565542268860, worst = 0.218465137564839 at level 32
+PartMC particles step 84: worst level total rel diff = 0.144392669727078E-02 at level 47, sampling std = 0.100280185829867E-02
+PartMC lagrangian step 84: particles held at the top or bottom = 0, removed by thinning so far = 391282, added by splitting so far = 2782994
+PartMC particles step 96: L2 rel err = 0.208880057661179, Poisson level = 0.228929653897653, total rel diff = 0.787245717973417E-05, moved frac = 0.126390766048680
+PartMC uniform step 96: background number L2 rel err = 0.208880057661179, Poisson level = 0.228929653897653
+PartMC particles step 96: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 96: per-level L2 rel err mean = 0.203219774184379, worst = 0.219361814569390 at level 32
+PartMC particles step 96: worst level total rel diff = 0.176826454170320E-02 at level 24, sampling std = 0.115636479899909E-02
+PartMC lagrangian step 96: particles held at the top or bottom = 0, removed by thinning so far = 483409, added by splitting so far = 3035928
+PartMC particles step 108: L2 rel err = 0.210130057480661, Poisson level = 0.228854531274320, total rel diff = 0.644791070475303E-05, moved frac = 0.126336329666229
+PartMC uniform step 108: background number L2 rel err = 0.210130057480661, Poisson level = 0.228854531274321
+PartMC particles step 108: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 108: per-level L2 rel err mean = 0.204561539150514, worst = 0.219802668392261 at level 2
+PartMC particles step 108: worst level total rel diff = 0.218876859900607E-02 at level 24, sampling std = 0.115379317010951E-02
+PartMC lagrangian step 108: particles held at the top or bottom = 1, removed by thinning so far = 582648, added by splitting so far = 3277791
+PartMC particles step 120: L2 rel err = 0.211035919196333, Poisson level = 0.228792180861789, total rel diff = 0.428681683119955E-05, moved frac = 0.125831041469544
+PartMC uniform step 120: background number L2 rel err = 0.211035919196334, Poisson level = 0.228792180861789
+PartMC particles step 120: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 120: per-level L2 rel err mean = 0.205721233494070, worst = 0.222316928493645 at level 2
+PartMC level step 120: level 1 total rel diff = 0.390714242302082E-03, share of total = 0.555943899758430E-02
+PartMC level step 120: level 2 total rel diff = -0.451319873237765E-03, share of total = 0.698363764838694E-02
+PartMC level step 120: level 3 total rel diff = 0.852771808304675E-03, share of total = 0.843575334908465E-02
+PartMC level step 120: level 4 total rel diff = 0.315216116893779E-03, share of total = 0.991171774883782E-02
+PartMC level step 120: level 5 total rel diff = -0.291892375513414E-03, share of total = 0.114040380011134E-01
+PartMC level step 120: level 6 total rel diff = -0.192074059309677E-02, share of total = 0.129052608575004E-01
+PartMC level step 120: level 7 total rel diff = 0.200522744486364E-02, share of total = 0.144041552179783E-01
+PartMC level step 120: level 8 total rel diff = 0.319337593144287E-03, share of total = 0.158925195874995E-01
+PartMC level step 120: level 9 total rel diff = 0.774846646127703E-03, share of total = 0.173590906024244E-01
+PartMC level step 120: level 10 total rel diff = -0.139554375631079E-02, share of total = 0.187926213873111E-01
+PartMC level step 120: level 11 total rel diff = 0.522776361931321E-03, share of total = 0.201824231376210E-01
+PartMC level step 120: level 12 total rel diff = 0.131417622572716E-02, share of total = 0.215195454479014E-01
+PartMC level step 120: level 13 total rel diff = -0.159333146266771E-02, share of total = 0.227958051188505E-01
+PartMC level step 120: level 14 total rel diff = -0.599783381902363E-03, share of total = 0.240037957888171E-01
+PartMC level step 120: level 15 total rel diff = -0.306786634618805E-03, share of total = 0.251356028050489E-01
+PartMC level step 120: level 16 total rel diff = 0.319909259767215E-04, share of total = 0.261868054080416E-01
+PartMC level step 120: level 17 total rel diff = 0.923436429070001E-04, share of total = 0.271478203148069E-01
+PartMC level step 120: level 18 total rel diff = 0.138863630895503E-02, share of total = 0.280113906596723E-01
+PartMC level step 120: level 19 total rel diff = -0.145653822514191E-02, share of total = 0.287704566211869E-01
+PartMC level step 120: level 20 total rel diff = 0.399896555883350E-03, share of total = 0.294180427202299E-01
+PartMC level step 120: level 21 total rel diff = 0.155759959062030E-03, share of total = 0.299470645434871E-01
+PartMC level step 120: level 22 total rel diff = -0.241245040488058E-03, share of total = 0.303480917080306E-01
+PartMC level step 120: level 23 total rel diff = -0.500931798240734E-03, share of total = 0.306168090292925E-01
+PartMC level step 120: level 24 total rel diff = 0.141101382176867E-02, share of total = 0.307619307002110E-01
+PartMC level step 120: level 25 total rel diff = -0.705043390113902E-03, share of total = 0.307834046137945E-01
+PartMC level step 120: level 26 total rel diff = -0.791114027920425E-05, share of total = 0.306772448802685E-01
+PartMC level step 120: level 27 total rel diff = 0.167315538446289E-03, share of total = 0.304450849439795E-01
+PartMC level step 120: level 28 total rel diff = 0.624953832790709E-04, share of total = 0.300909382984628E-01
+PartMC level step 120: level 29 total rel diff = -0.846562071417534E-03, share of total = 0.296107254214561E-01
+PartMC level step 120: level 30 total rel diff = -0.534260352169635E-05, share of total = 0.290025479652584E-01
+PartMC level step 120: level 31 total rel diff = -0.855476402658262E-03, share of total = 0.282559203233714E-01
+PartMC level step 120: level 32 total rel diff = 0.123149760239638E-02, share of total = 0.273654189134013E-01
+PartMC level step 120: level 33 total rel diff = 0.825442687587552E-03, share of total = 0.263344750318165E-01
+PartMC level step 120: level 34 total rel diff = -0.355315005007295E-05, share of total = 0.251643269986851E-01
+PartMC level step 120: level 35 total rel diff = -0.891762656995976E-03, share of total = 0.238808488053951E-01
+PartMC level step 120: level 36 total rel diff = 0.223150669626415E-03, share of total = 0.225067179821531E-01
+PartMC level step 120: level 37 total rel diff = 0.206635248662712E-03, share of total = 0.210637660501182E-01
+PartMC level step 120: level 38 total rel diff = -0.495081780536588E-03, share of total = 0.195839296374601E-01
+PartMC level step 120: level 39 total rel diff = 0.140872638033374E-02, share of total = 0.180166905562703E-01
+PartMC level step 120: level 40 total rel diff = -0.541468378257748E-03, share of total = 0.164099400996571E-01
+PartMC level step 120: level 41 total rel diff = 0.322389045535498E-03, share of total = 0.148005580137863E-01
+PartMC level step 120: level 42 total rel diff = -0.163138511182648E-02, share of total = 0.129621981322833E-01
+PartMC level step 120: level 43 total rel diff = 0.745153060240700E-03, share of total = 0.110561570746292E-01
+PartMC level step 120: level 44 total rel diff = 0.262099351305833E-03, share of total = 0.942477054236057E-02
+PartMC level step 120: level 45 total rel diff = 0.219502176529662E-03, share of total = 0.804527653600028E-02
+PartMC level step 120: level 46 total rel diff = -0.380165860618509E-03, share of total = 0.687855821754528E-02
+PartMC level step 120: level 47 total rel diff = 0.929416761326962E-03, share of total = 0.589345435069389E-02
+PartMC level step 120: level 48 total rel diff = 0.127392673853199E-03, share of total = 0.505455830254745E-02
+PartMC level step 120: level 49 total rel diff = -0.247022713404155E-03, share of total = 0.433753658628448E-02
+PartMC level step 120: level 50 total rel diff = 0.124286368038629E-03, share of total = 0.372522955349674E-02
+PartMC level step 120: level 51 total rel diff = -0.256125048045397E-03, share of total = 0.320196398487025E-02
+PartMC level step 120: level 52 total rel diff = 0.386479463132527E-03, share of total = 0.275371941822340E-02
+PartMC level step 120: level 53 total rel diff = -0.120157536508736E-03, share of total = 0.237157920034530E-02
+PartMC level step 120: level 54 total rel diff = -0.115517322933134E-03, share of total = 0.204424117653881E-02
+PartMC level step 120: level 55 total rel diff = -0.348441370982222E-03, share of total = 0.176440098792804E-02
+PartMC particles step 120: worst level total rel diff = 0.200522744486364E-02 at level 7, sampling std = 0.115425465505919E-02
+PartMC lagrangian step 120: particles held at the top or bottom = 1, removed by thinning so far = 683252, added by splitting so far = 3512225
+PartMC particles step 132: L2 rel err = 0.212223532055915, Poisson level = 0.228744264580577, total rel diff = 0.301762498462620E-05, moved frac = 0.125374012734163
+PartMC uniform step 132: background number L2 rel err = 0.212223532055915, Poisson level = 0.228744264580577
+PartMC particles step 132: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 132: per-level L2 rel err mean = 0.206939614552770, worst = 0.223485741794243 at level 2
+PartMC particles step 132: worst level total rel diff = 0.283824122777632E-02 at level 18, sampling std = 0.115704761518783E-02
+PartMC lagrangian step 132: particles held at the top or bottom = 0, removed by thinning so far = 783909, added by splitting so far = 3734306
+PartMC particles step 144: L2 rel err = 0.213235513094432, Poisson level = 0.228703643292969, total rel diff = 0.367857571056694E-05, moved frac = 0.125185436170545
+PartMC uniform step 144: background number L2 rel err = 0.213235513094432, Poisson level = 0.228703643292969
+PartMC particles step 144: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 144: per-level L2 rel err mean = 0.208166136949305, worst = 0.224013915522445 at level 2
+PartMC particles step 144: worst level total rel diff = 0.212818014039740E-02 at level 18, sampling std = 0.115387053193068E-02
+PartMC lagrangian step 144: particles held at the top or bottom = 1, removed by thinning so far = 884716, added by splitting so far = 3949544
+PartMC particles step 156: L2 rel err = 0.214004120624656, Poisson level = 0.228669334322550, total rel diff = 0.194609416458716E-05, moved frac = 0.125240906928484
+PartMC uniform step 156: background number L2 rel err = 0.214004120624656, Poisson level = 0.228669334322550
+PartMC particles step 156: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 156: per-level L2 rel err mean = 0.209225435626440, worst = 0.226465775539550 at level 2
+PartMC particles step 156: worst level total rel diff = -0.259235975134076E-02 at level 2, sampling std = 0.119539712057869E-02
+PartMC lagrangian step 156: particles held at the top or bottom = 1, removed by thinning so far = 982573, added by splitting so far = 4156227
+PartMC particles step 168: L2 rel err = 0.214895130834964, Poisson level = 0.228644079024097, total rel diff = -0.348854367888220E-06, moved frac = 0.125420058442476
+PartMC uniform step 168: background number L2 rel err = 0.214895130834964, Poisson level = 0.228644079024097
+PartMC particles step 168: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 168: per-level L2 rel err mean = 0.210054860358924, worst = 0.228260014006214 at level 3
+PartMC particles step 168: worst level total rel diff = 0.272835359938672E-02 at level 8, sampling std = 0.113789142361745E-02
+PartMC lagrangian step 168: particles held at the top or bottom = 1, removed by thinning so far = 1080240, added by splitting so far = 4356938
+PartMC particles step 180: L2 rel err = 0.215514469554275, Poisson level = 0.228645288303022, total rel diff = -0.170335255121993E-05, moved frac = 0.125762761947877
+PartMC uniform step 180: background number L2 rel err = 0.215514469554275, Poisson level = 0.228645288303022
+PartMC particles step 180: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 180: per-level L2 rel err mean = 0.210921266699455, worst = 0.229536636167373 at level 2
+PartMC level step 180: level 1 total rel diff = 0.425513529707988E-03, share of total = 0.554865826366280E-02
+PartMC level step 180: level 2 total rel diff = -0.102617207191735E-02, share of total = 0.697479447304706E-02
+PartMC level step 180: level 3 total rel diff = 0.121073389643334E-02, share of total = 0.842792715110680E-02
+PartMC level step 180: level 4 total rel diff = 0.204475949877381E-03, share of total = 0.990496857114463E-02
+PartMC level step 180: level 5 total rel diff = 0.885020162623151E-03, share of total = 0.113980413236735E-01
+PartMC level step 180: level 6 total rel diff = -0.148482114207849E-02, share of total = 0.128996629558572E-01
+PartMC level step 180: level 7 total rel diff = 0.738556128807577E-04, share of total = 0.143993994248446E-01
+PartMC level step 180: level 8 total rel diff = 0.316766105808020E-02, share of total = 0.158884330856114E-01
+PartMC level step 180: level 9 total rel diff = -0.135514455436903E-02, share of total = 0.173558004241450E-01
+PartMC level step 180: level 10 total rel diff = -0.102273519365370E-02, share of total = 0.187896751248964E-01
+PartMC level step 180: level 11 total rel diff = 0.786786148711860E-03, share of total = 0.201811558043218E-01
+PartMC level step 180: level 12 total rel diff = -0.173462330087093E-02, share of total = 0.215218803953026E-01
+PartMC level step 180: level 13 total rel diff = 0.560880240058514E-03, share of total = 0.227989440721940E-01
+PartMC level step 180: level 14 total rel diff = -0.997300451701877E-03, share of total = 0.240083264906494E-01
+PartMC level step 180: level 15 total rel diff = 0.895984142829764E-03, share of total = 0.251424621441053E-01
+PartMC level step 180: level 16 total rel diff = 0.419241878885757E-03, share of total = 0.261956349123079E-01
+PartMC level step 180: level 17 total rel diff = 0.159340511894923E-02, share of total = 0.271584668633468E-01
+PartMC level step 180: level 18 total rel diff = -0.106319833964341E-02, share of total = 0.280224034860017E-01
+PartMC level step 180: level 19 total rel diff = 0.125080268644329E-03, share of total = 0.287812951745889E-01
+PartMC level step 180: level 20 total rel diff = -0.107159661819933E-02, share of total = 0.294282376869906E-01
+PartMC level step 180: level 21 total rel diff = 0.671720158053057E-03, share of total = 0.299567379379222E-01
+PartMC level step 180: level 22 total rel diff = -0.508264093731947E-03, share of total = 0.303577703374874E-01
+PartMC level step 180: level 23 total rel diff = -0.675573714178923E-03, share of total = 0.306264819558146E-01
+PartMC level step 180: level 24 total rel diff = -0.263614802198497E-03, share of total = 0.307710999193441E-01
+PartMC level step 180: level 25 total rel diff = 0.446146161305228E-03, share of total = 0.307918981349623E-01
+PartMC level step 180: level 26 total rel diff = 0.138498122647990E-02, share of total = 0.306834013491241E-01
+PartMC level step 180: level 27 total rel diff = -0.115633198921028E-02, share of total = 0.304505182219602E-01
+PartMC level step 180: level 28 total rel diff = -0.973394204961120E-03, share of total = 0.300958312765353E-01
+PartMC level step 180: level 29 total rel diff = 0.319040353921496E-03, share of total = 0.296154338558525E-01
+PartMC level step 180: level 30 total rel diff = 0.928922901106910E-03, share of total = 0.290050307649291E-01
+PartMC level step 180: level 31 total rel diff = 0.441518013170050E-04, share of total = 0.282565473411078E-01
+PartMC level step 180: level 32 total rel diff = -0.402028412594513E-03, share of total = 0.273668470241590E-01
+PartMC level step 180: level 33 total rel diff = 0.127476144433136E-02, share of total = 0.263348123989381E-01
+PartMC level step 180: level 34 total rel diff = -0.180266357317083E-02, share of total = 0.251655206771511E-01
+PartMC level step 180: level 35 total rel diff = 0.114653109648666E-02, share of total = 0.238801530312077E-01
+PartMC level step 180: level 36 total rel diff = 0.251895221709209E-03, share of total = 0.225047010948963E-01
+PartMC level step 180: level 37 total rel diff = -0.221613210538818E-03, share of total = 0.210615617149300E-01
+PartMC level step 180: level 38 total rel diff = -0.217913919882462E-03, share of total = 0.195741994870144E-01
+PartMC level step 180: level 39 total rel diff = -0.572733485722732E-03, share of total = 0.180141434657869E-01
+PartMC level step 180: level 40 total rel diff = 0.597988390931059E-03, share of total = 0.164074278080924E-01
+PartMC level step 180: level 41 total rel diff = -0.327380737977334E-03, share of total = 0.147878163761813E-01
+PartMC level step 180: level 42 total rel diff = 0.219368592611069E-04, share of total = 0.129585944681900E-01
+PartMC level step 180: level 43 total rel diff = 0.271456052910235E-03, share of total = 0.110485491352868E-01
+PartMC level step 180: level 44 total rel diff = 0.292010350493088E-03, share of total = 0.941746374888760E-02
+PartMC level step 180: level 45 total rel diff = -0.318888032031173E-03, share of total = 0.803915015903143E-02
+PartMC level step 180: level 46 total rel diff = -0.559620878066713E-03, share of total = 0.687417519629301E-02
+PartMC level step 180: level 47 total rel diff = 0.821863170809012E-03, share of total = 0.589013494627479E-02
+PartMC level step 180: level 48 total rel diff = -0.192256806683555E-03, share of total = 0.505133934484556E-02
+PartMC level step 180: level 49 total rel diff = 0.262895132790097E-03, share of total = 0.433454326436956E-02
+PartMC level step 180: level 50 total rel diff = -0.379088752383905E-03, share of total = 0.372281631616524E-02
+PartMC level step 180: level 51 total rel diff = -0.287678570688898E-03, share of total = 0.319995952494301E-02
+PartMC level step 180: level 52 total rel diff = 0.883105063529621E-03, share of total = 0.275213062500184E-02
+PartMC level step 180: level 53 total rel diff = -0.612821299886157E-03, share of total = 0.237030829978766E-02
+PartMC level step 180: level 54 total rel diff = 0.326363928499385E-03, share of total = 0.204327090724712E-02
+PartMC level step 180: level 55 total rel diff = -0.196109518036280E-03, share of total = 0.176346206248111E-02
+PartMC particles step 180: worst level total rel diff = 0.316766105808020E-02 at level 8, sampling std = 0.114017146304224E-02
+PartMC lagrangian step 180: particles held at the top or bottom = 0, removed by thinning so far = 1180515, added by splitting so far = 4553853
+PartMC particles step 192: L2 rel err = 0.216218022792372, Poisson level = 0.228667371220062, total rel diff = -0.256612558598974E-05, moved frac = 0.126151848547351
+PartMC uniform step 192: background number L2 rel err = 0.216218022792372, Poisson level = 0.228667371220062
+PartMC particles step 192: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 192: per-level L2 rel err mean = 0.211657301057783, worst = 0.231108507748570 at level 2
+PartMC particles step 192: worst level total rel diff = 0.239298114648934E-02 at level 3, sampling std = 0.120104077439730E-02
+PartMC lagrangian step 192: particles held at the top or bottom = 0, removed by thinning so far = 1282768, added by splitting so far = 4745924
+PartMC particles step 204: L2 rel err = 0.216869945651257, Poisson level = 0.228696938204506, total rel diff = -0.320904407862505E-05, moved frac = 0.126458269409395
+PartMC uniform step 204: background number L2 rel err = 0.216869945651258, Poisson level = 0.228696938204506
+PartMC particles step 204: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 204: per-level L2 rel err mean = 0.212485522166718, worst = 0.233960536543231 at level 3
+PartMC particles step 204: worst level total rel diff = -0.189814851255432E-02 at level 23, sampling std = 0.113514001425150E-02
+PartMC lagrangian step 204: particles held at the top or bottom = 0, removed by thinning so far = 1386121, added by splitting so far = 4937471
+PartMC particles step 216: L2 rel err = 0.217714292402494, Poisson level = 0.228738915676783, total rel diff = -0.297115730063559E-05, moved frac = 0.126762473370936
+PartMC uniform step 216: background number L2 rel err = 0.217714292402494, Poisson level = 0.228738915676783
+PartMC particles step 216: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 216: per-level L2 rel err mean = 0.213344636120944, worst = 0.235225971211390 at level 3
+PartMC particles step 216: worst level total rel diff = -0.239742446519464E-02 at level 11, sampling std = 0.110436506015232E-02
+PartMC lagrangian step 216: particles held at the top or bottom = 0, removed by thinning so far = 1492264, added by splitting so far = 5125910
+PartMC particles step 228: L2 rel err = 0.218313292165739, Poisson level = 0.228786989523988, total rel diff = -0.309044746345232E-05, moved frac = 0.126509304555732
+PartMC uniform step 228: background number L2 rel err = 0.218313292165739, Poisson level = 0.228786989523988
+PartMC particles step 228: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 228: per-level L2 rel err mean = 0.214024417726007, worst = 0.237270834169674 at level 2
+PartMC particles step 228: worst level total rel diff = 0.293083397544347E-02 at level 7, sampling std = 0.116416482795455E-02
+PartMC lagrangian step 228: particles held at the top or bottom = 0, removed by thinning so far = 1601077, added by splitting so far = 5312423
+PartMC particles step 240: L2 rel err = 0.218857554445911, Poisson level = 0.228834521823284, total rel diff = -0.612749177531224E-05, moved frac = 0.126111706517539
+PartMC uniform step 240: background number L2 rel err = 0.218857554445911, Poisson level = 0.228834521823284
+PartMC particles step 240: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 240: per-level L2 rel err mean = 0.214636420322867, worst = 0.237436794419469 at level 2
+PartMC level step 240: level 1 total rel diff = 0.159151236792932E-02, share of total = 0.556089761101365E-02
+PartMC level step 240: level 2 total rel diff = 0.511909686821577E-03, share of total = 0.698526860121126E-02
+PartMC level step 240: level 3 total rel diff = 0.215187938644723E-03, share of total = 0.843801456049397E-02
+PartMC level step 240: level 4 total rel diff = 0.764463941158366E-03, share of total = 0.991476678380540E-02
+PartMC level step 240: level 5 total rel diff = -0.110728643057145E-02, share of total = 0.114077134115740E-01
+PartMC level step 240: level 6 total rel diff = -0.123388193648399E-02, share of total = 0.129087073259662E-01
+PartMC level step 240: level 7 total rel diff = 0.935712083404594E-03, share of total = 0.144075300254157E-01
+PartMC level step 240: level 8 total rel diff = 0.302815857383010E-03, share of total = 0.158949050794554E-01
+PartMC level step 240: level 9 total rel diff = 0.112096129581141E-02, share of total = 0.173605349958141E-01
+PartMC level step 240: level 10 total rel diff = -0.131950202548892E-02, share of total = 0.187926974622155E-01
+PartMC level step 240: level 11 total rel diff = -0.547284614436427E-03, share of total = 0.201829318354723E-01
+PartMC level step 240: level 12 total rel diff = -0.542586715539306E-03, share of total = 0.215229096297728E-01
+PartMC level step 240: level 13 total rel diff = 0.108685525230134E-03, share of total = 0.227980460049186E-01
+PartMC level step 240: level 14 total rel diff = -0.496665708850652E-03, share of total = 0.240057061290708E-01
+PartMC level step 240: level 15 total rel diff = 0.231240439753755E-03, share of total = 0.251402379449757E-01
+PartMC level step 240: level 16 total rel diff = 0.433222251852605E-03, share of total = 0.261940237743109E-01
+PartMC level step 240: level 17 total rel diff = -0.602053383673695E-04, share of total = 0.271579268037294E-01
+PartMC level step 240: level 18 total rel diff = 0.208525850229946E-02, share of total = 0.280234031150841E-01
+PartMC level step 240: level 19 total rel diff = -0.210380948691014E-02, share of total = 0.287831674988891E-01
+PartMC level step 240: level 20 total rel diff = -0.352263089527627E-03, share of total = 0.294309473752848E-01
+PartMC level step 240: level 21 total rel diff = 0.197221916864376E-02, share of total = 0.299591113644525E-01
+PartMC level step 240: level 22 total rel diff = -0.650336172560495E-03, share of total = 0.303603747347341E-01
+PartMC level step 240: level 23 total rel diff = -0.354117481833449E-03, share of total = 0.306275231719036E-01
+PartMC level step 240: level 24 total rel diff = -0.777142717255930E-03, share of total = 0.307708889505035E-01
+PartMC level step 240: level 25 total rel diff = 0.822252043753302E-03, share of total = 0.307906741779621E-01
+PartMC level step 240: level 26 total rel diff = -0.892064526887726E-03, share of total = 0.306824401599848E-01
+PartMC level step 240: level 27 total rel diff = -0.296976060779164E-03, share of total = 0.304504388461496E-01
+PartMC level step 240: level 28 total rel diff = 0.161247216976079E-03, share of total = 0.300957226264210E-01
+PartMC level step 240: level 29 total rel diff = -0.419403890205117E-03, share of total = 0.296139827542489E-01
+PartMC level step 240: level 30 total rel diff = 0.204281332719658E-03, share of total = 0.290019641263048E-01
+PartMC level step 240: level 31 total rel diff = 0.115683045296078E-02, share of total = 0.282533435202449E-01
+PartMC level step 240: level 32 total rel diff = -0.291229039424135E-04, share of total = 0.273645148589549E-01
+PartMC level step 240: level 33 total rel diff = -0.244306679560991E-03, share of total = 0.263328039516060E-01
+PartMC level step 240: level 34 total rel diff = -0.234144873544340E-04, share of total = 0.251640722102733E-01
+PartMC level step 240: level 35 total rel diff = 0.561895685675440E-03, share of total = 0.238791951596272E-01
+PartMC level step 240: level 36 total rel diff = -0.905120099562229E-03, share of total = 0.225054061155046E-01
+PartMC level step 240: level 37 total rel diff = 0.703938217311073E-03, share of total = 0.210636443388370E-01
+PartMC level step 240: level 38 total rel diff = -0.109946637173863E-02, share of total = 0.195721501045317E-01
+PartMC level step 240: level 39 total rel diff = 0.102403744023882E-02, share of total = 0.180129833819787E-01
+PartMC level step 240: level 40 total rel diff = 0.438909694965517E-03, share of total = 0.164010079359842E-01
+PartMC level step 240: level 41 total rel diff = -0.914140191222601E-03, share of total = 0.147712163199024E-01
+PartMC level step 240: level 42 total rel diff = -0.618241986494295E-03, share of total = 0.129502649653456E-01
+PartMC level step 240: level 43 total rel diff = 0.388337369258807E-03, share of total = 0.110429017072115E-01
+PartMC level step 240: level 44 total rel diff = 0.294354540351760E-03, share of total = 0.941139849826866E-02
+PartMC level step 240: level 45 total rel diff = 0.195696899855102E-03, share of total = 0.803426525820146E-02
+PartMC level step 240: level 46 total rel diff = -0.799720031690376E-03, share of total = 0.687029916825946E-02
+PartMC level step 240: level 47 total rel diff = 0.143089690473519E-02, share of total = 0.588646828921369E-02
+PartMC level step 240: level 48 total rel diff = -0.611030920298017E-03, share of total = 0.504789868462163E-02
+PartMC level step 240: level 49 total rel diff = 0.322364152049337E-03, share of total = 0.433136529590944E-02
+PartMC level step 240: level 50 total rel diff = 0.500537128325096E-03, share of total = 0.372017824050929E-02
+PartMC level step 240: level 51 total rel diff = -0.116080382897998E-02, share of total = 0.319771573129201E-02
+PartMC level step 240: level 52 total rel diff = 0.106988661887208E-02, share of total = 0.275027585428198E-02
+PartMC level step 240: level 53 total rel diff = -0.361399215970226E-03, share of total = 0.236875053218484E-02
+PartMC level step 240: level 54 total rel diff = -0.594267843350149E-04, share of total = 0.204201591680033E-02
+PartMC level step 240: level 55 total rel diff = -0.230014562496828E-03, share of total = 0.176240707931681E-02
+PartMC particles step 240: worst level total rel diff = -0.210380948691014E-02 at level 19, sampling std = 0.113444365101721E-02
+PartMC lagrangian step 240: particles held at the top or bottom = 1, removed by thinning so far = 1711447, added by splitting so far = 5496949
+PartMC particles step 252: L2 rel err = 0.219469079630180, Poisson level = 0.228877316971523, total rel diff = -0.743482872955885E-05, moved frac = 0.125762779429300
+PartMC uniform step 252: background number L2 rel err = 0.219469079630180, Poisson level = 0.228877316971523
+PartMC particles step 252: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 252: per-level L2 rel err mean = 0.215404993883534, worst = 0.239226714752375 at level 2
+PartMC particles step 252: worst level total rel diff = 0.177012520669040E-02 at level 1, sampling std = 0.118656328945269E-02
+PartMC lagrangian step 252: particles held at the top or bottom = 1, removed by thinning so far = 1820420, added by splitting so far = 5678060
+PartMC particles step 264: L2 rel err = 0.219775473656261, Poisson level = 0.228915413118820, total rel diff = -0.499562232622082E-05, moved frac = 0.125621671351417
+PartMC uniform step 264: background number L2 rel err = 0.219775473656261, Poisson level = 0.228915413118821
+PartMC particles step 264: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 264: per-level L2 rel err mean = 0.215744523466275, worst = 0.242201664882225 at level 2
+PartMC particles step 264: worst level total rel diff = -0.211470763421151E-02 at level 5, sampling std = 0.119569161464551E-02
+PartMC lagrangian step 264: particles held at the top or bottom = 0, removed by thinning so far = 1927179, added by splitting so far = 5852574
+PartMC particles step 276: L2 rel err = 0.220419475941682, Poisson level = 0.228951848104828, total rel diff = -0.330752781773025E-05, moved frac = 0.125776826081729
+PartMC uniform step 276: background number L2 rel err = 0.220419475941682, Poisson level = 0.228951848104828
+PartMC particles step 276: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 276: per-level L2 rel err mean = 0.216350427565548, worst = 0.243017729531397 at level 2
+PartMC particles step 276: worst level total rel diff = -0.235076739066831E-02 at level 7, sampling std = 0.116640881542432E-02
+PartMC lagrangian step 276: particles held at the top or bottom = 0, removed by thinning so far = 2028994, added by splitting so far = 6023883
+PartMC particles step 288: L2 rel err = 0.220716095321716, Poisson level = 0.228991802734109, total rel diff = -0.618297557221626E-05, moved frac = 0.125756258957988
+PartMC uniform step 288: background number L2 rel err = 0.220716095321716, Poisson level = 0.228991802734109
+PartMC particles step 288: n_part per cell mean/min/max = 21 10 40
+PartMC particles step 288: per-level L2 rel err mean = 0.216761236184081, worst = 0.243183068090456 at level 2
+PartMC particles step 288: worst level total rel diff = -0.218067222977414E-02 at level 46, sampling std = 0.115561214390652E-02
+PartMC lagrangian step 288: particles held at the top or bottom = 0, removed by thinning so far = 2131592, added by splitting so far = 6190728
+PartMC particles step 300: L2 rel err = 0.221190972281373, Poisson level = 0.229045737104846, total rel diff = -0.766161874830348E-05, moved frac = 0.126009766398768
+PartMC uniform step 300: background number L2 rel err = 0.221190972281373, Poisson level = 0.229045737104846
+PartMC particles step 300: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 300: per-level L2 rel err mean = 0.217264927563193, worst = 0.246013946172339 at level 2
+PartMC level step 300: level 1 total rel diff = 0.167261477609770E-02, share of total = 0.555122196614331E-02
+PartMC level step 300: level 2 total rel diff = 0.243133592937594E-03, share of total = 0.697760403138750E-02
+PartMC level step 300: level 3 total rel diff = 0.270643363342815E-03, share of total = 0.843131414215108E-02
+PartMC level step 300: level 4 total rel diff = 0.167928529924422E-02, share of total = 0.990910374224249E-02
+PartMC level step 300: level 5 total rel diff = -0.785364255591836E-03, share of total = 0.114032295113794E-01
+PartMC level step 300: level 6 total rel diff = -0.203224406166846E-02, share of total = 0.129056658891671E-01
+PartMC level step 300: level 7 total rel diff = 0.185348583718214E-03, share of total = 0.144052624124335E-01
+PartMC level step 300: level 8 total rel diff = 0.117306386948179E-02, share of total = 0.158941592981640E-01
+PartMC level step 300: level 9 total rel diff = 0.280322421818413E-03, share of total = 0.173599057461296E-01
+PartMC level step 300: level 10 total rel diff = -0.109080882194001E-02, share of total = 0.187930038022035E-01
+PartMC level step 300: level 11 total rel diff = -0.114774918048066E-02, share of total = 0.201853190787368E-01
+PartMC level step 300: level 12 total rel diff = 0.381631681780403E-03, share of total = 0.215263127210621E-01
+PartMC level step 300: level 13 total rel diff = 0.313807255841514E-03, share of total = 0.228037044858853E-01
+PartMC level step 300: level 14 total rel diff = 0.107526550409043E-02, share of total = 0.240144180255357E-01
+PartMC level step 300: level 15 total rel diff = -0.353661861562937E-04, share of total = 0.251508732891981E-01
+PartMC level step 300: level 16 total rel diff = -0.954400934061073E-03, share of total = 0.262048284585496E-01
+PartMC level step 300: level 17 total rel diff = 0.200992281174117E-02, share of total = 0.271694013256940E-01
+PartMC level step 300: level 18 total rel diff = -0.135184312772396E-02, share of total = 0.280345504220453E-01
+PartMC level step 300: level 19 total rel diff = -0.341834641776728E-03, share of total = 0.287937321980409E-01
+PartMC level step 300: level 20 total rel diff = 0.125427603958572E-02, share of total = 0.294408969471663E-01
+PartMC level step 300: level 21 total rel diff = -0.121075964961992E-02, share of total = 0.299691778193546E-01
+PartMC level step 300: level 22 total rel diff = 0.854030618510082E-03, share of total = 0.303703724337724E-01
+PartMC level step 300: level 23 total rel diff = -0.846294808869441E-03, share of total = 0.306364295352493E-01
+PartMC level step 300: level 24 total rel diff = 0.135463901823041E-02, share of total = 0.307755615783922E-01
+PartMC level step 300: level 25 total rel diff = -0.123690595543258E-02, share of total = 0.307923450615326E-01
+PartMC level step 300: level 26 total rel diff = -0.131465152930621E-02, share of total = 0.306822951486437E-01
+PartMC level step 300: level 27 total rel diff = 0.251777320643853E-03, share of total = 0.304495837750078E-01
+PartMC level step 300: level 28 total rel diff = -0.162270306060974E-03, share of total = 0.300933077767646E-01
+PartMC level step 300: level 29 total rel diff = 0.335740917097427E-03, share of total = 0.296100917711696E-01
+PartMC level step 300: level 30 total rel diff = -0.543895009794682E-03, share of total = 0.289982102505762E-01
+PartMC level step 300: level 31 total rel diff = 0.111674505615666E-02, share of total = 0.282493843014593E-01
+PartMC level step 300: level 32 total rel diff = 0.679252133489516E-03, share of total = 0.273615335550234E-01
+PartMC level step 300: level 33 total rel diff = -0.115550788870389E-02, share of total = 0.263298770885155E-01
+PartMC level step 300: level 34 total rel diff = -0.641141035946258E-03, share of total = 0.251616051036372E-01
+PartMC level step 300: level 35 total rel diff = 0.797350003243880E-03, share of total = 0.238782618250264E-01
+PartMC level step 300: level 36 total rel diff = 0.410085240612368E-03, share of total = 0.225050969081788E-01
+PartMC level step 300: level 37 total rel diff = 0.264211678113524E-03, share of total = 0.210632025829721E-01
+PartMC level step 300: level 38 total rel diff = 0.347033724381607E-04, share of total = 0.195683255559943E-01
+PartMC level step 300: level 39 total rel diff = -0.208073784552565E-03, share of total = 0.180115520826249E-01
+PartMC level step 300: level 40 total rel diff = -0.459082698455071E-03, share of total = 0.164013657773373E-01
+PartMC level step 300: level 41 total rel diff = 0.103425823946890E-02, share of total = 0.147630512320392E-01
+PartMC level step 300: level 42 total rel diff = -0.147070293319873E-02, share of total = 0.129455318787348E-01
+PartMC level step 300: level 43 total rel diff = 0.542188522066667E-03, share of total = 0.110360104228854E-01
+PartMC level step 300: level 44 total rel diff = -0.101627738885113E-03, share of total = 0.940532341524600E-02
+PartMC level step 300: level 45 total rel diff = 0.107651322316427E-02, share of total = 0.802944360473851E-02
+PartMC level step 300: level 46 total rel diff = -0.250364424371663E-02, share of total = 0.686660796493354E-02
+PartMC level step 300: level 47 total rel diff = 0.195482833921323E-02, share of total = 0.588373629774147E-02
+PartMC level step 300: level 48 total rel diff = 0.281301565202785E-03, share of total = 0.504545341734993E-02
+PartMC level step 300: level 49 total rel diff = -0.170777733604632E-03, share of total = 0.432891789400527E-02
+PartMC level step 300: level 50 total rel diff = -0.887485704457180E-04, share of total = 0.371812857019464E-02
+PartMC level step 300: level 51 total rel diff = -0.746206140663896E-03, share of total = 0.319598919405435E-02
+PartMC level step 300: level 52 total rel diff = 0.160619087947045E-02, share of total = 0.274886416923531E-02
+PartMC level step 300: level 53 total rel diff = -0.347729024258392E-03, share of total = 0.236761432181449E-02
+PartMC level step 300: level 54 total rel diff = 0.720456270673075E-04, share of total = 0.204125993864670E-02
+PartMC level step 300: level 55 total rel diff = -0.371212463932902E-03, share of total = 0.176198025383241E-02
+PartMC particles step 300: worst level total rel diff = -0.250364424371663E-02 at level 46, sampling std = 0.115424836226877E-02
+PartMC lagrangian step 300: particles held at the top or bottom = 0, removed by thinning so far = 2234720, added by splitting so far = 6356852
+PartMC particles step 312: L2 rel err = 0.221759245596137, Poisson level = 0.229110001119567, total rel diff = -0.980051910404718E-05, moved frac = 0.126185017933547
+PartMC uniform step 312: background number L2 rel err = 0.221759245596137, Poisson level = 0.229110001119567
+PartMC particles step 312: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 312: per-level L2 rel err mean = 0.217786363181647, worst = 0.246167579387274 at level 2
+PartMC particles step 312: worst level total rel diff = -0.275786268388500E-02 at level 11, sampling std = 0.112499504938268E-02
+PartMC lagrangian step 312: particles held at the top or bottom = 0, removed by thinning so far = 2339195, added by splitting so far = 6520129
+PartMC particles step 324: L2 rel err = 0.222027766299242, Poisson level = 0.229182652557561, total rel diff = -0.103567441653160E-04, moved frac = 0.126163378101705
+PartMC uniform step 324: background number L2 rel err = 0.222027766299242, Poisson level = 0.229182652557561
+PartMC particles step 324: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 324: per-level L2 rel err mean = 0.217992316552840, worst = 0.246824187419449 at level 2
+PartMC particles step 324: worst level total rel diff = -0.223877713326570E-02 at level 46, sampling std = 0.115228424595533E-02
+PartMC lagrangian step 324: particles held at the top or bottom = 0, removed by thinning so far = 2443754, added by splitting so far = 6682370
+PartMC particles step 336: L2 rel err = 0.222518372614557, Poisson level = 0.229262362330588, total rel diff = -0.854727885141655E-05, moved frac = 0.126308577682942
+PartMC uniform step 336: background number L2 rel err = 0.222518372614557, Poisson level = 0.229262362330588
+PartMC particles step 336: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 336: per-level L2 rel err mean = 0.218590086565316, worst = 0.248922962697797 at level 2
+PartMC particles step 336: worst level total rel diff = -0.263584898406577E-02 at level 11, sampling std = 0.112983031187407E-02
+PartMC lagrangian step 336: particles held at the top or bottom = 0, removed by thinning so far = 2553015, added by splitting so far = 6845728
+PartMC particles step 348: L2 rel err = 0.222851625192719, Poisson level = 0.229338098408610, total rel diff = -0.478617099500726E-05, moved frac = 0.126281232346729
+PartMC uniform step 348: background number L2 rel err = 0.222851625192719, Poisson level = 0.229338098408610
+PartMC particles step 348: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 348: per-level L2 rel err mean = 0.218969125698082, worst = 0.250142878520159 at level 2
+PartMC particles step 348: worst level total rel diff = -0.272925286599734E-02 at level 11, sampling std = 0.113208574846178E-02
+PartMC lagrangian step 348: particles held at the top or bottom = 0, removed by thinning so far = 2663320, added by splitting so far = 7009963
+PartMC particles step 360: L2 rel err = 0.223307053481516, Poisson level = 0.229406162025727, total rel diff = -0.465162278861131E-05, moved frac = 0.126020786838761
+PartMC uniform step 360: background number L2 rel err = 0.223307053481516, Poisson level = 0.229406162025727
+PartMC particles step 360: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 360: per-level L2 rel err mean = 0.219465604967771, worst = 0.249252323157162 at level 2
+PartMC level step 360: level 1 total rel diff = 0.245352599775384E-02, share of total = 0.556506969633982E-02
+PartMC level step 360: level 2 total rel diff = 0.131463671935594E-02, share of total = 0.698974933641699E-02
+PartMC level step 360: level 3 total rel diff = -0.119744733373506E-02, share of total = 0.844248272563219E-02
+PartMC level step 360: level 4 total rel diff = 0.875111616255753E-03, share of total = 0.991991409602110E-02
+PartMC level step 360: level 5 total rel diff = 0.659402176286017E-03, share of total = 0.114138554972490E-01
+PartMC level step 360: level 6 total rel diff = -0.821401130685295E-03, share of total = 0.129164319304304E-01
+PartMC level step 360: level 7 total rel diff = 0.112504367811872E-02, share of total = 0.144164195467869E-01
+PartMC level step 360: level 8 total rel diff = -0.138533052014034E-02, share of total = 0.159041319085119E-01
+PartMC level step 360: level 9 total rel diff = 0.302531004527262E-03, share of total = 0.173687541953212E-01
+PartMC level step 360: level 10 total rel diff = -0.475303169723107E-03, share of total = 0.187999354203284E-01
+PartMC level step 360: level 11 total rel diff = -0.779814244452393E-03, share of total = 0.201896151096773E-01
+PartMC level step 360: level 12 total rel diff = -0.116832233468023E-02, share of total = 0.215275746785401E-01
+PartMC level step 360: level 13 total rel diff = 0.193066918397244E-02, share of total = 0.228041266630229E-01
+PartMC level step 360: level 14 total rel diff = -0.125145473900135E-02, share of total = 0.240133901642469E-01
+PartMC level step 360: level 15 total rel diff = 0.985246757176261E-03, share of total = 0.251491954419935E-01
+PartMC level step 360: level 16 total rel diff = 0.134721764629031E-03, share of total = 0.262033298022868E-01
+PartMC level step 360: level 17 total rel diff = 0.145926151882581E-03, share of total = 0.271678141716812E-01
+PartMC level step 360: level 18 total rel diff = -0.109757059938742E-02, share of total = 0.280325687272951E-01
+PartMC level step 360: level 19 total rel diff = 0.251668245156988E-03, share of total = 0.287927751895403E-01
+PartMC level step 360: level 20 total rel diff = 0.111812375132136E-02, share of total = 0.294413871718235E-01
+PartMC level step 360: level 21 total rel diff = -0.167326962372027E-02, share of total = 0.299705211921536E-01
+PartMC level step 360: level 22 total rel diff = 0.108255295407256E-02, share of total = 0.303720926708147E-01
+PartMC level step 360: level 23 total rel diff = 0.785713257260623E-03, share of total = 0.306360112843189E-01
+PartMC level step 360: level 24 total rel diff = -0.384241521970252E-03, share of total = 0.307747479444530E-01
+PartMC level step 360: level 25 total rel diff = -0.834910125192878E-03, share of total = 0.307914760552589E-01
+PartMC level step 360: level 26 total rel diff = -0.191484322693558E-04, share of total = 0.306825388654471E-01
+PartMC level step 360: level 27 total rel diff = 0.127106941393662E-02, share of total = 0.304487670429154E-01
+PartMC level step 360: level 28 total rel diff = -0.623475757971059E-03, share of total = 0.300914381201466E-01
+PartMC level step 360: level 29 total rel diff = -0.408264709495842E-03, share of total = 0.296074138181508E-01
+PartMC level step 360: level 30 total rel diff = -0.211563607618437E-02, share of total = 0.289929703302483E-01
+PartMC level step 360: level 31 total rel diff = 0.163089644095171E-03, share of total = 0.282417509968023E-01
+PartMC level step 360: level 32 total rel diff = 0.152473989447355E-02, share of total = 0.273526891794956E-01
+PartMC level step 360: level 33 total rel diff = -0.390548310916672E-03, share of total = 0.263228632980753E-01
+PartMC level step 360: level 34 total rel diff = -0.951149940521256E-04, share of total = 0.251572453331156E-01
+PartMC level step 360: level 35 total rel diff = 0.271026240230121E-03, share of total = 0.238778908008550E-01
+PartMC level step 360: level 36 total rel diff = 0.121016715353428E-02, share of total = 0.225084537349094E-01
+PartMC level step 360: level 37 total rel diff = -0.500048121033547E-03, share of total = 0.210672179789584E-01
+PartMC level step 360: level 38 total rel diff = 0.466228228147791E-03, share of total = 0.195693436239754E-01
+PartMC level step 360: level 39 total rel diff = -0.398995178146566E-03, share of total = 0.180111207063255E-01
+PartMC level step 360: level 40 total rel diff = 0.110491090352660E-04, share of total = 0.163961850919620E-01
+PartMC level step 360: level 41 total rel diff = 0.229557808379521E-03, share of total = 0.147456340710371E-01
+PartMC level step 360: level 42 total rel diff = -0.950107654067667E-03, share of total = 0.129344347970740E-01
+PartMC level step 360: level 43 total rel diff = -0.767024646198822E-04, share of total = 0.110293907302438E-01
+PartMC level step 360: level 44 total rel diff = -0.244026641418094E-03, share of total = 0.939984520174675E-02
+PartMC level step 360: level 45 total rel diff = 0.164772137305613E-02, share of total = 0.802438275095967E-02
+PartMC level step 360: level 46 total rel diff = -0.164548284823851E-02, share of total = 0.686258820622299E-02
+PartMC level step 360: level 47 total rel diff = 0.135923904425406E-02, share of total = 0.588046075911624E-02
+PartMC level step 360: level 48 total rel diff = 0.304145666898403E-03, share of total = 0.504219737883147E-02
+PartMC level step 360: level 49 total rel diff = -0.923254985966127E-04, share of total = 0.432581628839265E-02
+PartMC level step 360: level 50 total rel diff = -0.289117059324995E-03, share of total = 0.371557154082443E-02
+PartMC level step 360: level 51 total rel diff = -0.131690418442088E-02, share of total = 0.319380016470044E-02
+PartMC level step 360: level 52 total rel diff = 0.203896323814101E-02, share of total = 0.274696821000095E-02
+PartMC level step 360: level 53 total rel diff = -0.808562042433514E-03, share of total = 0.236608393696691E-02
+PartMC level step 360: level 54 total rel diff = 0.686367824462852E-03, share of total = 0.204027467969768E-02
+PartMC level step 360: level 55 total rel diff = -0.675255731258595E-03, share of total = 0.176129174265782E-02
+PartMC particles step 360: worst level total rel diff = 0.245352599775384E-02 at level 1, sampling std = 0.122433667543679E-02
+PartMC lagrangian step 360: particles held at the top or bottom = 0, removed by thinning so far = 2773237, added by splitting so far = 7172226
+PartMC particles step 372: L2 rel err = 0.223781534675860, Poisson level = 0.229474313214800, total rel diff = -0.419804275146198E-05, moved frac = 0.125598667406232
+PartMC uniform step 372: background number L2 rel err = 0.223781534675860, Poisson level = 0.229474313214800
+PartMC particles step 372: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 372: per-level L2 rel err mean = 0.219951615965456, worst = 0.251151382352235 at level 3
+PartMC particles step 372: worst level total rel diff = 0.290766413648091E-02 at level 1, sampling std = 0.122913955038937E-02
+PartMC lagrangian step 372: particles held at the top or bottom = 0, removed by thinning so far = 2883353, added by splitting so far = 7331474
+PartMC particles step 384: L2 rel err = 0.223962871351717, Poisson level = 0.229535011010521, total rel diff = -0.769976386005599E-05, moved frac = 0.125510595861366
+PartMC uniform step 384: background number L2 rel err = 0.223962871351717, Poisson level = 0.229535011010521
+PartMC particles step 384: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 384: per-level L2 rel err mean = 0.220164741192626, worst = 0.253317471548471 at level 2
+PartMC particles step 384: worst level total rel diff = 0.320726767724433E-02 at level 1, sampling std = 0.123289965120955E-02
+PartMC lagrangian step 384: particles held at the top or bottom = 0, removed by thinning so far = 2992372, added by splitting so far = 7488683
+PartMC particles step 396: L2 rel err = 0.224381074654815, Poisson level = 0.229589561744420, total rel diff = -0.769352193278956E-05, moved frac = 0.125535479761381
+PartMC uniform step 396: background number L2 rel err = 0.224381074654815, Poisson level = 0.229589561744420
+PartMC particles step 396: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 396: per-level L2 rel err mean = 0.220594905530643, worst = 0.255626096823062 at level 2
+PartMC particles step 396: worst level total rel diff = 0.338890465539010E-02 at level 1, sampling std = 0.123717309099766E-02
+PartMC lagrangian step 396: particles held at the top or bottom = 0, removed by thinning so far = 3098838, added by splitting so far = 7643863
+PartMC particles step 408: L2 rel err = 0.224727142641730, Poisson level = 0.229648024278128, total rel diff = -0.663170077585747E-05, moved frac = 0.125799289434249
+PartMC uniform step 408: background number L2 rel err = 0.224727142641730, Poisson level = 0.229648024278128
+PartMC particles step 408: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 408: per-level L2 rel err mean = 0.220939664682614, worst = 0.255811568718384 at level 2
+PartMC particles step 408: worst level total rel diff = 0.390313382139440E-02 at level 1, sampling std = 0.124106863862209E-02
+PartMC lagrangian step 408: particles held at the top or bottom = 0, removed by thinning so far = 3203178, added by splitting so far = 7797163
+PartMC particles step 420: L2 rel err = 0.224840156650448, Poisson level = 0.229715240650010, total rel diff = -0.482292900994201E-05, moved frac = 0.126191412420076
+PartMC uniform step 420: background number L2 rel err = 0.224840156650448, Poisson level = 0.229715240650010
+PartMC particles step 420: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 420: per-level L2 rel err mean = 0.221172223274048, worst = 0.254732110516587 at level 2
+PartMC level step 420: level 1 total rel diff = 0.356889724011111E-02, share of total = 0.555535875586491E-02
+PartMC level step 420: level 2 total rel diff = 0.267578927162448E-03, share of total = 0.698224266548172E-02
+PartMC level step 420: level 3 total rel diff = 0.565282939942513E-03, share of total = 0.843632921122496E-02
+PartMC level step 420: level 4 total rel diff = -0.837772311159668E-03, share of total = 0.991516044930066E-02
+PartMC level step 420: level 5 total rel diff = 0.242466416806719E-02, share of total = 0.114109376842091E-01
+PartMC level step 420: level 6 total rel diff = 0.165352814804809E-02, share of total = 0.129148045186781E-01
+PartMC level step 420: level 7 total rel diff = -0.359509036345407E-03, share of total = 0.144156401666131E-01
+PartMC level step 420: level 8 total rel diff = -0.218983732900146E-02, share of total = 0.159048948196566E-01
+PartMC level step 420: level 9 total rel diff = -0.751348526576878E-03, share of total = 0.173715045668890E-01
+PartMC level step 420: level 10 total rel diff = -0.204073289601370E-04, share of total = 0.188040948305625E-01
+PartMC level step 420: level 11 total rel diff = 0.365192751574206E-03, share of total = 0.201936002383857E-01
+PartMC level step 420: level 12 total rel diff = -0.742530786410844E-03, share of total = 0.215326479413311E-01
+PartMC level step 420: level 13 total rel diff = -0.849457004077570E-03, share of total = 0.228102112582748E-01
+PartMC level step 420: level 14 total rel diff = 0.842905985349862E-03, share of total = 0.240205740080049E-01
+PartMC level step 420: level 15 total rel diff = 0.647302754110068E-03, share of total = 0.251569071484354E-01
+PartMC level step 420: level 16 total rel diff = -0.103059142477513E-02, share of total = 0.262126436121089E-01
+PartMC level step 420: level 17 total rel diff = 0.823758371584660E-03, share of total = 0.271780880953171E-01
+PartMC level step 420: level 18 total rel diff = -0.972250005533026E-03, share of total = 0.280436934009545E-01
+PartMC level step 420: level 19 total rel diff = -0.186299195795714E-03, share of total = 0.288032624119627E-01
+PartMC level step 420: level 20 total rel diff = 0.107233020607023E-02, share of total = 0.294512623770267E-01
+PartMC level step 420: level 21 total rel diff = -0.133153273443953E-02, share of total = 0.299797315585786E-01
+PartMC level step 420: level 22 total rel diff = 0.134571829598351E-02, share of total = 0.303802013711431E-01
+PartMC level step 420: level 23 total rel diff = 0.183812632415692E-02, share of total = 0.306418678262960E-01
+PartMC level step 420: level 24 total rel diff = -0.150221506026060E-02, share of total = 0.307785110892569E-01
+PartMC level step 420: level 25 total rel diff = -0.100208034102178E-02, share of total = 0.307960315871532E-01
+PartMC level step 420: level 26 total rel diff = 0.139429689179682E-03, share of total = 0.306874641023378E-01
+PartMC level step 420: level 27 total rel diff = -0.228585988939489E-03, share of total = 0.304526401907366E-01
+PartMC level step 420: level 28 total rel diff = 0.140857225405622E-02, share of total = 0.300928302476518E-01
+PartMC level step 420: level 29 total rel diff = -0.692353078000307E-03, share of total = 0.296050872145818E-01
+PartMC level step 420: level 30 total rel diff = -0.762022907275117E-03, share of total = 0.289872329048472E-01
+PartMC level step 420: level 31 total rel diff = -0.120684568383078E-02, share of total = 0.282343910325285E-01
+PartMC level step 420: level 32 total rel diff = 0.104962514171891E-02, share of total = 0.273450445747497E-01
+PartMC level step 420: level 33 total rel diff = -0.130987326582022E-02, share of total = 0.263168048615473E-01
+PartMC level step 420: level 34 total rel diff = 0.137019974243535E-02, share of total = 0.251561345570671E-01
+PartMC level step 420: level 35 total rel diff = -0.292756058152266E-03, share of total = 0.238776842392684E-01
+PartMC level step 420: level 36 total rel diff = 0.134696840605097E-02, share of total = 0.225077834498676E-01
+PartMC level step 420: level 37 total rel diff = -0.684900005143541E-03, share of total = 0.210651324864668E-01
+PartMC level step 420: level 38 total rel diff = -0.282924990500755E-03, share of total = 0.195640228402314E-01
+PartMC level step 420: level 39 total rel diff = -0.146048030200352E-03, share of total = 0.180065586300496E-01
+PartMC level step 420: level 40 total rel diff = 0.228517385367777E-04, share of total = 0.163929233944524E-01
+PartMC level step 420: level 41 total rel diff = 0.168987057767911E-03, share of total = 0.147381226993141E-01
+PartMC level step 420: level 42 total rel diff = -0.466799854723643E-04, share of total = 0.129300453851443E-01
+PartMC level step 420: level 43 total rel diff = -0.411409262742524E-03, share of total = 0.110240168532774E-01
+PartMC level step 420: level 44 total rel diff = 0.439573032851248E-03, share of total = 0.939375505047399E-02
+PartMC level step 420: level 45 total rel diff = 0.100663481594698E-02, share of total = 0.801963908908750E-02
+PartMC level step 420: level 46 total rel diff = -0.176707093451844E-02, share of total = 0.685898586845205E-02
+PartMC level step 420: level 47 total rel diff = 0.155589575949744E-02, share of total = 0.587693510607714E-02
+PartMC level step 420: level 48 total rel diff = -0.131725802981264E-03, share of total = 0.503900307011547E-02
+PartMC level step 420: level 49 total rel diff = 0.165992916377977E-03, share of total = 0.432325808341507E-02
+PartMC level step 420: level 50 total rel diff = -0.611863669473411E-03, share of total = 0.371332311590362E-02
+PartMC level step 420: level 51 total rel diff = -0.402248172214015E-03, share of total = 0.319173741173788E-02
+PartMC level step 420: level 52 total rel diff = 0.736107272342190E-03, share of total = 0.274517829353683E-02
+PartMC level step 420: level 53 total rel diff = 0.462259767965989E-03, share of total = 0.236453977773535E-02
+PartMC level step 420: level 54 total rel diff = 0.584891339034055E-03, share of total = 0.203906065738699E-02
+PartMC level step 420: level 55 total rel diff = -0.104880213668401E-02, share of total = 0.176046321924846E-02
+PartMC particles step 420: worst level total rel diff = 0.356889724011111E-02 at level 1, sampling std = 0.124475207327418E-02
+PartMC lagrangian step 420: particles held at the top or bottom = 0, removed by thinning so far = 3307713, added by splitting so far = 7949024
+PartMC particles step 432: L2 rel err = 0.224906316778624, Poisson level = 0.229789494633387, total rel diff = -0.615800786366044E-05, moved frac = 0.126514717242008
+PartMC uniform step 432: background number L2 rel err = 0.224906316778624, Poisson level = 0.229789494633387
+PartMC particles step 432: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 432: per-level L2 rel err mean = 0.221215081915473, worst = 0.255789742236244 at level 2
+PartMC particles step 432: worst level total rel diff = 0.381720957664311E-02 at level 1, sampling std = 0.124827150643862E-02
+PartMC lagrangian step 432: particles held at the top or bottom = 0, removed by thinning so far = 3415577, added by splitting so far = 8100666
+PartMC particles step 444: L2 rel err = 0.225576819691959, Poisson level = 0.229873093996171, total rel diff = -0.471542915418409E-05, moved frac = 0.126895324533052
+PartMC uniform step 444: background number L2 rel err = 0.225576819691959, Poisson level = 0.229873093996171
+PartMC particles step 444: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 444: per-level L2 rel err mean = 0.221977047675703, worst = 0.257478130829646 at level 2
+PartMC particles step 444: worst level total rel diff = 0.397638261895783E-02 at level 1, sampling std = 0.125153666647242E-02
+PartMC lagrangian step 444: particles held at the top or bottom = 0, removed by thinning so far = 3525744, added by splitting so far = 8252932
+PartMC particles step 456: L2 rel err = 0.225781153711488, Poisson level = 0.229963802098449, total rel diff = -0.448794558881525E-05, moved frac = 0.127591397231327
+PartMC uniform step 456: background number L2 rel err = 0.225781153711488, Poisson level = 0.229963802098449
+PartMC particles step 456: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 456: per-level L2 rel err mean = 0.222252980138637, worst = 0.259238122837289 at level 2
+PartMC particles step 456: worst level total rel diff = 0.370631392456167E-02 at level 1, sampling std = 0.125444726486409E-02
+PartMC lagrangian step 456: particles held at the top or bottom = 0, removed by thinning so far = 3639036, added by splitting so far = 8406350
+PartMC particles step 468: L2 rel err = 0.226124516816575, Poisson level = 0.230044922413990, total rel diff = -0.367996280245560E-05, moved frac = 0.127681070947271
+PartMC uniform step 468: background number L2 rel err = 0.226124516816575, Poisson level = 0.230044922413990
+PartMC particles step 468: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 468: per-level L2 rel err mean = 0.222510759275687, worst = 0.259535523909009 at level 2
+PartMC particles step 468: worst level total rel diff = 0.335812225680554E-02 at level 1, sampling std = 0.125759683293403E-02
+PartMC lagrangian step 468: particles held at the top or bottom = 1, removed by thinning so far = 3752366, added by splitting so far = 8561110
+PartMC particles step 480: L2 rel err = 0.226294046273443, Poisson level = 0.230121724293990, total rel diff = -0.143703032781431E-05, moved frac = 0.127459605883449
+PartMC uniform step 480: background number L2 rel err = 0.226294046273443, Poisson level = 0.230121724293990
+PartMC particles step 480: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 480: per-level L2 rel err mean = 0.222721168343098, worst = 0.260796999778931 at level 2
+PartMC level step 480: level 1 total rel diff = 0.365987712115357E-02, share of total = 0.556747316927556E-02
+PartMC level step 480: level 2 total rel diff = 0.274643851455147E-03, share of total = 0.699314353758734E-02
+PartMC level step 480: level 3 total rel diff = -0.458199601054088E-03, share of total = 0.844733160435885E-02
+PartMC level step 480: level 4 total rel diff = 0.324633557708731E-03, share of total = 0.992618143281995E-02
+PartMC level step 480: level 5 total rel diff = -0.598237518483535E-03, share of total = 0.114210527496244E-01
+PartMC level step 480: level 6 total rel diff = -0.113193873160111E-03, share of total = 0.129242536370336E-01
+PartMC level step 480: level 7 total rel diff = 0.139577735677188E-03, share of total = 0.144249416263644E-01
+PartMC level step 480: level 8 total rel diff = -0.607184004362216E-03, share of total = 0.159136294817557E-01
+PartMC level step 480: level 9 total rel diff = -0.863361120063466E-03, share of total = 0.173797806115435E-01
+PartMC level step 480: level 10 total rel diff = -0.211590216730895E-03, share of total = 0.188110793088859E-01
+PartMC level step 480: level 11 total rel diff = 0.121449414653796E-02, share of total = 0.201985637599404E-01
+PartMC level step 480: level 12 total rel diff = -0.526399931756960E-03, share of total = 0.215356343754721E-01
+PartMC level step 480: level 13 total rel diff = 0.102308644216675E-03, share of total = 0.228114534152075E-01
+PartMC level step 480: level 14 total rel diff = 0.392631943890720E-03, share of total = 0.240211029453906E-01
+PartMC level step 480: level 15 total rel diff = 0.121700420841453E-02, share of total = 0.251559576819756E-01
+PartMC level step 480: level 16 total rel diff = 0.530565330919774E-03, share of total = 0.262106292604036E-01
+PartMC level step 480: level 17 total rel diff = 0.850979850930411E-04, share of total = 0.271761254754141E-01
+PartMC level step 480: level 18 total rel diff = -0.130667010892971E-02, share of total = 0.280428852819116E-01
+PartMC level step 480: level 19 total rel diff = -0.108028851290620E-02, share of total = 0.288038190172500E-01
+PartMC level step 480: level 20 total rel diff = -0.393379130673721E-03, share of total = 0.294521135976192E-01
+PartMC level step 480: level 21 total rel diff = 0.761243349543861E-03, share of total = 0.299800297688600E-01
+PartMC level step 480: level 22 total rel diff = 0.122300375740925E-02, share of total = 0.303790912470713E-01
+PartMC level step 480: level 23 total rel diff = -0.175647560649994E-02, share of total = 0.306399456757802E-01
+PartMC level step 480: level 24 total rel diff = -0.559338665016340E-03, share of total = 0.307785115576978E-01
+PartMC level step 480: level 25 total rel diff = -0.120155576540770E-03, share of total = 0.307963543545384E-01
+PartMC level step 480: level 26 total rel diff = 0.103384362672498E-02, share of total = 0.306857422620083E-01
+PartMC level step 480: level 27 total rel diff = -0.278185648660778E-03, share of total = 0.304489910101973E-01
+PartMC level step 480: level 28 total rel diff = -0.911327190915578E-04, share of total = 0.300864474893754E-01
+PartMC level step 480: level 29 total rel diff = 0.110220485570300E-03, share of total = 0.295979271082481E-01
+PartMC level step 480: level 30 total rel diff = 0.447090319314114E-03, share of total = 0.289802314733590E-01
+PartMC level step 480: level 31 total rel diff = 0.298514120531834E-03, share of total = 0.282291470499282E-01
+PartMC level step 480: level 32 total rel diff = 0.766074355831314E-04, share of total = 0.273415964788752E-01
+PartMC level step 480: level 33 total rel diff = -0.258935651333836E-04, share of total = 0.263136471406078E-01
+PartMC level step 480: level 34 total rel diff = -0.717093249827827E-03, share of total = 0.251537037562132E-01
+PartMC level step 480: level 35 total rel diff = -0.169390804587322E-02, share of total = 0.238758024606337E-01
+PartMC level step 480: level 36 total rel diff = 0.209856063517511E-02, share of total = 0.225068203872743E-01
+PartMC level step 480: level 37 total rel diff = -0.125063373938250E-03, share of total = 0.210643417916211E-01
+PartMC level step 480: level 38 total rel diff = 0.103092541136940E-03, share of total = 0.195635783045873E-01
+PartMC level step 480: level 39 total rel diff = -0.430684997339448E-03, share of total = 0.180074315052183E-01
+PartMC level step 480: level 40 total rel diff = 0.402937057000452E-03, share of total = 0.163913844600323E-01
+PartMC level step 480: level 41 total rel diff = -0.254479619799519E-03, share of total = 0.147289119960921E-01
+PartMC level step 480: level 42 total rel diff = 0.460238902528776E-03, share of total = 0.129217081597836E-01
+PartMC level step 480: level 43 total rel diff = -0.723657383757015E-03, share of total = 0.110172312818897E-01
+PartMC level step 480: level 44 total rel diff = 0.671350983098229E-03, share of total = 0.938897880166619E-02
+PartMC level step 480: level 45 total rel diff = 0.189216635626988E-03, share of total = 0.801566164170993E-02
+PartMC level step 480: level 46 total rel diff = -0.174942217028906E-02, share of total = 0.685511288407832E-02
+PartMC level step 480: level 47 total rel diff = 0.195046390138010E-02, share of total = 0.587352848132477E-02
+PartMC level step 480: level 48 total rel diff = 0.144854145966322E-03, share of total = 0.503608261444471E-02
+PartMC level step 480: level 49 total rel diff = -0.647453730070469E-03, share of total = 0.432039510715103E-02
+PartMC level step 480: level 50 total rel diff = 0.187896915880170E-03, share of total = 0.371086009887131E-02
+PartMC level step 480: level 51 total rel diff = -0.137421890803135E-02, share of total = 0.318969422492334E-02
+PartMC level step 480: level 52 total rel diff = 0.207925213641325E-02, share of total = 0.274343529133497E-02
+PartMC level step 480: level 53 total rel diff = -0.297456575920618E-03, share of total = 0.236303511733413E-02
+PartMC level step 480: level 54 total rel diff = 0.582864843790221E-03, share of total = 0.203786703524944E-02
+PartMC level step 480: level 55 total rel diff = -0.764420391906828E-03, share of total = 0.175962001218588E-02
+PartMC particles step 480: worst level total rel diff = 0.365987712115357E-02 at level 1, sampling std = 0.126023812328462E-02
+PartMC lagrangian step 480: particles held at the top or bottom = 0, removed by thinning so far = 3865633, added by splitting so far = 8713978
+PartMC particles step 492: L2 rel err = 0.226432999025781, Poisson level = 0.230181444622872, total rel diff = -0.988305123663198E-06, moved frac = 0.127110730263691
+PartMC uniform step 492: background number L2 rel err = 0.226432999025781, Poisson level = 0.230181444622872
+PartMC particles step 492: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 492: per-level L2 rel err mean = 0.222853629759390, worst = 0.259243221466528 at level 2
+PartMC particles step 492: worst level total rel diff = 0.330540142586955E-02 at level 1, sampling std = 0.126286162405880E-02
+PartMC lagrangian step 492: particles held at the top or bottom = 1, removed by thinning so far = 3977351, added by splitting so far = 8864769
+PartMC particles step 504: L2 rel err = 0.226677209356228, Poisson level = 0.230235962530795, total rel diff = 0.135796592087192E-05, moved frac = 0.126839976328827
+PartMC uniform step 504: background number L2 rel err = 0.226677209356228, Poisson level = 0.230235962530795
+PartMC particles step 504: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 504: per-level L2 rel err mean = 0.223137946489365, worst = 0.262306480826578 at level 2
+PartMC particles step 504: worst level total rel diff = 0.338516288889168E-02 at level 1, sampling std = 0.126570743055920E-02
+PartMC lagrangian step 504: particles held at the top or bottom = 1, removed by thinning so far = 4087824, added by splitting so far = 9012558
+PartMC particles step 516: L2 rel err = 0.227130859411493, Poisson level = 0.230292133210242, total rel diff = 0.410233320514243E-05, moved frac = 0.126943637517891
+PartMC uniform step 516: background number L2 rel err = 0.227130859411493, Poisson level = 0.230292133210242
+PartMC particles step 516: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 516: per-level L2 rel err mean = 0.223538939532931, worst = 0.260891439314208 at level 2
+PartMC particles step 516: worst level total rel diff = 0.338994831211292E-02 at level 1, sampling std = 0.126885640644962E-02
+PartMC lagrangian step 516: particles held at the top or bottom = 2, removed by thinning so far = 4195772, added by splitting so far = 9158132
+PartMC particles step 528: L2 rel err = 0.227033364961291, Poisson level = 0.230353171576871, total rel diff = 0.662892658902072E-05, moved frac = 0.126924591842145
+PartMC uniform step 528: background number L2 rel err = 0.227033364961291, Poisson level = 0.230353171576871
+PartMC particles step 528: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 528: per-level L2 rel err mean = 0.223511017300073, worst = 0.263241377031928 at level 2
+PartMC particles step 528: worst level total rel diff = 0.448902838276499E-02 at level 1, sampling std = 0.127325238164720E-02
+PartMC lagrangian step 528: particles held at the top or bottom = 2, removed by thinning so far = 4301993, added by splitting so far = 9302646
+PartMC particles step 540: L2 rel err = 0.227252210567135, Poisson level = 0.230412138336885, total rel diff = 0.478894518830282E-05, moved frac = 0.127238778292847
+PartMC uniform step 540: background number L2 rel err = 0.227252210567135, Poisson level = 0.230412138336885
+PartMC particles step 540: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 540: per-level L2 rel err mean = 0.223741290783506, worst = 0.263279661518382 at level 2
+PartMC level step 540: level 1 total rel diff = 0.417663058630913E-02, share of total = 0.555638163969169E-02
+PartMC level step 540: level 2 total rel diff = 0.761860739246334E-03, share of total = 0.698379700482226E-02
+PartMC level step 540: level 3 total rel diff = -0.210406691251408E-02, share of total = 0.843895012147951E-02
+PartMC level step 540: level 4 total rel diff = 0.122501913500495E-03, share of total = 0.991863860373003E-02
+PartMC level step 540: level 5 total rel diff = -0.348675565060796E-03, share of total = 0.114150274088879E-01
+PartMC level step 540: level 6 total rel diff = -0.700488894743168E-03, share of total = 0.129201062586975E-01
+PartMC level step 540: level 7 total rel diff = 0.601537691280241E-03, share of total = 0.144224011616898E-01
+PartMC level step 540: level 8 total rel diff = 0.125559071071724E-02, share of total = 0.159128544740022E-01
+PartMC level step 540: level 9 total rel diff = -0.158396192767563E-02, share of total = 0.173813135027982E-01
+PartMC level step 540: level 10 total rel diff = -0.573590921861600E-03, share of total = 0.188147985380680E-01
+PartMC level step 540: level 11 total rel diff = 0.493140477376919E-03, share of total = 0.202047557354232E-01
+PartMC level step 540: level 12 total rel diff = -0.654298177201196E-03, share of total = 0.215430667310612E-01
+PartMC level step 540: level 13 total rel diff = 0.113929230697929E-02, share of total = 0.228209390721720E-01
+PartMC level step 540: level 14 total rel diff = 0.944823141082463E-04, share of total = 0.240303404366457E-01
+PartMC level step 540: level 15 total rel diff = 0.780074165876554E-03, share of total = 0.251653590665629E-01
+PartMC level step 540: level 16 total rel diff = 0.235578718046137E-03, share of total = 0.262199429134424E-01
+PartMC level step 540: level 17 total rel diff = -0.333470381586598E-03, share of total = 0.271842741022357E-01
+PartMC level step 540: level 18 total rel diff = -0.912370400068530E-03, share of total = 0.280498527001928E-01
+PartMC level step 540: level 19 total rel diff = -0.298555203877782E-03, share of total = 0.288116596384270E-01
+PartMC level step 540: level 20 total rel diff = -0.123296243549298E-02, share of total = 0.294612517109536E-01
+PartMC level step 540: level 21 total rel diff = 0.320381477418197E-03, share of total = 0.299903403279456E-01
+PartMC level step 540: level 22 total rel diff = -0.690341016644891E-03, share of total = 0.303901451650870E-01
+PartMC level step 540: level 23 total rel diff = 0.836443513138718E-03, share of total = 0.306493669203692E-01
+PartMC level step 540: level 24 total rel diff = 0.391902061471772E-04, share of total = 0.307853810557945E-01
+PartMC level step 540: level 25 total rel diff = 0.104936332278771E-02, share of total = 0.308009550698847E-01
+PartMC level step 540: level 26 total rel diff = -0.258418549578532E-03, share of total = 0.306882824439335E-01
+PartMC level step 540: level 27 total rel diff = -0.170364508396448E-02, share of total = 0.304506794215846E-01
+PartMC level step 540: level 28 total rel diff = 0.126733368827558E-02, share of total = 0.300867973044303E-01
+PartMC level step 540: level 29 total rel diff = 0.931515205855105E-03, share of total = 0.295976861952288E-01
+PartMC level step 540: level 30 total rel diff = -0.528579195820944E-03, share of total = 0.289806303661329E-01
+PartMC level step 540: level 31 total rel diff = -0.778527650231231E-03, share of total = 0.282304716068112E-01
+PartMC level step 540: level 32 total rel diff = -0.116569951521539E-04, share of total = 0.273439570872347E-01
+PartMC level step 540: level 33 total rel diff = 0.150102916387085E-02, share of total = 0.263167464921478E-01
+PartMC level step 540: level 34 total rel diff = -0.103052651502578E-02, share of total = 0.251564639053225E-01
+PartMC level step 540: level 35 total rel diff = 0.983993007726003E-04, share of total = 0.238767557900294E-01
+PartMC level step 540: level 36 total rel diff = 0.333734799461194E-03, share of total = 0.225054973084612E-01
+PartMC level step 540: level 37 total rel diff = -0.312874502112814E-03, share of total = 0.210603541563171E-01
+PartMC level step 540: level 38 total rel diff = 0.551573301384112E-03, share of total = 0.195576456845824E-01
+PartMC level step 540: level 39 total rel diff = -0.135025973830860E-04, share of total = 0.179998746326512E-01
+PartMC level step 540: level 40 total rel diff = -0.401700957265327E-03, share of total = 0.163834255191103E-01
+PartMC level step 540: level 41 total rel diff = 0.499929444487845E-03, share of total = 0.147180527031499E-01
+PartMC level step 540: level 42 total rel diff = -0.716139329226095E-03, share of total = 0.129128948256539E-01
+PartMC level step 540: level 43 total rel diff = 0.685812015995824E-03, share of total = 0.110096449913881E-01
+PartMC level step 540: level 44 total rel diff = 0.342686070211817E-03, share of total = 0.938101498638949E-02
+PartMC level step 540: level 45 total rel diff = -0.460980129661892E-03, share of total = 0.800820856089480E-02
+PartMC level step 540: level 46 total rel diff = -0.108890756384150E-02, share of total = 0.684989407420106E-02
+PartMC level step 540: level 47 total rel diff = 0.161306207377154E-02, share of total = 0.587016423513323E-02
+PartMC level step 540: level 48 total rel diff = 0.468986729568854E-03, share of total = 0.503293286423718E-02
+PartMC level step 540: level 49 total rel diff = -0.817431769026489E-03, share of total = 0.431723331947293E-02
+PartMC level step 540: level 50 total rel diff = 0.248628680278751E-03, share of total = 0.370796182693917E-02
+PartMC level step 540: level 51 total rel diff = -0.868491782830216E-03, share of total = 0.318707874307608E-02
+PartMC level step 540: level 52 total rel diff = 0.136290333386424E-02, share of total = 0.274128173048266E-02
+PartMC level step 540: level 53 total rel diff = 0.944050976570132E-04, share of total = 0.236131865238107E-02
+PartMC level step 540: level 54 total rel diff = 0.590973901679392E-03, share of total = 0.203651796234962E-02
+PartMC level step 540: level 55 total rel diff = -0.618036218856144E-03, share of total = 0.175863325020792E-02
+PartMC particles step 540: worst level total rel diff = 0.417663058630913E-02 at level 1, sampling std = 0.127575369963624E-02
+PartMC lagrangian step 540: particles held at the top or bottom = 1, removed by thinning so far = 4405652, added by splitting so far = 9445086
+PartMC particles step 552: L2 rel err = 0.227732827835996, Poisson level = 0.230483545542045, total rel diff = 0.536458957510564E-05, moved frac = 0.127454976052993
+PartMC uniform step 552: background number L2 rel err = 0.227732827835996, Poisson level = 0.230483545542045
+PartMC particles step 552: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 552: per-level L2 rel err mean = 0.224089265485050, worst = 0.263852971509997 at level 2
+PartMC particles step 552: worst level total rel diff = 0.455534920074840E-02 at level 1, sampling std = 0.127834975980821E-02
+PartMC lagrangian step 552: particles held at the top or bottom = 0, removed by thinning so far = 4512741, added by splitting so far = 9589118
+PartMC particles step 564: L2 rel err = 0.227504625721799, Poisson level = 0.230566258597283, total rel diff = 0.554421836748467E-05, moved frac = 0.127670951704356
+PartMC uniform step 564: background number L2 rel err = 0.227504625721799, Poisson level = 0.230566258597283
+PartMC particles step 564: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 564: per-level L2 rel err mean = 0.224010968764390, worst = 0.264134183986339 at level 2
+PartMC particles step 564: worst level total rel diff = 0.412254345370777E-02 at level 1, sampling std = 0.128048470419488E-02
+PartMC lagrangian step 564: particles held at the top or bottom = 0, removed by thinning so far = 4622611, added by splitting so far = 9731537
+PartMC particles step 576: L2 rel err = 0.227850299023164, Poisson level = 0.230643467686133, total rel diff = 0.853756918932942E-05, moved frac = 0.127825701094939
+PartMC uniform step 576: background number L2 rel err = 0.227850299023164, Poisson level = 0.230643467686133
+PartMC particles step 576: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 576: per-level L2 rel err mean = 0.224383659253094, worst = 0.264620152475676 at level 2
+PartMC particles step 576: worst level total rel diff = 0.406813196616573E-02 at level 1, sampling std = 0.128314111364193E-02
+PartMC lagrangian step 576: particles held at the top or bottom = 0, removed by thinning so far = 4732467, added by splitting so far = 9872679
+PartMC particles step 588: L2 rel err = 0.228246690229862, Poisson level = 0.230724288297209, total rel diff = 0.486731605015073E-05, moved frac = 0.127716554348168
+PartMC uniform step 588: background number L2 rel err = 0.228246690229862, Poisson level = 0.230724288297209
+PartMC particles step 588: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 588: per-level L2 rel err mean = 0.224690835641752, worst = 0.266772361320757 at level 2
+PartMC particles step 588: worst level total rel diff = 0.531385948863394E-02 at level 1, sampling std = 0.128724462540455E-02
+PartMC lagrangian step 588: particles held at the top or bottom = 0, removed by thinning so far = 4844470, added by splitting so far = 10016561
+PartMC particles step 600: L2 rel err = 0.228363466372269, Poisson level = 0.230799604378901, total rel diff = 0.493805789012406E-05, moved frac = 0.127047844556015
+PartMC uniform step 600: background number L2 rel err = 0.228363466372269, Poisson level = 0.230799604378901
+PartMC particles step 600: n_part per cell mean/min/max = 22 10 40
+PartMC particles step 600: per-level L2 rel err mean = 0.224804700956196, worst = 0.266104493315537 at level 2
+PartMC level step 600: level 1 total rel diff = 0.529423652662464E-02, share of total = 0.556819006018181E-02
+PartMC level step 600: level 2 total rel diff = -0.603437012225427E-04, share of total = 0.699406096896482E-02
+PartMC level step 600: level 3 total rel diff = 0.564706244933433E-03, share of total = 0.844926351303715E-02
+PartMC level step 600: level 4 total rel diff = 0.799591205855599E-04, share of total = 0.992852392848632E-02
+PartMC level step 600: level 5 total rel diff = -0.837980840382002E-03, share of total = 0.114242818340703E-01
+PartMC level step 600: level 6 total rel diff = 0.104610091213519E-02, share of total = 0.129280562269843E-01
+PartMC level step 600: level 7 total rel diff = -0.138085492482631E-02, share of total = 0.144291497423613E-01
+PartMC level step 600: level 8 total rel diff = -0.173612856354732E-02, share of total = 0.159188623181838E-01
+PartMC level step 600: level 9 total rel diff = 0.141506825721782E-03, share of total = 0.173864992761700E-01
+PartMC level step 600: level 10 total rel diff = 0.518581479006963E-03, share of total = 0.188196294789497E-01
+PartMC level step 600: level 11 total rel diff = -0.483133684287540E-03, share of total = 0.202095326217475E-01
+PartMC level step 600: level 12 total rel diff = -0.469895476016724E-03, share of total = 0.215473590727117E-01
+PartMC level step 600: level 13 total rel diff = -0.953196968240810E-04, share of total = 0.228236056562202E-01
+PartMC level step 600: level 14 total rel diff = 0.439285984248361E-03, share of total = 0.240317970018872E-01
+PartMC level step 600: level 15 total rel diff = 0.580882841327846E-03, share of total = 0.251645270531080E-01
+PartMC level step 600: level 16 total rel diff = 0.143201968306972E-03, share of total = 0.262171346937735E-01
+PartMC level step 600: level 17 total rel diff = 0.490425456595611E-03, share of total = 0.271807682698108E-01
+PartMC level step 600: level 18 total rel diff = 0.114781494410243E-03, share of total = 0.280472354415981E-01
+PartMC level step 600: level 19 total rel diff = -0.158557002034809E-02, share of total = 0.288093198852892E-01
+PartMC level step 600: level 20 total rel diff = -0.103297798018764E-03, share of total = 0.294587858225819E-01
+PartMC level step 600: level 21 total rel diff = -0.113943908959502E-02, share of total = 0.299883902635983E-01
+PartMC level step 600: level 22 total rel diff = 0.135326055396234E-03, share of total = 0.303880652089853E-01
+PartMC level step 600: level 23 total rel diff = -0.835834241816880E-03, share of total = 0.306469510663489E-01
+PartMC level step 600: level 24 total rel diff = 0.214692007902562E-02, share of total = 0.307848498908908E-01
+PartMC level step 600: level 25 total rel diff = 0.230265319388856E-03, share of total = 0.308004140524253E-01
+PartMC level step 600: level 26 total rel diff = -0.165572391029600E-02, share of total = 0.306878116887533E-01
+PartMC level step 600: level 27 total rel diff = 0.469822982194001E-03, share of total = 0.304519954237226E-01
+PartMC level step 600: level 28 total rel diff = 0.100404820003330E-02, share of total = 0.300915319719839E-01
+PartMC level step 600: level 29 total rel diff = -0.170047097256876E-03, share of total = 0.296055149325224E-01
+PartMC level step 600: level 30 total rel diff = -0.767637704267465E-03, share of total = 0.289890560272886E-01
+PartMC level step 600: level 31 total rel diff = 0.471646494893285E-03, share of total = 0.282374525744021E-01
+PartMC level step 600: level 32 total rel diff = -0.251548411546954E-03, share of total = 0.273497996223458E-01
+PartMC level step 600: level 33 total rel diff = 0.676127598529641E-03, share of total = 0.263206367401598E-01
+PartMC level step 600: level 34 total rel diff = -0.459276428312450E-03, share of total = 0.251563248030541E-01
+PartMC level step 600: level 35 total rel diff = 0.180968779227775E-02, share of total = 0.238731928800220E-01
+PartMC level step 600: level 36 total rel diff = 0.190434666512029E-03, share of total = 0.225007890629296E-01
+PartMC level step 600: level 37 total rel diff = -0.128514974495031E-02, share of total = 0.210552460223595E-01
+PartMC level step 600: level 38 total rel diff = -0.510128215367223E-03, share of total = 0.195518886493008E-01
+PartMC level step 600: level 39 total rel diff = 0.113900284351720E-02, share of total = 0.179935654266881E-01
+PartMC level step 600: level 40 total rel diff = -0.113655320755013E-02, share of total = 0.163755011623518E-01
+PartMC level step 600: level 41 total rel diff = 0.997637802361284E-03, share of total = 0.147054662271937E-01
+PartMC level step 600: level 42 total rel diff = -0.368651907916018E-03, share of total = 0.129027557688617E-01
+PartMC level step 600: level 43 total rel diff = 0.994888256513615E-04, share of total = 0.110011259724326E-01
+PartMC level step 600: level 44 total rel diff = 0.853122056084343E-03, share of total = 0.937378591061424E-02
+PartMC level step 600: level 45 total rel diff = -0.225137361097638E-03, share of total = 0.800186033054299E-02
+PartMC level step 600: level 46 total rel diff = -0.225051504813478E-02, share of total = 0.684430588815820E-02
+PartMC level step 600: level 47 total rel diff = 0.270883012462075E-02, share of total = 0.586472176715604E-02
+PartMC level step 600: level 48 total rel diff = -0.848823051853298E-04, share of total = 0.502778583011133E-02
+PartMC level step 600: level 49 total rel diff = -0.170443818633736E-03, share of total = 0.431314942719309E-02
+PartMC level step 600: level 50 total rel diff = -0.146346876402803E-03, share of total = 0.370458631307925E-02
+PartMC level step 600: level 51 total rel diff = -0.962471012451060E-03, share of total = 0.318432469633023E-02
+PartMC level step 600: level 52 total rel diff = 0.193476687549499E-02, share of total = 0.273899791424846E-02
+PartMC level step 600: level 53 total rel diff = 0.234909815172157E-03, share of total = 0.235933739198959E-02
+PartMC level step 600: level 54 total rel diff = 0.255610471764811E-03, share of total = 0.203485231652025E-02
+PartMC level step 600: level 55 total rel diff = -0.699623965462748E-03, share of total = 0.175738390931809E-02
+PartMC particles step 600: worst level total rel diff = 0.529423652662464E-02 at level 1, sampling std = 0.128986611985177E-02
+PartMC lagrangian step 600: particles held at the top or bottom = 0, removed by thinning so far = 4956114, added by splitting so far = 10158939

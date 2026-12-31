@@ -1,0 +1,9 @@
+total   sites 349  model mean 0.304  AERONET mean 0.163  NMB +87.1%  R 0.79  within factor 2: 52%
+fine    sites 367  model mean 0.250  AERONET mean 0.119  NMB +110.5%  R 0.84  within factor 2: 37%
+coarse  sites 367  model mean 0.050  AERONET mean 0.056  NMB -10.3%  R 0.74  within factor 2: 82%
+all matched site-snapshot pairs: N 8168 NMB +84.1% R 0.48 within factor 2: 53%
+  North America                sites 110  model 0.192  AERONET 0.100  NMB +92%  R 0.68
+  Europe                       sites 101  model 0.228  AERONET 0.114  NMB +99%  R 0.25
+  North Africa and Middle East sites  22  model 0.349  AERONET 0.318  NMB +10%  R 0.76
+  South and East Asia          sites  60  model 0.610  AERONET 0.314  NMB +94%  R 0.66
+  Southern Hemisphere          sites  51  model 0.322  AERONET 0.146  NMB +120%  R 0.89

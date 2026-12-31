@@ -1,0 +1,29 @@
+AERONET V3 Level 2.0 daily, 2022, reduced by obs_aeronet.py
+raw dir: runs/obs/aeronet
+rows read: AOD 92382, SDA 91689 (days inside 2022)
+sites with any Level 2.0 data: 510 (AOD550 484, SDA 503)
+sites in aeronet_locations_v3.txt: 1678; data sites missing there: 0
+sites above 1000 m: 72 (with AOD550 72)
+site-days with AOD550: 82473; method 500-675 80962, 440-675 1360, 440-870 151
+site-months (>= 7 days) aod550      3920 at 462 sites
+site-months (>= 7 days) ae440_870   4131 at 487 sites
+site-months (>= 7 days) aod500      3857 at 457 sites
+site-months (>= 7 days) fine500     4043 at 481 sites
+site-months (>= 7 days) coarse500   4043 at 481 sites
+site-months of AOD550 by month: 303 305 341 338 340 334 345 346 342 331 305 290
+monthly AOD550, all sites: n 3920, mean 0.152, median 0.109, p5 0.034, p25 0.068, p75 0.174, p95 0.445, max 1.431
+monthly AOD550, sites <= 1000 m: n 3313, mean 0.161, median 0.116, p5 0.042, p25 0.075, p75 0.184, p95 0.469, max 1.431
+SDA fine+coarse vs total at 500 nm: 84655 days, median |rel diff| 0.00e+00, max 1.03e-04
+SDA total vs AOD product at 500 nm: 79829 days, median rel diff -0.010, p5 -0.044, p95 0.021
+
+sanity sites: monthly AOD550 (Jan..Dec), annual mean of months, and coarse fraction coarse500/(fine500+coarse500) from monthly means
+Mauna_Loa      elev  3402 m  0.01 0.01 0.02 0.02 0.02 0.02 0.02 0.02 0.01 0.01 0.10 0.07  mean 0.027  coarse frac 0.25
+GSFC           elev    87 m  0.06 0.06 0.08 0.11 0.14 0.14 0.16 0.12 0.12 0.06 0.06 0.05  mean 0.096  coarse frac 0.21
+Banizoumbou    elev   274 m  0.27 0.54 1.43 0.51 0.52 0.38 0.31   -  0.18   -  0.18   -   mean 0.481  coarse frac 0.72
+Dakar_Belair   elev    15 m  0.24 0.46 0.52 0.45 0.42 1.00 0.55 0.36 0.25 0.42 0.28 0.23  mean 0.431  coarse frac 0.73
+Beijing-CAMS   elev   106 m  0.29   -    -    -    -    -    -    -    -    -    -    -   mean 0.288  coarse frac 0.13
+Kanpur         elev   123 m  0.81 0.55 0.37 0.66 0.80 0.73 0.47 0.52 0.53 0.62 0.88 0.71  mean 0.638  coarse frac 0.23
+Lille          elev    60 m  0.09 0.06 0.21 0.16 0.13 0.11 0.12 0.13 0.09 0.08 0.08 0.08  mean 0.113  coarse frac 0.32
+Capo_Verde     elev    60 m  0.16 0.28 0.30 0.25 0.37 0.76 0.47 0.43 0.35 0.35 0.22 0.11  mean 0.338  coarse frac 0.76
+
+output: data/aeronet_2022.npz (3.21 MB)

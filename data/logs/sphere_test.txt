@@ -1,0 +1,33 @@
+x1.2562.grid.nc: 2562 cells, h = 480.5 km, irregularity mean 0.0085 99% 0.0657 max 0.0657
+compiled and plain field setup differ by 3.1e-16 and 0.0e+00
+rt dt/1 velocity error 0.0358  return error 205.74 km = 0.428 h; 50/90/99/100% (km): [ 113.9  312.2  677.7 1942.4]
+rt dt/4 velocity error 0.0358  return error 199.22 km = 0.415 h; 50/90/99/100% (km): [ 103.6  300.3  680.5 2090.3]
+interp dt/1 velocity error 0.0027  return error 55.84 km = 0.116 h; 50/90/99/100% (km): [ 36.5  97.1 115.6 130.2]
+interp dt/4 velocity error 0.0027  return error 56.85 km = 0.118 h; 50/90/99/100% (km): [ 37.2  99.2 117.6 130. ]
+x1.10242.grid.nc: 10242 cells, h = 240.3 km, irregularity mean 0.0045 99% 0.0405 max 0.0663
+compiled and plain field setup differ by 3.0e-16 and 0.0e+00
+rt dt/1 velocity error 0.0183  return error 74.49 km = 0.310 h; 50/90/99/100% (km): [ 40.1 112.8 248.7 977.5]
+rt dt/4 velocity error 0.0183  return error 70.83 km = 0.295 h; 50/90/99/100% (km): [ 36.4 109.  241.4 646.6]
+interp dt/1 velocity error 0.0007  return error 14.06 km = 0.059 h; 50/90/99/100% (km): [ 9.2 24.4 29.2 57.6]
+interp dt/4 velocity error 0.0007  return error 14.31 km = 0.060 h; 50/90/99/100% (km): [ 9.4 24.9 29.7 57.5]
+$ROOT/mesh/x1.40962.grid.nc: 40962 cells, h = 120.2 km, irregularity mean 0.0023 99% 0.0197 max 0.0664
+compiled and plain field setup differ by 4.1e-16 and 0.0e+00
+rt dt/1 velocity error 0.0092  return error 26.37 km = 0.219 h; 50/90/99/100% (km): [ 14.4  40.6  86.3 365.6]
+rt dt/4 velocity error 0.0092  return error 25.29 km = 0.210 h; 50/90/99/100% (km): [ 12.9  39.1  85.7 341.7]
+interp dt/1 velocity error 0.0002  return error 3.53 km = 0.029 h; 50/90/99/100% (km): [ 2.3  6.1  7.3 21. ]
+interp dt/4 velocity error 0.0002  return error 3.59 km = 0.030 h; 50/90/99/100% (km): [ 2.3  6.2  7.4 21. ]
+$ROOT/real60/x1.163842.static.nc: 163842 cells, h = 60.1 km, irregularity mean 0.0012 99% 0.0093 max 0.0664
+compiled and plain field setup differ by 3.0e-16 and 0.0e+00
+rt dt/1 velocity error 0.0046  return error 9.49 km = 0.158 h; 50/90/99/100% (km): [  5.1  14.5  31.6 122.6]
+rt dt/4 velocity error 0.0046  return error 9.02 km = 0.150 h; 50/90/99/100% (km): [ 4.6 13.9 31.5 88.3]
+interp dt/1 velocity error 0.0000  return error 0.89 km = 0.015 h; 50/90/99/100% (km): [ 0.6  1.5  1.8 15.4]
+interp dt/4 velocity error 0.0000  return error 0.90 km = 0.015 h; 50/90/99/100% (km): [ 0.6  1.6  1.9 15.4]
+$ROOT/mesh/x1.40962.grid.nc: 40962 cells, h = 120.2 km, irregularity mean 0.0023 99% 0.0197 max 0.0664
+compiled and plain field setup differ by 4.1e-16 and 0.0e+00
+disk 0 rt return error rms 23.5 km, max 104.0 km
+disk 0 interp return error rms 3.3 km, max 7.4 km
+disk 1 rt return error rms 23.9 km, max 147.6 km
+disk 1 interp return error rms 3.3 km, max 7.5 km
+$ROOT/mesh/x1.40962.grid.nc: 40962 cells, h = 120.2 km, irregularity mean 0.0023 99% 0.0197 max 0.0664
+compiled and plain field setup differ by 4.1e-16 and 0.0e+00
+DONE

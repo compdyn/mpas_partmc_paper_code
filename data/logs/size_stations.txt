@@ -1,0 +1,26 @@
+                              mon lev  z   | N50: obs  model cam | N100: obs model cam | noise of model N100
+BE0007R  Vielsalm             12  3   487 |  1789  1470   493 |   798   510   355 | 9%
+CZ0003R  Kosetice (NAOK)      12  0   535 |  1537  2010   695 |   804   868   496 | 8%
+DE0002R  Waldhof              12  0    74 |  1474  1573   439 |   626   652   299 | 11%
+DE0007R  Neuglobsow           12  0    62 |  2130  1585   446 |   932   694   305 | 10%
+DE0044R  Melpitz              11  0    86 |  2171  1774   553 |   973   790   381 | 10%
+ES0100R  El Arenosillo        12  0    41 |  1789  1409   440 |   641   559   307 | 13%
+ES1778R  Montseny             12  4   700 |  1611  1006   523 |   730   437   387 | 10%
+FI0023R  Värriö               12  2   400 |   460   400   171 |   227   208   100 | 15%
+FI0050R  Hyytiälä             12  1   181 |   793  1297   320 |   388   573   207 | 11%
+FR0022R  Observatoire Perenne 12  1   392 |  1440  1752   456 |   698   704   336 | 8%
+HU0002R  K-puszta             12  0   125 |  2392  1580   769 |  1257   769   579 | 7%
+IT0004R  Ispra                 9  0   209 |  4368  2188   803 |  2243   977   622 | 10%
+KR0100R  Anmyeon-do           12  0    46 |  3004  3743   939 |  1533  1597   699 | 11%
+NL0011R  Cabauw Zijdeweg      10  0     1 |  2282  2012   451 |   895   635   321 | 11%
+NO0002R  Birkenes II          12  2   219 |   842   832   216 |   353   338   142 | 14%
+NO0042G  Zeppelin mountain (N 12  4   474 |   142   109    51 |    95    47    27 | 17%
+NO0059G  Trollhaugen          12  2  1553 |   116    20    12 |    37    16     3 | 19%
+SE0023R  Norunda Tornet       11  0    46 |  1069   760   317 |   472   396   205 | 11%
+N50 model    NMB -13%  R 0.79  within a factor of two 17 of 18
+N50 CAM-chem NMB -72%  R 0.87  within a factor of two 0 of 18
+N100 model    NMB -21%  R 0.81  within a factor of two 15 of 18
+N100 CAM-chem NMB -58%  R 0.90  within a factor of two 3 of 18
+AU0002G CCN months [ 1  2  3  4  5  6  7  8  9 10 11 12] SS [0.5] obs [300.] | model 0.1, 0.3, 1.0: [ 50. 128. 283.]
+FI0050R CCN months [ 5  6  7  8  9 10] SS [0.1 0.2 0.3 0.5 1. ] obs [ 159.  396.  542.  754. 1107.] | model 0.1, 0.3, 1.0: [133. 385. 809.]
+NO0042G CCN months [1 2 3] SS [0.1  0.2  0.3  0.4  0.5  0.75 1.  ] obs [106. 133. 134. 136. 138. 143. 146.] | model 0.1, 0.3, 1.0: [ 23.  64. 103.]

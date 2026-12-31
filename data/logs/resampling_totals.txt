@@ -1,0 +1,3 @@
+457 days = 57 sulfate lifetimes; mean burden of 2022 3.293e+10 mol
+halving      -1.113e+08 mol, -0.34% of the burden, -1.61 standard deviations
+coagulation  +1.922e+08 mol, +0.58% of the burden, +2.57 standard deviations

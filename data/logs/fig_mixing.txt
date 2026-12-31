@@ -1,0 +1,41 @@
+chi sfc daily a              area mean 0.392 land 0.537 ocean 0.337  5% 0.255 median 0.339 95% 0.656
+chi sfc daily o              area mean 0.701 land 0.784 ocean 0.669  5% 0.487 median 0.723 95% 0.878
+chi sfc daily h              area mean 0.533 land 0.587 ocean 0.513  5% 0.373 median 0.532 95% 0.744
+chi sfc pooled over the year a area mean 0.285 land 0.384 ocean 0.247  5% 0.182 median 0.231 95% 0.506
+chi sfc pooled over the year o area mean 0.721 land 0.797 ocean 0.692  5% 0.490 median 0.738 95% 0.891
+chi sfc pooled over the year h area mean 0.437 land 0.478 ocean 0.421  5% 0.224 median 0.435 95% 0.657
+chi_o on days with BC of at least 1% of the submicron mass (cells with 30 such days, 85% of the area): 0.783
+BC share of the submicron dry mass, area mean: 0.0163
+chi_a below 1 km, particles below 0.1  um: by mass 63%, by number 64%, by mass from half of the particles 65%
+chi_a below 1 km, particles 0.1 to 0.3 um: by mass 53%, by number 54%, by mass from half of the particles 55%
+chi_a below 1 km, particles 0.3 to 1   um: by mass 45%, by number 50%, by mass from half of the particles 50%
+chi_a below 1 km, particles above 1    um: by mass 67%, by number 73%, by mass from half of the particles 75%
+chi_a below 1 km, particles below 0.3  um: by mass 53%, by number 55%, by mass from half of the particles 54%
+chi_a below 1 km, particles below 1    um: by mass 43%, by number 53%, by mass from half of the particles 45%
+chi_a below 1 km, particles all        um: by mass 33%, by number 52%, by mass from half of the particles 37%
+coating Arctic, spring     10, 25, 50, 75, 90% of the BC mass: [1.43 1.97 2.78 3.4  3.83]
+coating East Asia, winter  10, 25, 50, 75, 90% of the BC mass: [1.18 1.84 2.26 2.62 2.98]
+coating East Asia, summer  10, 25, 50, 75, 90% of the BC mass: [1.14 1.28 2.   2.76 3.46]
+coating Europe             10, 25, 50, 75, 90% of the BC mass: [1.5  1.97 2.27 2.72 3.43]
+coating Central Africa     10, 25, 50, 75, 90% of the BC mass: [2.35 2.66 2.99 3.5  3.85]
+coating Amazon             10, 25, 50, 75, 90% of the BC mass: [2.59 2.86 3.29 3.74 4.33]
+CCN 0p1 error (%)            area mean 11.022 land 6.564 ocean 12.740  5% -12.774 median 11.471 95% 28.304
+  CCN 0p1 global mean 117.6 cm-3, internal mixture 125.4, ratio of means 1.0664; share of area with error > 10%: 0.592, > 20%: 0.131
+CCN 0p3 error (%)            area mean 13.665 land 9.696 ocean 15.194  5% -2.797 median 11.832 95% 33.940
+  CCN 0p3 global mean 261.3 cm-3, internal mixture 290.3, ratio of means 1.1110; share of area with error > 10%: 0.601, > 20%: 0.227
+BC share active 0p1 (%)      area mean 73.729 land 67.179 ocean 76.252  5% 50.617 median 73.911 95% 93.206
+  global, mass weighted: 72.5%
+BC share active 0p3 (%)      area mean 90.559 land 90.655 ocean 90.522  5% 77.106 median 92.469 95% 98.413
+  global, mass weighted: 92.0%
+BC origin Arctic, lowest layer   annual shares: Other and ocean 0.4%, North America 26.1%, Europe 17.8%, Russia and northern Asia 22.5%, East Asia 3.1%, South Asia 0.5%, Southeast Asia and Oceania 0.1%, Middle East and central Asia 1.1%, Africa 0.6%, Central and South America 0.0%, Arctic 27.8%
+   month  1: Other 1%, North 7%, Europe 31%, Russia 35%, East 3%, South 1%, Southeast 0%, Middle 3%, Africa 1%, Central 0%, Arctic 18%
+   month  4: Other 1%, North 9%, Europe 27%, Russia 28%, East 10%, South 1%, Southeast 0%, Middle 2%, Africa 2%, Central 0%, Arctic 19%
+   month  7: Other 0%, North 52%, Europe 4%, Russia 13%, East 1%, South 0%, Southeast 0%, Middle 0%, Africa 0%, Central 0%, Arctic 30%
+BC origin Arctic, column         annual shares: Other and ocean 0.8%, North America 27.1%, Europe 13.5%, Russia and northern Asia 17.8%, East Asia 12.8%, South Asia 7.0%, Southeast Asia and Oceania 3.4%, Middle East and central Asia 2.6%, Africa 7.3%, Central and South America 0.9%, Arctic 6.8%
+   month  1: Other 2%, North 17%, Europe 29%, Russia 9%, East 9%, South 13%, Southeast 3%, Middle 5%, Africa 10%, Central 1%, Arctic 3%
+   month  4: Other 1%, North 17%, Europe 17%, Russia 19%, East 18%, South 5%, Southeast 4%, Middle 4%, Africa 11%, Central 1%, Arctic 2%
+   month  7: Other 0%, North 49%, Europe 5%, Russia 18%, East 6%, South 2%, Southeast 2%, Middle 1%, Africa 4%, Central 0%, Arctic 14%
+BC origin Global, column         annual shares: Other and ocean 0.5%, North America 6.7%, Europe 3.0%, Russia and northern Asia 2.6%, East Asia 8.0%, South Asia 11.5%, Southeast Asia and Oceania 8.9%, Middle East and central Asia 2.6%, Africa 41.0%, Central and South America 15.0%, Arctic 0.2%
+   month  1: Other 1%, North 3%, Europe 2%, Russia 0%, East 5%, South 12%, Southeast 9%, Middle 2%, Africa 54%, Central 11%, Arctic 0%
+   month  4: Other 1%, North 8%, Europe 3%, Russia 6%, East 12%, South 19%, Southeast 15%, Middle 3%, Africa 24%, Central 10%, Arctic 0%
+   month  7: Other 0%, North 11%, Europe 5%, Russia 7%, East 9%, South 7%, Southeast 6%, Middle 3%, Africa 44%, Central 8%, Arctic 1%

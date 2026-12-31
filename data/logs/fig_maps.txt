@@ -1,0 +1,17 @@
+Sulfate         surface global mean ours 0.9753 MERRA-2 0.8232, bias +18.5%, r(log) 0.577, within factor 2: 45.3% of area; land ours 1.241 M2 1.476, ocean ours 0.873 M2 0.5717
+Black carbon    surface global mean ours 0.09881 MERRA-2 0.1539, bias -35.8%, r(log) 0.885, within factor 2: 50.7% of area; land ours 0.2275 M2 0.3715, ocean ours 0.04922 M2 0.07005
+Organic matter  surface global mean ours 1.426 MERRA-2 1.435, bias -0.6%, r(log) 0.918, within factor 2: 69.1% of area; land ours 3.78 M2 3.763, ocean ours 0.5192 M2 0.5384
+Dust            surface global mean ours 13.9 MERRA-2 18.89, bias -26.4%, r(log) 0.791, within factor 2: 43.2% of area; land ours 38.8 M2 52.74, ocean ours 4.313 M2 5.848
+Sea salt        surface global mean ours 17.09 MERRA-2 34.77, bias -50.9%, r(log) 0.927, within factor 2: 51.0% of area; land ours 2.038 M2 4.68, ocean ours 22.89 M2 46.36
+Sulfate         column  global mean ours 6.203 MERRA-2 3.089, bias +100.8%, r(log) 0.817, within factor 2: 40.2% of area; land ours 7.263 M2 4.338, ocean ours 5.794 M2 2.608
+Black carbon    column  global mean ours 0.4032 MERRA-2 0.5573, bias -27.6%, r(log) 0.955, within factor 2: 66.8% of area; land ours 0.6748 M2 0.8631, ocean ours 0.2986 M2 0.4395
+Organic matter  column  global mean ours 9.449 MERRA-2 4.991, bias +89.3%, r(log) 0.902, within factor 2: 49.9% of area; land ours 14.78 M2 8.424, ocean ours 7.397 M2 3.669
+Dust            column  global mean ours 42.26 MERRA-2 46.2, bias -8.5%, r(log) 0.874, within factor 2: 69.4% of area; land ours 89.26 M2 101.7, ocean ours 24.15 M2 24.84
+Sea salt        column  global mean ours 20.4 MERRA-2 25.33, bias -19.5%, r(log) 0.930, within factor 2: 81.7% of area; land ours 7.909 M2 6.311, ocean ours 25.21 M2 32.66
+burden SO4      ours 3.164 MERRA-2 1.576 CAM-chem 1.536 Tg
+burden BC       ours 0.206 MERRA-2 0.284 CAM-chem 0.103 Tg
+burden POM      ours 1.612 MERRA-2 nan CAM-chem 0.497 Tg
+burden SOA      ours 3.208 MERRA-2 nan CAM-chem 0.998 Tg
+burden OM       ours 4.820 MERRA-2 2.546 CAM-chem nan Tg
+burden dust     ours 21.555 MERRA-2 23.563 CAM-chem 32.465 Tg
+burden sea salt ours 10.406 MERRA-2 12.919 CAM-chem 7.242 Tg

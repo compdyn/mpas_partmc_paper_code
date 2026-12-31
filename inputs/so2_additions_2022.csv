@@ -1,0 +1,28 @@
+# name,country,lat,lon,add_kt_so2_per_yr,cluster  (so2cat_vs_edgar.py, year 2022, radius 2.0 deg, min 50 kt, ratio 0.30)
+Norilsk,Russia,69.3603,88.1332,1646.14,Norilsk
+East Lambeishor,Russia,66.7635,56.1918,77.17,Bajandyskaya
+Bajandyskaya,Russia,66.4322,56.6002,142.37,Bajandyskaya
+Astrakhan,Russia,46.7708,48.1179,65.77,Astrakhan
+Kyzyl Kum,Uzbekistan,40.1785,62.9191,18.35,Mubarek
+Mubarek,Uzbekistan,39.1860,65.2920,95.95,Mubarek
+Saman-Depe,Turkmenistan,38.9482,64.1392,38.68,Mubarek
+Qarshi,Uzbekistan,38.6836,65.9536,10.91,Mubarek
+Mary,Turkmenistan,37.0390,62.4200,215.33,Mary
+Sovetabad,Turkmenistan,36.4800,61.6200,67.07,Mary
+Khangiran,Iran,36.4672,60.8471,87.18,Mary
+Toos,Iran,36.4462,59.4140,17.53,Mary
+Neishabour,Iran,36.2820,58.7801,10.52,Mary
+Zarand,Iran,30.7600,56.6600,1.78,Sarcheshmeh
+Kerman,Iran,30.2100,56.7800,4.83,Sarcheshmeh
+Khatunabad,Iran,30.0791,55.3938,83.69,Sarcheshmeh
+Sarcheshmeh,Iran,29.9791,55.8571,88.78,Sarcheshmeh
+Golgohar,Iran,29.1360,55.3570,78.36,Sarcheshmeh
+Cantarell,Mexico,19.4400,-92.0200,426.04,Cantarell
+Minatitlan,Mexico,17.9781,-94.5295,119.53,Cantarell
+Reforma,Mexico,17.8936,-93.1863,337.53,Cantarell
+Ciudad,Mexico,17.8860,-92.4920,102.83,Cantarell
+Xan,Guatemala,17.5320,-90.7860,35.67,Cantarell
+Salina Cruz,Mexico,16.2061,-95.1776,91.92,Cantarell
+Jose,Venezuela,10.0761,-64.8749,142.99,Jose
+Ilo,Peru,-17.5000,-71.3600,155.49,Ilo
+Mt Isa,Australia,-20.7287,139.4810,196.63,Mt Isa

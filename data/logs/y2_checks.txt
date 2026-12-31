@@ -1,0 +1,11 @@
+emission number (carbonaceous)     expected 1.285021e+29 realized 1.285075e+29 ratio 1.00004
+emission mass (carbonaceous)       expected 7.092108e+10 realized 7.091658e+10 ratio 0.99994
+emission number (sea salt)         expected 2.151282e+27 realized 2.151191e+27 ratio 0.99996
+dry deposition number              expected 2.818227e+28 realized 2.818113e+28 ratio 0.99996
+convective removal number          expected 4.360539e+29 realized 4.360782e+29 ratio 1.00006
+largest deviation of any ratio in a segment: 0.0019
+MOSAIC events in 2022: step cap 233, zero water 0, negatives zeroed 137483, negative dry volume 0, mass balance 2352, gas solver failed 0, gas step failed 0
+cell-steps of chemistry in 2022: 9.868e+10
+sulfur in the atmosphere (mean of segment starts) 9.393e+09 mol
+thinning sulfate: sum -1.344e+08 mol, sd 6.398e+07 mol, sum/sd -2.10, sum/S -1.43e-02
+coagulation sulfate: sum 1.512e+08 mol, sd 6.929e+07 mol, sum/sd 2.18, sum/S 1.61e-02

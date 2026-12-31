@@ -1,0 +1,10 @@
+snapshot y2_20 files 512 particles 51324544 columns 40962
+with a column: 39048220 (76.08%); kinds without a column [1] kinds with [ 4  5  6  7  8  9 10 11 12]
+column ID min max 1 40962 distinct columns 39399
+region label differs from the region of the column: 0
+age 0-0.3 h: n 153858, distance from the column center (km) median 45, 99% 70, max 186
+age 0.3-1 h: n 208199, distance from the column center (km) median 47, 99% 101, max 232
+age 1-6 h: n 1274980, distance from the column center (km) median 103, 99% 411, max 1318
+age 6-24 h: n 2522638, distance from the column center (km) median 368, 99% 1563, max 5264
+age 24-120 h: n 5473744, distance from the column center (km) median 1290, 99% 8608, max 14076
+age 120-1e+09 h: n 15992292, distance from the column center (km) median 6993, 99% 17668, max 20009

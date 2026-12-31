@@ -1,0 +1,15 @@
+# PMC_GAS_WET with the SO2 in-cloud fraction from Henry's law: H* = H (1 + K1/[H+]) with
+# H = 1.23 M/atm, K1 = 1.3e-2 M (298 K, temperature-corrected), pH 4.5-5, 0.3 g/m3 of cloud
+# water at 275-290 K gives a dissolved fraction of 1-4%; 0.03 here. Others as gas_wet.dat.
+HNO3    1.0
+H2SO4   1.0
+HCl     1.0
+H2O2    1.0
+NH3     0.5
+HCHO    0.3
+SO2     0.03
+# DMS products for PMC_DMS_CHEM=1: MSA, DMSO, DMSO2 and CH3SO2H are very soluble
+MSA     1.0
+DMSO    1.0
+DMSO2   1.0
+CH3SO2H 1.0

@@ -1,0 +1,84 @@
+fig a: cell 51 with 6 edges, D=-4.5403 (domain units), sum F=-0.06290
+fig a(d): max |div| of interpolated field x T on 14 mesh = 2.343; rms 0.690
+fig b Cellular: mean end error / h: RT0 0.629, interp 0.787
+fig b Deform: mean end error / h: RT0 0.219, interp 0.048
+smooth nx=7 N=59 h=0.1412  edges/cell {4: 1, 5: 6, 6: 44, 7: 8}  irregularity |sum a^|/n mean 0.0426 max 0.122  min edge/h=0.112  (1.7 s)
+smooth nx=14 N=227 h=0.0717  edges/cell {5: 6, 6: 215, 7: 6}  irregularity |sum a^|/n mean 0.0293 max 0.142  min edge/h=0.124  (3.1 s)
+smooth nx=28 N=899 h=0.0361  edges/cell {5: 6, 6: 887, 7: 6}  irregularity |sum a^|/n mean 0.0165 max 0.120  min edge/h=0.042  (6.9 s)
+smooth nx=56 N=3587 h=0.0181  edges/cell {4: 1, 5: 4, 6: 3576, 7: 6}  irregularity |sum a^|/n mean 0.0084 max 0.223  min edge/h=0.024  (17.6 s)
+smooth nx=112 N=14563 h=0.0090  edges/cell {5: 6, 6: 14551, 7: 6}  irregularity |sum a^|/n mean 0.0041 max 0.157  min edge/h=0.037  (60.4 s)
+jitter nx=7 N=56 h=0.1449  edges/cell {5: 2, 6: 52, 7: 2}  irregularity |sum a^|/n mean 0.0788 max 0.157  min edge/h=0.085  (1.6 s)
+jitter nx=14 N=224 h=0.0723  edges/cell {6: 224}  irregularity |sum a^|/n mean 0.0726 max 0.188  min edge/h=0.102  (2.9 s)
+jitter nx=28 N=896 h=0.0361  edges/cell {5: 7, 6: 882, 7: 7}  irregularity |sum a^|/n mean 0.0707 max 0.216  min edge/h=0.002  (6.6 s)
+jitter nx=56 N=3584 h=0.0181  edges/cell {5: 39, 6: 3506, 7: 39}  irregularity |sum a^|/n mean 0.0725 max 0.226  min edge/h=0.002  (16.4 s)
+jitter nx=112 N=14560 h=0.0090  edges/cell {5: 123, 6: 14314, 7: 123}  irregularity |sum a^|/n mean 0.0740 max 0.267  min edge/h=0.000  (53.2 s)
+exact RK4 return error (max) = 2.26e-12
+uniformity A nx=14 ppc=400 rt: chi0=1.047 chi(t=3)=1.147 max chi=1.147 (90800 particles, 21.6 s)
+uniformity A nx=14 ppc=400 interp: chi0=1.047 chi(t=3)=1.306 max chi=1.316 (90800 particles, 43.9 s)
+uniformity B nx=14 ppc=400 rt: chi0=0.969 chi(t=3)=1.046 max chi=1.080 (90800 particles, 15.4 s)
+uniformity B nx=14 ppc=400 interp: chi0=0.969 chi(t=3)=1.496 max chi=1.697 (90800 particles, 31.5 s)
+uniformity A nx=7 ppc=100 rt: chi0=0.984 chi(t=1)=1.069 max chi=1.079 (5900 particles, 0.2 s)
+uniformity A nx=7 ppc=100 interp: chi0=0.984 chi(t=1)=1.039 max chi=1.149 (5900 particles, 0.5 s)
+uniformity B nx=7 ppc=100 rt: chi0=0.937 chi(t=1)=0.841 max chi=0.988 (5900 particles, 0.2 s)
+uniformity B nx=7 ppc=100 interp: chi0=0.937 chi(t=1)=2.058 max chi=2.178 (5900 particles, 0.4 s)
+uniformity A nx=28 ppc=100 rt: chi0=1.013 chi(t=1)=0.996 max chi=1.049 (89900 particles, 15.3 s)
+uniformity A nx=28 ppc=100 interp: chi0=1.013 chi(t=1)=1.015 max chi=1.036 (89900 particles, 30.0 s)
+uniformity B nx=28 ppc=100 rt: chi0=0.993 chi(t=1)=0.976 max chi=1.025 (89900 particles, 10.9 s)
+uniformity B nx=28 ppc=100 interp: chi0=0.993 chi(t=1)=1.005 max chi=1.042 (89900 particles, 21.4 s)
+
+smooth meshes: velocity error (rms, max) / rms speed, deformational flow at t=0
+nx=   7 N=    59 h=0.14117  RT0 1.92e-01 6.85e-01  interp 9.73e-02 2.16e-01  none 7.97e-01  lsq 1.89e-01 6.90e-01
+nx=  14 N=   227 h=0.07174  RT0 1.03e-01 3.88e-01  interp 2.73e-02 6.33e-02  none 7.46e-01  lsq 9.86e-02 3.85e-01
+nx=  28 N=   899 h=0.03607  RT0 5.13e-02 2.18e-01  interp 7.31e-03 1.73e-02  none 7.39e-01  lsq 5.06e-02 2.02e-01
+nx=  56 N=  3587 h=0.01806  RT0 2.65e-02 3.46e-01  interp 1.86e-03 6.21e-03  none 7.39e-01  lsq 2.54e-02 1.02e-01
+nx= 112 N= 14563 h=0.00896  RT0 1.31e-02 3.03e-01  interp 4.62e-04 3.41e-03  none 7.35e-01  lsq 1.27e-02 4.98e-02
+  order rms rt_model  [0.92 1.02 0.95 1.  ]  max [ 0.84  0.84 -0.67  0.19]
+  order rms interp    [1.88 1.92 1.97 1.99]  max [1.81 1.88 1.48 0.85]
+  order rms rt_none   [0.1  0.01 0.   0.01]  max [-0.02 -0.07  0.05  0.05]
+  order rms rt_lsq    [0.96 0.97 0.99 1.  ]  max [0.86 0.94 0.98 1.03]
+smooth meshes: return error after T (rms, max), Courant 0.5 [rms at 0.125]
+h=0.14117 RT0 5.50e-02 2.47e-01 [5.02e-02]  interp 1.44e-02 5.24e-02 [1.40e-02]
+h=0.07174 RT0 2.45e-02 1.29e-01 [2.23e-02]  interp 5.22e-03 1.73e-02 [5.14e-03]
+h=0.03607 RT0 9.30e-03 5.40e-02 [8.79e-03]  interp 1.62e-03 7.23e-03 [1.61e-03]
+h=0.01806 RT0 3.45e-03 1.81e-02 [3.22e-03]  interp 4.31e-04 1.55e-03 [4.27e-04]
+h=0.00896 RT0 1.28e-03 9.91e-03 [1.21e-03]  interp 1.07e-04 3.74e-04 [1.06e-04]
+  order rms rt [1.19 1.41 1.43 1.41]  max [0.96 1.26 1.58 0.86]
+  order rms interp [1.5  1.7  1.92 1.99]  max [1.64 1.27 2.23 2.03]
+drift rate (rms, max) in 1/T
+h=0.14117 A-rt 4.24e-15 1.23e-14  A-interp 1.67e-01 5.17e-01  B-rt 3.51e-15 1.43e-14  B-interp 1.12e+00 4.26e+00
+h=0.07174 A-rt 7.46e-15 2.59e-14  A-interp 8.71e-02 3.74e-01  B-rt 8.18e-15 5.04e-14  B-interp 7.40e-01 3.81e+00
+h=0.03607 A-rt 2.06e-14 1.57e-13  A-interp 3.21e-02 2.42e-01  B-rt 2.18e-14 1.82e-13  B-interp 4.00e-01 2.18e+00
+h=0.01806 A-rt 5.82e-14 7.77e-13  A-interp 1.08e-02 1.73e-01  B-rt 5.33e-14 7.98e-13  B-interp 2.04e-01 1.17e+00
+h=0.00896 A-rt 1.55e-13 3.50e-12  A-interp 7.55e-03 4.94e-01  B-rt 1.64e-13 3.55e-12  B-interp 1.01e-01 8.15e-01
+  order rms ('A', 'rt') [-0.83 -1.47 -1.5  -1.39]
+  order rms ('A', 'interp') [0.96 1.45 1.57 0.51]
+  order rms ('B', 'rt') [-1.25 -1.43 -1.29 -1.6 ]
+  order rms ('B', 'interp') [0.62 0.89 0.97 1.  ]
+
+jitter meshes: velocity error (rms, max) / rms speed, deformational flow at t=0
+nx=   7 N=    56 h=0.14489  RT0 2.03e-01 7.05e-01  interp 1.02e-01 2.30e-01  none 7.50e-01  lsq 1.95e-01 6.86e-01
+nx=  14 N=   224 h=0.07225  RT0 1.22e-01 4.75e-01  interp 2.67e-02 5.86e-02  none 7.80e-01  lsq 9.69e-02 3.51e-01
+nx=  28 N=   896 h=0.03615  RT0 8.28e-02 3.84e-01  interp 7.09e-03 2.05e-02  none 7.82e-01  lsq 4.88e-02 1.78e-01
+nx=  56 N=  3584 h=0.01808  RT0 7.29e-02 4.52e-01  interp 2.14e-03 8.72e-03  none 7.82e-01  lsq 2.45e-02 9.08e-02
+nx= 112 N= 14560 h=0.00897  RT0 7.14e-02 5.40e-01  interp 7.77e-04 3.95e-03  none 7.79e-01  lsq 1.22e-02 4.56e-02
+  order rms rt_model  [0.73 0.56 0.18 0.03]  max [ 0.57  0.31 -0.24 -0.25]
+  order rms interp    [1.92 1.92 1.73 1.45]  max [1.97 1.52 1.23 1.13]
+  order rms rt_none   [-0.06 -0.   -0.    0.01]  max [-0.13 -0.18  0.06 -0.15]
+  order rms rt_lsq    [1.   0.99 1.   1.  ]  max [0.96 0.98 0.97 0.98]
+jitter meshes: return error after T (rms, max), Courant 0.5 [rms at 0.125]
+h=0.14489 RT0 6.16e-02 2.66e-01 [5.82e-02]  interp 1.29e-02 5.17e-02 [1.27e-02]
+h=0.07225 RT0 2.71e-02 1.20e-01 [2.55e-02]  interp 3.15e-03 1.64e-02 [3.09e-03]
+h=0.03615 RT0 1.54e-02 6.98e-02 [1.46e-02]  interp 1.01e-03 7.25e-03 [9.87e-04]
+h=0.01808 RT0 1.01e-02 4.49e-02 [9.44e-03]  interp 3.56e-04 2.90e-03 [3.51e-04]
+h=0.00897 RT0 7.75e-03 3.87e-02 [7.41e-03]  interp 1.20e-04 8.39e-04 [1.20e-04]
+  order rms rt [1.18 0.82 0.61 0.38]  max [1.15 0.78 0.64 0.21]
+  order rms interp [2.03 1.65 1.5  1.55]  max [1.65 1.18 1.32 1.77]
+transport rt t=0.00: rel l2 error of cell densities 0.0584 (Poisson expectation 0.0577), chi 1.010
+transport interp t=0.00: rel l2 error of cell densities 0.0584 (Poisson expectation 0.0577), chi 1.010
+transport rt t=0.50: rel l2 error of cell densities 0.0644 (Poisson expectation 0.0601), chi 1.024
+transport interp t=0.50: rel l2 error of cell densities 0.0675 (Poisson expectation 0.0601), chi 1.049
+transport rt t=1.00: rel l2 error of cell densities 0.0596 (Poisson expectation 0.0577), chi 1.026
+transport interp t=1.00: rel l2 error of cell densities 0.0585 (Poisson expectation 0.0577), chi 1.010
+transport: nx=48, 2691 cells, 400000 particles (mean 149 per cell)
+total 786 s
+done

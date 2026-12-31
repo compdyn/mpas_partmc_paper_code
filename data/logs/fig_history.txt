@@ -1,0 +1,76 @@
+pies Central Europe     265 particles below 1 km
+pies Central Africa     313 particles below 1 km
+pies Southern Ocean     260 particles below 1 km
+pies Tropical Atlantic  212 particles below 1 km
+CCN 0.3% East Asia              background 0.00% | Energy an 70, Transport 3, Buildings 5, Fuel prod 7, Shipping 5, Agricultu 3, Fires 7, Sea salt 0, Dust 0, Unknown 0 | Other and 0, North Ame 0, Europe 1, Russia an 2, East Asia 93, South Asi 1, Southeast 2, Middle Ea 1, Africa 0, Central a 0, Arctic 0, unknown 0 | age 15 41 33 8 2 1 0 0
+CCN 0.3% South Asia             background 0.00% | Energy an 65, Transport 4, Buildings 15, Fuel prod 2, Shipping 1, Agricultu 8, Fires 5, Sea salt 0, Dust 0, Unknown 0 | Other and 0, North Ame 1, Europe 0, Russia an 0, East Asia 1, South Asi 95, Southeast 1, Middle Ea 1, Africa 1, Central a 0, Arctic 0, unknown 0 | age 13 36 34 12 3 1 0 0
+CCN 0.3% Europe                 background 0.00% | Energy an 23, Transport 24, Buildings 15, Fuel prod 2, Shipping 11, Agricultu 2, Fires 22, Sea salt 1, Dust 0, Unknown 0 | Other and 0, North Ame 6, Europe 86, Russia an 2, East Asia 1, South Asi 0, Southeast 0, Middle Ea 0, Africa 2, Central a 0, Arctic 1, unknown 1 | age 8 26 34 16 7 6 2 1
+CCN 0.3% eastern North America  background 0.00% | Energy an 32, Transport 19, Buildings 5, Fuel prod 3, Shipping 4, Agricultu 1, Fires 36, Sea salt 0, Dust 0, Unknown 0 | Other and 0, North Ame 94, Europe 1, Russia an 1, East Asia 2, South Asi 0, Southeast 0, Middle Ea 0, Africa 0, Central a 0, Arctic 0, unknown 0 | age 9 31 34 15 6 4 1 0
+CCN 0.3% central Africa         background 0.00% | Energy an 5, Transport 2, Buildings 9, Fuel prod 4, Shipping 1, Agricultu 1, Fires 78, Sea salt 0, Dust 0, Unknown 0 | Other and 0, North Ame 0, Europe 0, Russia an 0, East Asia 0, South Asi 1, Southeast 0, Middle Ea 1, Africa 97, Central a 1, Arctic 0, unknown 0 | age 18 22 27 22 7 3 1 0
+CCN 0.3% Amazon                 background 0.00% | Energy an 7, Transport 3, Buildings 1, Fuel prod 3, Shipping 2, Agricultu 5, Fires 79, Sea salt 0, Dust 0, Unknown 0 | Other and 0, North Ame 0, Europe 0, Russia an 0, East Asia 0, South Asi 0, Southeast 1, Middle Ea 0, Africa 4, Central a 94, Arctic 0, unknown 0 | age 14 21 31 20 7 5 1 0
+CCN 0.3% North Atlantic         background 0.01% | Energy an 21, Transport 14, Buildings 3, Fuel prod 2, Shipping 12, Agricultu 1, Fires 35, Sea salt 12, Dust 0, Unknown 0 | Other and 9, North Ame 45, Europe 20, Russia an 5, East Asia 8, South Asi 2, Southeast 1, Middle Ea 1, Africa 6, Central a 0, Arctic 1, unknown 1 | age 3 5 11 22 24 26 8 1
+CCN 0.3% North Pacific          background 0.01% | Energy an 26, Transport 8, Buildings 2, Fuel prod 3, Shipping 11, Agricultu 1, Fires 36, Sea salt 12, Dust 0, Unknown 0 | Other and 6, North Ame 19, Europe 7, Russia an 28, East Asia 29, South Asi 3, Southeast 1, Middle Ea 3, Africa 2, Central a 0, Arctic 1, unknown 1 | age 4 4 9 22 30 24 7 1
+CCN 0.3% tropical Pacific       background 0.01% | Energy an 18, Transport 12, Buildings 3, Fuel prod 3, Shipping 11, Agricultu 2, Fires 35, Sea salt 15, Dust 0, Unknown 0 | Other and 9, North Ame 18, Europe 1, Russia an 1, East Asia 6, South Asi 3, Southeast 9, Middle Ea 1, Africa 7, Central a 45, Arctic 0, unknown 1 | age 2 3 5 8 24 40 17 1
+CCN 0.3% Southern Ocean         background 0.03% | Energy an 6, Transport 4, Buildings 1, Fuel prod 2, Shipping 4, Agricultu 2, Fires 16, Sea salt 64, Dust 0, Unknown 0 | Other and 45, North Ame 0, Europe 0, Russia an 0, East Asia 0, South Asi 0, Southeast 17, Middle Ea 0, Africa 6, Central a 30, Arctic 0, unknown 1 | age 23 25 17 9 6 11 10 1
+CCN 0.3% Arctic                 background 0.01% | Energy an 23, Transport 11, Buildings 3, Fuel prod 2, Shipping 12, Agricultu 1, Fires 46, Sea salt 3, Dust 0, Unknown 0 | Other and 1, North Ame 24, Europe 22, Russia an 29, East Asia 6, South Asi 1, Southeast 0, Middle Ea 3, Africa 1, Central a 0, Arctic 13, unknown 1 | age 2 4 11 18 21 31 12 1
+CCN 0.3% Antarctica             background 0.19% | Energy an 17, Transport 11, Buildings 1, Fuel prod 5, Shipping 13, Agricultu 3, Fires 32, Sea salt 18, Dust 0, Unknown 0 | Other and 15, North Ame 0, Europe 0, Russia an 0, East Asia 0, South Asi 0, Southeast 23, Middle Ea 0, Africa 17, Central a 44, Arctic 0, unknown 1 | age 0 1 3 5 13 30 47 1
+CCN 0.3% global                 background 0.00% | Energy an 29, Transport 8, Buildings 7, Fuel prod 4, Shipping 7, Agricultu 4, Fires 38, Sea salt 4, Dust 0, Unknown 0 | Other and 2, North Ame 12, Europe 7, Russia an 6, East Asia 14, South Asi 11, Southeast 9, Middle Ea 4, Africa 22, Central a 13, Arctic 0, unknown 1 | age 9 19 25 19 13 11 4 1
+carrier Sulfate: area shares of the largest carrier {'Anthropogenic': 69, 'Fires': 6, 'Sea salt': 25, 'Dust': 0} largest share, area quartiles [0.38 0.46 0.56 0.66 0.83]
+   global            {'Anthropo': 64, 'Fires': 20, 'Sea salt': 12, 'Dust': 4} of which shipping 11
+   land              {'Anthropo': 71, 'Fires': 19, 'Sea salt': 5, 'Dust': 5} of which shipping 8
+   ocean             {'Anthropo': 60, 'Fires': 21, 'Sea salt': 17, 'Dust': 3} of which shipping 12
+   North Atlantic    {'Anthropo': 55, 'Fires': 23, 'Sea salt': 20, 'Dust': 2} of which shipping 15
+   North Pacific     {'Anthropo': 54, 'Fires': 25, 'Sea salt': 19, 'Dust': 2} of which shipping 14
+   tropical Pacific  {'Anthropo': 49, 'Fires': 30, 'Sea salt': 21, 'Dust': 1} of which shipping 11
+   Southern Ocean    {'Anthropo': 21, 'Fires': 13, 'Sea salt': 65, 'Dust': 1} of which shipping 5
+carrier Nitrate: area shares of the largest carrier {'Anthropogenic': 2, 'Fires': 0, 'Sea salt': 98, 'Dust': 0} largest share, area quartiles [0.63 0.95 1.   1.   1.  ]
+   global            {'Anthropo': 9, 'Fires': 2, 'Sea salt': 87, 'Dust': 2} of which shipping 1
+   land              {'Anthropo': 18, 'Fires': 3, 'Sea salt': 75, 'Dust': 3} of which shipping 1
+   ocean             {'Anthropo': 3, 'Fires': 1, 'Sea salt': 95, 'Dust': 1} of which shipping 0
+   North Atlantic    {'Anthropo': 0, 'Fires': 0, 'Sea salt': 99, 'Dust': 0} of which shipping 0
+   North Pacific     {'Anthropo': 0, 'Fires': 1, 'Sea salt': 98, 'Dust': 0} of which shipping 0
+   tropical Pacific  {'Anthropo': 0, 'Fires': 0, 'Sea salt': 100, 'Dust': 0} of which shipping 0
+   Southern Ocean    {'Anthropo': 0, 'Fires': 0, 'Sea salt': 99, 'Dust': 0} of which shipping 0
+left BC Transport                 3.5 d: 59.0% 7.0 d: 37.8% 15.5 d: 18.8% 32.5 d: 6.1%
+left BC Shipping                  3.5 d: 51.1% 7.0 d: 32.6% 15.5 d: 16.1% 32.5 d: 5.4%
+left BC Energy and industry       3.5 d: 57.9% 7.0 d: 32.4% 15.5 d: 11.3% 32.5 d: 3.6%
+left BC Buildings                 3.5 d: 46.8% 7.0 d: 26.9% 15.5 d: 8.8% 32.5 d: 1.6%
+left sea salt 0.3 to 1 µm         3.5 d: 27.6% 7.0 d: 12.2% 15.5 d: 4.4% 32.5 d: 1.1%
+left sea salt 1 to 2.5 µm         3.5 d: 24.0% 7.0 d: 9.7% 15.5 d: 3.4% 32.5 d: 0.7%
+left sea salt 2.5 to 10 µm        3.5 d: 14.8% 7.0 d: 5.7% 15.5 d: 2.0% 32.5 d: 0.3%
+BC inactive at 0.1%, emitted in Europe                       first 74%, half of that after 2.8 d; at 4.5 d 31%
+BC inactive at 0.1%, emitted in North America                first 68%, half of that after 2.5 d; at 4.5 d 27%
+BC inactive at 0.1%, emitted in Russia and northern Asia     first 65%, half of that after 2.2 d; at 4.5 d 25%
+BC inactive at 0.1%, emitted in Central and South America    first 56%, half of that after 2.2 d; at 4.5 d 19%
+BC inactive at 0.1%, emitted in Africa                       first 53%, half of that after 2.1 d; at 4.5 d 17%
+BC inactive at 0.1%, emitted in East Asia                    first 67%, half of that after 1.1 d; at 4.5 d 10%
+BC inactive at 0.1%, emitted in South Asia                   first 61%, half of that after 0.7 d; at 4.5 d 7%
+BC inactive at 0.1%, all: [60 53 48 40 34 28 24 20 17 14 11  9  9  8  4]; half of the first after 1.6 d
+chloride lost North Pacific      < 1 um: all ages 15%, at 4.5 d 42%, at 12 d 49%
+chloride lost North Pacific      > 1 um: all ages 1%, at 4.5 d 14%, at 12 d 23%
+chloride lost North Atlantic     < 1 um: all ages 15%, at 4.5 d 44%, at 12 d 55%
+chloride lost North Atlantic     > 1 um: all ages 1%, at 4.5 d 15%, at 12 d 24%
+chloride lost tropical Atlantic  < 1 um: all ages 18%, at 4.5 d 35%, at 12 d 48%
+chloride lost tropical Atlantic  > 1 um: all ages 3%, at 4.5 d 12%, at 12 d 25%
+chloride lost tropical Pacific   < 1 um: all ages 19%, at 4.5 d 30%, at 12 d 48%
+chloride lost tropical Pacific   > 1 um: all ages 2%, at 4.5 d 6%, at 12 d 12%
+chloride lost Southern Ocean     < 1 um: all ages 8%, at 4.5 d 28%, at 12 d 26%
+chloride lost Southern Ocean     > 1 um: all ages 0%, at 4.5 d 2%, at 12 d 3%
+dust > 1% soluble, tropical Atlantic, all sizes and ages: 69% of the number
+CCN 0.3% by distance (km) from the column of emission: [    0.   120.   250.   500.  1000.  2000.  3000.  5000.  7500. 10000.
+ 15000.] [10.  12.5 12.8 17.7 17.3  8.1  7.6  5.3  3.6  4.2  0.8]
+chloride lost Antarctica [17.5  1.6]
+chloride lost ocean [15.   1.2]
+dust > 1% soluble East Asia          number at 0.75, 2.5, 4.5, 8.5 d: [14, 88, 95, 99]; mass [0, 20, 58, 71]
+dust > 1% soluble South Asia         number at 0.75, 2.5, 4.5, 8.5 d: [28, 90, 95, 100]; mass [1, 28, 47, 97]
+dust > 1% soluble Europe             number at 0.75, 2.5, 4.5, 8.5 d: [44, 91, 88, 96]; mass [10, 37, 66, 31]
+dust > 1% soluble global             number at 0.75, 2.5, 4.5, 8.5 d: [20, 64, 80, 93]; mass [1, 8, 16, 30]
+dust > 1% soluble tropical Atlantic  number at 0.75, 2.5, 4.5, 8.5 d: [12, 51, 75, 89]; mass [1, 3, 11, 24]
+dust > 1% soluble Sahara             number at 0.75, 2.5, 4.5, 8.5 d: [14, 45, 66, 86]; mass [0, 2, 6, 25]
+coagulated at least once: all 36%, by age [11 22 28 34 38 42 44 47 50 52 53 53 51 52 55]
+chloride lost, all particles, ocean            below and above 1 um: [15.6  3.4] %
+chloride lost, all particles, South China Sea  below and above 1 um: [ 8.6 10.9] %
+chloride lost, all particles, Neumayer         below and above 1 um: [13.8  1.6] %
+chloride lost, all particles, South China Sea, November to January, below and above 1 um: [9.8 8.1] %
+dust > 1% soluble, all particles, global             below and above 1 um: number [65. 35.], mass [57. 13.] %
+dust > 1% soluble, all particles, tropical Atlantic  below and above 1 um: number [85. 33.], mass [72. 12.] %

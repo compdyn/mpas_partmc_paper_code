@@ -1,0 +1,25 @@
+10-100 nm, stations: measured 176 to 5702
+  ours      NMB  -29%, within a factor of two 13 of 18, range 4 to 4518
+  CAM-chem  NMB  -87%, within a factor of two 2 of 18, range 108 to 495
+10-100 nm, ATom regions below 2 km: measured 213 to 619
+  ours      NMB  -85%, within a factor of two 0 of 10, range 5 to 134
+  CAM-chem  NMB  -55%, within a factor of two 2 of 10, range 118 to 288
+CCN at 0.1 % in the lowest layer, annual mean (cm-3): model, CAM-chem, ratio
+  globe                      123.2    91.3   1.35
+  land                       208.1   132.0   1.58
+  ocean                       90.5    75.7   1.20
+  Arctic >66N                 22.6    14.4   1.57
+  40-66N                     108.1    69.9   1.55
+  0-40N                      214.9   136.5   1.57
+  0-40S                      103.6    89.8   1.15
+  40-66S                      36.7    61.4   0.60
+  Antarctic                    4.6     4.9   0.94
+  Europe                     197.8   112.3   1.76
+  East Asia                  815.2   339.1   2.40
+  South Asia                 688.5   415.1   1.66
+  eastern North America      209.4   115.4   1.82
+  central Africa             493.4   311.2   1.59
+  Amazon                     323.0   297.6   1.09
+  Southern Ocean 45-65S       36.1    61.2   0.59
+  tropical Pacific            68.6    59.9   1.15
+  correlation of the logarithms 0.88, area within a factor of two 84%

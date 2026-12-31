@@ -1,0 +1,10 @@
+moment 2022-07-10 23:48:00 UTC
+BC age (days), percentiles 1, 5, 50, 95, 99 of the columns: [  3.3   6.4  27.  118.7 170.5] weighted by BC: [1.2, 2.0, 9.9, 41.4, 91.1]
+range of Black carbon (log10): -6.75 to -5.36
+range of Dust (log10): -5.22 to -2.92
+range of Sea salt (log10): -4.77 to -3.91
+range of Sulfate, nitrate, ammonium (log10): -5.18 to -4.38
+opacity ranges (log10): BC -7.54 to -5.70, submicron -5.43 to -4.14
+central Africa                       BC age 2.4 d, chi_a 75%, BC from Africa 99%, Central and South America 0%; submicron dry mass (%): BC 6, dust 0, sea salt 1, POM 59, SOA 21, inorganic 13
+tropical Atlantic                    BC age 12.7 d, chi_a 53%, BC from Africa 94%, Central and South America 0%; submicron dry mass (%): BC 4, dust 3, sea salt 2, POM 36, SOA 28, inorganic 27
+off northeastern South America       BC age 18.8 d, chi_a 43%, BC from Africa 80%, Central and South America 5%; submicron dry mass (%): BC 2, dust 9, sea salt 3, POM 17, SOA 33, inorganic 36

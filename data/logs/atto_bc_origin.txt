@@ -1,0 +1,6 @@
+sfc  February to May    BC from Africa 28%
+sfc  August to November BC from Africa 12%
+sfc  year               BC from Africa 18%
+bl   February to May    BC from Africa 43%
+bl   August to November BC from Africa 13%
+bl   year               BC from Africa 22%

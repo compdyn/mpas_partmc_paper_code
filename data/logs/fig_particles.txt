@@ -1,0 +1,18 @@
+East Asia       number share with kappa < 0.1: 0.21, < 0.2: 0.71, > 0.5: 0.06, > 1.0: 0.00; share below 100 nm 0.71
+Amazon          number share with kappa < 0.1: 0.47, < 0.2: 0.94, > 0.5: 0.01, > 1.0: 0.00; share below 100 nm 0.33
+Southern Ocean  number share with kappa < 0.1: 0.06, < 0.2: 0.19, > 0.5: 0.67, > 1.0: 0.49; share below 100 nm 0.24
+East Asia, near surface      BC mass with ratio < 1.5: 19%, < 2: 30%, > 4: 5%; median ratio 2.3
+Europe, near surface         BC mass with ratio < 1.5: 12%, < 2: 34%, > 4: 8%; median ratio 2.3
+Central Africa, near surface BC mass with ratio < 1.5: 4%, < 2: 6%, > 4: 7%; median ratio 3.0
+Arctic, near surface         BC mass with ratio < 1.5: 10%, < 2: 21%, > 4: 17%; median ratio 3.1
+Global, 2.5 to 9 km          BC mass with ratio < 1.5: 1%, < 2: 5%, > 4: 18%; median ratio 3.3
+global                 CCN 0.3% by source: Energy and industry 29, Transport 9, Buildings 9, Fuel production 4, Shipping 7, Agriculture and waste 5, Fires 33, Sea salt 4
+land                   CCN 0.3% by source: Energy and industry 29, Transport 8, Buildings 11, Fuel production 4, Shipping 4, Agriculture and waste 6, Fires 36, Sea salt 0
+ocean                  CCN 0.3% by source: Energy and industry 29, Transport 9, Buildings 6, Fuel production 3, Shipping 11, Agriculture and waste 3, Fires 28, Sea salt 11
+East Asia              CCN 0.3% by source: Energy and industry 68, Transport 3, Buildings 8, Fuel production 7, Shipping 5, Agriculture and waste 5, Fires 4, Sea salt 0
+South Asia             CCN 0.3% by source: Energy and industry 57, Transport 4, Buildings 21, Fuel production 2, Shipping 1, Agriculture and waste 12, Fires 3, Sea salt 0
+Europe                 CCN 0.3% by source: Energy and industry 21, Transport 25, Buildings 24, Fuel production 2, Shipping 10, Agriculture and waste 3, Fires 14, Sea salt 1
+eastern North America  CCN 0.3% by source: Energy and industry 35, Transport 20, Buildings 7, Fuel production 3, Shipping 4, Agriculture and waste 1, Fires 30, Sea salt 0
+central Africa         CCN 0.3% by source: Energy and industry 5, Transport 3, Buildings 14, Fuel production 4, Shipping 1, Agriculture and waste 2, Fires 71, Sea salt 0
+Amazon                 CCN 0.3% by source: Energy and industry 7, Transport 3, Buildings 2, Fuel production 3, Shipping 2, Agriculture and waste 6, Fires 77, Sea salt 0
+Southern Ocean         CCN 0.3% by source: Energy and industry 4, Transport 3, Buildings 0, Fuel production 1, Shipping 3, Agriculture and waste 1, Fires 9, Sea salt 78
