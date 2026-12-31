@@ -32,9 +32,9 @@ cmake -S ../PartMC -B . -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
     -DNETCDF_FORTRAN_LIB="$NETCDF_DIR/lib/libnetcdff.$x" > "$work/build_partmc.log" 2>&1
 make partmclib >> "$work/build_partmc.log" 2>&1     # not in parallel: the modules depend on each other
 
-cd "$work/MPAS-Model/src/core_atmosphere"
-./tools/manage_externals/checkout_externals --externals ./Externals.cfg > "$work/build_mpas.log" 2>&1
-(cd physics/physics_mmm && git checkout -q -- cu_ntiedtke.F90 && git apply ../partmc_mmm_physics.patch)
+cd "$work/MPAS-Model/src/core_atmosphere/physics"
+../tools/manage_externals/checkout_externals --externals ../Externals.cfg > "$work/build_mpas.log" 2>&1
+(cd physics_mmm && git checkout -q -- cu_ntiedtke.F90 && git apply ../partmc_mmm_physics.patch)
 cd "$work/MPAS-Model"
 export NETCDF=$NETCDF_DIR PNETCDF=$PNETCDF_DIR PARTMC=$work/partmc-build MOSAIC=$MOSAIC_HOME MOSAIC_V2=1
 t=${MPAS_TARGET:-gnu-nersc}
