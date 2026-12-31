@@ -4,7 +4,8 @@ Data of the paper "MPAS-PartMC: A Global Particle-Resolved Aerosol Model With Fl
 by Matthew West and Nicole Riemer. The simulation starts on 1 October 2021 with a spin-up of three months and covers the
 year 2022, on a global mesh with 40,962 columns (120 km) and 55 levels, with about 20 computational particles in each
 grid cell. The paper describes the model and the simulation. The code, the scripts and the reduced data behind the figures
-are in a separate record.
+are in a separate record, <https://doi.org/10.5281/zenodo.25822082>. The DOI of this record is
+<https://doi.org/10.5281/zenodo.25822077>.
 
 All files are NetCDF-4 or NetCDF-3 files. Each variable of the output files has its units and a description.
 `SHA256SUMS` holds the checksums.

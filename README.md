@@ -20,7 +20,8 @@ with 20 computational particles per grid cell. In the scripts this simulation is
 | `figures/` | Figures of the paper |
 
 The output of the simulation (monthly means, deposition fluxes and one snapshot of all particles for each month of 2022)
-and its main input files are in a separate data archive, which the paper cites.
+and its main input files are in a separate data archive, <https://doi.org/10.5281/zenodo.25822077>. This repository is
+archived as <https://doi.org/10.5281/zenodo.25822082>.
 
 ## Draw the figures
 
