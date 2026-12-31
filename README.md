@@ -14,6 +14,7 @@ with 20 computational particles per grid cell. In the scripts this simulation is
 | `inputs/` | Scripts that download and prepare the emissions, oxidants, winds for the nudging, and sea surface |
 | `run/` | Settings and scripts of the simulation |
 | `analysis/` | Scripts that reduce the model output on the supercomputer, and the radiation code (`analysis/dre`) |
+| `archive/` | Scripts that made the data archive from the model output, and its README |
 | `scripts/` | Scripts that make the reduced data, the statistics and the figures |
 | `data/` | Reduced data behind every figure and table |
 | `figures/` | Figures of the paper |
@@ -36,7 +37,7 @@ Set `SBATCH_ACCOUNT` to your account.
 
 1. Build the model: `bash model/build.sh BUILD_DIR`.
 2. Set `ROOT` to a run directory and fill it: `bash run/setup_root.sh BUILD_DIR`.
-3. Add the input files to `ROOT`. Take them from the data archive, or make them with the scripts in `inputs/`:
+3. Add the input files to `ROOT`. Take them from the data archive (without the prefix `input_`), or make them with the scripts in `inputs/`:
 
    | File | Made by |
    |---|---|
