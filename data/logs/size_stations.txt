@@ -21,6 +21,8 @@ N50 model    NMB -13%  R 0.79  within a factor of two 17 of 18
 N50 CAM-chem NMB -72%  R 0.87  within a factor of two 0 of 18
 N100 model    NMB -21%  R 0.81  within a factor of two 15 of 18
 N100 CAM-chem NMB -58%  R 0.90  within a factor of two 3 of 18
+number 50-600 nm: NMB model -13%, CAM-chem -73%
+volume 50-600 nm: NMB model +4%, CAM-chem -36%
 AU0002G CCN months [ 1  2  3  4  5  6  7  8  9 10 11 12] SS [0.5] obs [300.] | model 0.1, 0.3, 1.0: [ 50. 128. 283.]
 FI0050R CCN months [ 5  6  7  8  9 10] SS [0.1 0.2 0.3 0.5 1. ] obs [ 159.  396.  542.  754. 1107.] | model 0.1, 0.3, 1.0: [133. 385. 809.]
 NO0042G CCN months [1 2 3] SS [0.1  0.2  0.3  0.4  0.5  0.75 1.  ] obs [106. 133. 134. 136. 138. 143. 146.] | model 0.1, 0.3, 1.0: [ 23.  64. 103.]

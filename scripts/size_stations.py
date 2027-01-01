@@ -95,6 +95,18 @@ for q, nm in enumerate(("N50", "N100")):
         print("%s %-8s NMB %+.0f%%  R %.2f  within a factor of two %d of %d" % (
             nm, who, 100 * (p - o).sum() / o.sum(), np.corrcoef(o, p)[0, 1], ((p / o > 0.5) & (p / o < 2)).sum(), o.size))
 
+
+def moment(x, y, q):
+    """Number (q = 0) or volume (q = 3) between 0.05 and 0.6 um of a distribution y = dN/dlogD at the diameters x."""
+    g = np.logspace(np.log10(0.05), np.log10(0.6), 400)
+    return np.trapezoid(np.interp(np.log10(g), np.log10(x), y) * g ** q, np.log10(g))
+
+
+for q, nm in ((0, "number"), (3, "volume")):
+    M = np.array([[moment(out[s + "|x_obs"], out[s + "|obs"], q), moment(out["d_mod"], out[s + "|mod"], q),
+                   moment(out["d_cam"], out[s + "|cam"], q)] for s in st])
+    print("%s 50-600 nm: NMB model %+.0f%%, CAM-chem %+.0f%%" % (nm, *(100 * (M[:, w].sum() / M[:, 0].sum() - 1) for w in (1, 2))))
+
 # CCN at the three stations
 la, lo = np.radians(ccn["lat"]), np.radians(ccn["lon"])
 nm = list(ccn["names"])
